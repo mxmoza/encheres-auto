@@ -1,0 +1,82 @@
+# Robot du site : lit les encans toutes les 2 heures et republie la page.
+# Pour lancer une mise à jour tout de suite : onglet Actions,
+# « Mise à jour des encans », bouton « Run workflow ».
+name: Mise à jour des encans
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # toutes les 2 heures (heure UTC), à la 17e minute
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # garder lots.json à jour dans le dépôt
+  pages: write      # publier le site
+  id-token: write
+
+concurrency:
+  group: mise-a-jour-encans
+  cancel-in-progress: false
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.publier.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Installer Pillow (vignettes des photos)
+        run: python -m pip install --quiet pillow
+
+      - name: Reprendre les vignettes déjà faites
+        uses: actions/cache/restore@v6
+        with:
+          path: vignettes
+          key: vignettes-${{ github.run_id }}
+          restore-keys: vignettes-
+
+      - name: Lire les encans (Atlas, CAG, Paquette)
+        id: maj
+        env:
+          MAJ_AUTO: toutes les 2 heures
+        run: python outils/maj_encans.py . --liens
+
+      - name: Garder le nouveau catalogue dans le dépôt
+        if: steps.maj.outputs.change == 'oui'
+        continue-on-error: true   # un échec ici ne doit pas empêcher la publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lots.json
+          git commit -m "Catalogue des encans mis à jour"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
+
+      - name: Garder les vignettes pour la prochaine fois
+        if: hashFiles('vignettes/*.jpg') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: vignettes
+          key: vignettes-${{ github.run_id }}
+
+      - name: Préparer les fichiers du site
+        run: |
+          mkdir -p _site
+          cp index.html lots.json manifest.webmanifest icone-*.png _site/
+          if [ -d vignettes ]; then cp -r vignettes _site/; fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Publier le site
+        id: publier
+        uses: actions/deploy-pages@v5

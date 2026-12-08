@@ -1,0 +1,4528 @@
+{
+"maj": "2026-12-08T15:56-05:00",
+"codePostal": "H7K 2W6",
+"paquette": "ok",
+"evenements": [
+{
+"id": "event-1558203",
+"maison": "Encan Atlas",
+"nom": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"url": "https://event.encanatlasauction.com/Event/Details/1558203/ATLAS-Heavy-Trucks-Trailers-RVs-Auction-Wed-december-162026-100PM-ET",
+"finISO": "2026-12-16T13:00:00-05:00",
+"debutISO": "2026-11-20T08:00:00-05:00",
+"actif": true,
+"lots": 26,
+"vehicules": 18,
+"conditions": {
+"texte": "TERMS & CONDITIONS: 1. Administrative fees and payment terms for equipment acquired from Encan Atlas. For all purchases of equipment acquired at Encan Atlas made at auction or by immediate purchase, the bidder must pay to the auctioneer, for each lot purchased, a BUYER'S PREMIUM fee of : 0 to $9999: 18% rate 10,000 to $50,000: 13.5% rate 50,000 to $100,000: 10% rate 100,000 to $200,000: 8% rate 200,000 and over: 5% rate Additional administrative fixed costs 250,00$ doc fees 60,00$ financial link search 30,00$ bank transfer fees(if selected payment) 1.1. Any lot of equipment acquired at Encan Atlas by the bidder during the auction or by purchase option of less than $10,000, before taxes, must be paid for by the bidder on the same day of purchase as: $5,000 of the amount due on the same day of acquisition and pay the balance within 7 days. Failing to respect these deadlines, the parties agree that the auctioneer may consider, without having to notify the bidder, that the bid of the bidder having enabled him to purchase the(s)/lot( s) equipment during the auction has never taken place and/or that he has never exercised an immediate purchase option and that in either of these situations, the sale is canceled automatically; 1.2. The parties agree to the reservation of title to the effect that the transfer of ownership of the lot(s) of equipment acquired during the auction or by immediate purchase option only takes place when the bidder has handed over to the auctioneer the entire purchase price and that he has to pay the administrative costs as well as the other amounts which may be due under the contract and the taxes. 1.3. The bidder can pay the amounts due by cash, debit card, bank transfer, bank draft (upon verification with your bank) or by credit card, with a maximum of $10,000. A 3% fee applies to any amount paid by credit card since it is processed by a third party. 1.4. Any sum of money owed by the bidder to the auctioneer bears interest at the annual rate of fifteen percent (15%) from the expiry of the period of 30 days following the date on which this sum was due. 2. Taxes Sales taxes are calculated based on your address: Auctions in Quebec: • Québec: 5% TPS ET 9.975% TVQ • PEI, NB, NS, NL: 15 % HST • Ontario: 13% HST • Other Provinces: 5% TPS • Exportation: State or Country taxes 3. Customs brokerage At Atlas Auctions we offer our international bidders support for their acquisitions. Send your requests and you will receive a quote within 48 business hours for your export needs, as well as transportation if necessary SPECIAL TERMS OF SALE: PLEASE READ: At the request of the auction company, this auction permits bids to be placed by the auctioneer, an employee of the auctioneer, or the seller or an agent on the seller's behalf. While Atlas Unified User Agreement prohibits this behavior, in accordance with UCC 2-328, this auction is permitted to engage in this activity by providing this clear disclosure to you, the bidder. PLEASE READ: This auction company has requested and been granted access to see all bids placed including any maximum pre-bids. This auction is permitted to engage in this activity by providing this clear disclosure to you, the bidder. All units are sold AS IS, WHERE IS, with all faults, including without limitation any and all defects, imperfections and inconsistencies. All information we provide for this item such as serial numbers, weights, horsepower, mileage, lift capacities, etc., is taken from sources deemed to be accurate. We do not guarantee that information but provide it for your assistance. All sales are final. We HIGHLY recommend an on-site physical inspection",
+"livraison": "SHIPPING INFORMATION: Shipping arrangements and cost are BUYERS SOLE RESPONSIBILITY FROM LOT LOCATION . All buyers are responsible for their own loading and rigging from location of the winning lot. Any packaging such as palletizing, wrapping, containerizing that is required by shipper is the responsibility of the buyer. ATLAS Auction Services can assist with handling but will result in additional charges to the buyer. WE DELIVER CHAMPLAIN, NEW YORK . IF NEEDED BY THE BUYERS, ENCAN ATLAS OFFER USA, MEXICO AND INTERNATIONAL BIDDERS SUPPORT FOR THEIR ACQUISITIONS. CALL 1-877-217-6615 #224 WITH ANY QUESTIONS.",
+"prime": [
+[
+0.0,
+9999.99,
+0.18
+],
+[
+10000.0,
+49999.99,
+0.135
+],
+[
+50000.0,
+99999.99,
+0.1
+],
+[
+100000.0,
+199999.99,
+0.08
+],
+[
+200000.0,
+1000000000000.0,
+0.05
+]
+],
+"virement": 30.0,
+"fixes": [
+[
+"Frais de documentation",
+250.0
+],
+[
+"Recherche de liens financiers (RDPRM)",
+60.0
+]
+],
+"carte": 3.0,
+"carteMax": 10000.0,
+"misesVendeur": true,
+"voitMax": true,
+"telQuel": true
+}
+},
+{
+"id": "paquette-42",
+"maison": "Encan Paquette",
+"nom": "Encan simultané en 4 voies",
+"detail": "Lundi 14 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 27 véhicules",
+"url": "https://www.encanpaquette.com/fr/auctions",
+"finISO": "2026-12-14T14:00:00-05:00",
+"actif": true,
+"lots": 27,
+"vehicules": 27
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+}
+],
+"lots": [
+{
+"id": "paquette-7696",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 1,
+"block": true
+},
+"ordre": 11,
+"titre": "2016 INFINITI QX50",
+"annee": 2016,
+"marque": "Infiniti",
+"modele": "QX50",
+"type": "Auto / camionnette",
+"vin": "JN1BJ0RR5GM261606",
+"km": 115934,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": false,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.7 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 3/32 po, arrière 6/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 1re : sur le block"
+],
+[
+"No de stock",
+"GM261606"
+]
+],
+"description": "Témoins au tableau de bord : TPMS, ABS, ANTI-PATINAGE, AWD, ENTRETIEN. Dommages extérieurs : Prendre note qu’il y aura des frais de 275$ plus taxes pour la clé; Pneus avant usés croches; Pneus arrière droit endommagé; Jantes égratignées; Capot égratigné; Aile avant droite bossée; Pare-choc arrière endommagé; Pare-chocs avant endommagé; Porte arrière gauche endommagée; Aile avant gauche égratignée; Rouille sur le toit; Rail de toit égratigné; Porte avant gauche égratignée; Pare-brise égratigné; Porte avant droite égratignée. Dommages intérieurs : Cuir du siège conducteur endommagé; Voûte et pare-soleil tachés; Cuir du siège passager craquelé; Plastique de la valise égratigné. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Témoin ABS allumé",
+"neg"
+],
+[
+"Clé : 275 $ + taxes en plus",
+"neg"
+],
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Batterie à remplacer",
+"info"
+]
+],
+"fixes": [
+[
+"Clé (frais annoncés sur le lot)",
+275.0
+]
+],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7696",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=il7Q0/fs9jLc3GwCSnFn1BMRCeX33Wnf",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13121",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
+],
+"vignette": "vignettes/paquette-7696-9bf1314c1d.jpg"
+},
+{
+"id": "paquette-7707",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 1,
+"block": true
+},
+"ordre": 12,
+"titre": "2018 FORD ECOSPORT TITANE",
+"annee": 2018,
+"marque": "Ford",
+"modele": "EcoSport Titane",
+"type": "Auto / camionnette",
+"vin": "MAJ6P1WL2JC202177",
+"km": 244077,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": false,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Gris foncé, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 0/32 po, arrière 0/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Système de navigation, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 1re : sur le block"
+],
+[
+"No de stock",
+"JC202177"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Jantes égratignées; Éclat de roche sur le pare-brise; Aile arrière gauche endommagée; Lumière avant droite égratignée; Éclat de roche sur le capot; Valise rouillée; Pare-chocs arrière endommagé; Aile arrière droite égratignée; Pare-choc avant endommagé. Dommages intérieurs : Cadrage de porte égratigné; Console centrale égratignée; Voûte endommagée; Poignée de sécurité coté passager endommagée; Plastiques de la valise égratignés; Panneau de porte égratigné; Cuir endommagé. Problèmes mécaniques : Bruit au niveau du moteur; Odeur d’essence quand le moteur tourne; Pneu avant gauche vraiment usé; Statut SAAQ : inconnu. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Bruit moteur signalé",
+"neg"
+],
+[
+"Odeur d'essence moteur en marche",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pneus finis (0/32 po)",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7707",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=tLOdeS5jh3UJixH7EPgCfnMqaDp/p+ri",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13086",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/c2b/6aee1cc2b57a1818606135.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/ca1/6aee1cca1e01a418481593.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/cfb/6aee1ccfb4955218221360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/d63/6aee1cd6338c9222795394.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/e11/6aee1ce118f96010423836.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/ef7/6aee1cef7be9e498135879.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/c2b/6aee1cc2b57a1818606135.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/ca1/6aee1cca1e01a418481593.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/cfb/6aee1ccfb4955218221360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/d63/6aee1cd6338c9222795394.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/e11/6aee1ce118f96010423836.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e1c/ef7/6aee1cef7be9e498135879.jpg"
+],
+"vignette": "vignettes/paquette-7707-2d0b8aa690.jpg"
+},
+{
+"id": "paquette-7702",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 1,
+"block": true
+},
+"ordre": 13,
+"titre": "2021 KIA NIRO EV",
+"annee": 2021,
+"marque": "KIA",
+"modele": "Niro EV",
+"type": "Auto / camionnette",
+"vin": "KNDCE3LG8M5089835",
+"km": 123024,
+"prix": 900.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1000.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": false,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur électrique"
+],
+[
+"Carburant",
+"Électrique"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Couleur",
+"Bleu foncé, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 1re : sur le block"
+],
+[
+"No de stock",
+"089835"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7702",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=K8BnEQExZoKgTwrix1IAEYNl6qUdqRKB",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13207",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
+],
+"vignette": "vignettes/paquette-7702-a223a6b5b5.jpg"
+},
+{
+"id": "paquette-7693",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 1,
+"block": true
+},
+"ordre": 14,
+"titre": "2022 CAN-AM RYKER",
+"annee": 2022,
+"marque": "Can-Am",
+"modele": "RYKER",
+"type": "Moto / 3 roues",
+"vin": "3JB2JEG23NJ001565",
+"km": 11057,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": false,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"900 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 5/32 po, arrière 6/32 po"
+],
+[
+"Équipements",
+"Régulateur de vitesse"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 1re : sur le block"
+],
+[
+"No de stock",
+"NJ001565"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Panneau coté gauche égratigné; Capot délavé; Panneau du réservoir d’essence égratigné; Siège passager endommagé; Jante égratignée; Sacoche égratignée; Levier d’embrayage usé. Problèmes mécaniques : Pas au moment de l’inspection; Statut SAAQ : au rancart / à inspecter. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Statut SAAQ « au rancart » : vérification mécanique obligatoire avant de l'immatriculer",
+"neg"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7693",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=2cJbMeGg6/cizmvqNcomKxW/CL8bUNgi",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13175",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/59d/6b073459d9f7a416224932.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/600/6b07346008617586509403.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/689/6b0734689608c560750015.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/6e8/6b07346e895d4976710596.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/7c5/6b07347c5973b055098604.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/845/6b0734845b7b6025271667.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/59d/6b073459d9f7a416224932.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/600/6b07346008617586509403.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/689/6b0734689608c560750015.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/6e8/6b07346e895d4976710596.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/7c5/6b07347c5973b055098604.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/734/845/6b0734845b7b6025271667.jpg"
+],
+"vignette": "vignettes/paquette-7693-4a89d58e67.jpg"
+},
+{
+"id": "paquette-7683",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 2,
+"block": false
+},
+"ordre": 21,
+"titre": "2018 MAZDA CX-5 GS",
+"annee": 2018,
+"marque": "Mazda",
+"modele": "CX-5 GS",
+"type": "Auto / camionnette",
+"vin": "JM3KFBCMXJ0462530",
+"km": 116588,
+"prix": 800.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 900.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Rouge, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 2e dans la file"
+],
+[
+"No de stock",
+"462530"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7683",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
+],
+"vignette": "vignettes/paquette-7683-4353fe5d27.jpg"
+},
+{
+"id": "paquette-7708",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 2,
+"block": false
+},
+"ordre": 22,
+"titre": "2018 NISSAN QASHQAI",
+"annee": 2018,
+"marque": "Nissan",
+"modele": "Qashqai",
+"type": "Auto / camionnette",
+"vin": "JN1BJ1CP4JW106036",
+"km": 183516,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Couleur",
+"Bleu, intérieur beige"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 5/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Bluetooth…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 2e dans la file"
+],
+[
+"No de stock",
+"106036"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, AIR BAG, TPMS. Dommages extérieurs : Capot éclat de roche; Pare-choc avant grafigné; Aile avant gauche bossée et grafignée; Porte avant gauche écaillée; Porte arrière gauche bossée et grafignée; Aile arrière gauche grafignée; Aile arrière droite grafignée; Porte arrière droite grafignée; Aile avant droite grafignée; Jantes grafignée. Dommages intérieurs : Tapis conducteur endommagé. Problèmes mécaniques : Statut SAAQ : inconnu. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Témoin de coussin gonflable allumé",
+"neg"
+],
+[
+"Pneus usés (4/32 po)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7708",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=rjPwdXmcdZi6elmxvIMAlMlU%2BfZkPqpM",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13142",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/421/6afdb64212add734340929.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/41c/6afdb641cb28a860290808.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/448/6afdb6448e2e4424115627.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/43a/6afdb643a17ea069225102.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/456/6afdb6456229d195381746.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/4fd/6afdb64fd482e086519029.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/421/6afdb64212add734340929.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/41c/6afdb641cb28a860290808.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/448/6afdb6448e2e4424115627.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/43a/6afdb643a17ea069225102.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/456/6afdb6456229d195381746.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/db6/4fd/6afdb64fd482e086519029.jpeg"
+],
+"vignette": "vignettes/paquette-7708-83454232e9.jpg"
+},
+{
+"id": "paquette-7703",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 2,
+"block": false
+},
+"ordre": 23,
+"titre": "2021 MAZDA CX-9 GS-L",
+"annee": 2021,
+"marque": "Mazda",
+"modele": "CX-9 GS-L",
+"type": "Auto / camionnette",
+"vin": "JM3TCBCY3M0454287",
+"km": 256470,
+"prix": 500.0,
+"mises": 1,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 600.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 2e dans la file"
+],
+[
+"No de stock",
+"454287"
+]
+],
+"description": "Dommages extérieurs : Pare-choc avant endommagé; Miroir gauche endommagé; Porte arrière gauche grafignée; Pare-choc arrière grafigné; Aile arrière droite endommagée; Aile avant droite grafignée; Jantes grafignée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7703",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=Jo22lUERfeu7g8WtPGgdguxeXXRYdBuS",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13197",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
+],
+"vignette": "vignettes/paquette-7703-ce9632c3f7.jpg"
+},
+{
+"id": "paquette-7690",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 2,
+"block": false
+},
+"ordre": 24,
+"titre": "2020 SKI-DOO SUMMIT 154",
+"annee": 2020,
+"marque": "Ski-Doo",
+"modele": "SUMMIT 154",
+"type": "Motoneige",
+"vin": "2BPSCELG1LV000001",
+"km": 3367,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Bleu"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 2e dans la file"
+],
+[
+"No de stock",
+"LV000001"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Marche-pieds égratignés; Pare-choc avant égratigné et tordu; Pare-choc arrière égratigné; Collants endommagés à plusieurs endroits; Siège déchiré; Ski gauche endommagé; Ice-scratcher endommagé; Panneaux avant gauche et droit endommagés; Filet anti-poussiere endommagé; Bouton sur le guidon endommagé. Problèmes mécaniques : Chenille craqué et palettes endommagées. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Chenille endommagée",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7690",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/12882",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"vignette": "vignettes/paquette-7690-60d7e0eb39.jpg"
+},
+{
+"id": "paquette-7684",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 3,
+"block": false
+},
+"ordre": 31,
+"titre": "2018 CHEVROLET SPARK LT",
+"annee": 2018,
+"marque": "Chevrolet",
+"modele": "Spark LT",
+"type": "Auto / camionnette",
+"vin": "KL8CD6SA6JC453607",
+"km": 125158,
+"prix": 800.0,
+"mises": 4,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 900.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (1.4 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Rouge, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 6/32 po, arrière 6/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 3e dans la file"
+],
+[
+"No de stock",
+"453607"
+]
+],
+"description": "Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7684",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/?id=KRIga6fwFEmxNG2%2B8Ue7c3XckZHp608v",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13120",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
+],
+"vignette": "vignettes/paquette-7684-99e27c333e.jpg"
+},
+{
+"id": "paquette-7685",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 3,
+"block": false
+},
+"ordre": 32,
+"titre": "2019 FORD MUSTANG",
+"annee": 2019,
+"marque": "Ford",
+"modele": "Mustang",
+"type": "Auto / camionnette",
+"vin": "1FA6P8TH5K5105022",
+"km": 127370,
+"prix": 800.0,
+"mises": 4,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 900.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.3 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Manuelle"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 3e dans la file"
+],
+[
+"No de stock",
+"105022"
+]
+],
+"description": "Dommages extérieurs : Valise grafignée; Jantes grafignée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7685",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=nqqxrGidPhF+7lFg7vXHrbJyjy0lHObk",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13083",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a3a/6aedeca3a25ca659104964.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a46/6aedeca46d67e719493419.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a5b/6aedeca5ba826274192127.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a6b/6aedeca6be2b5210530798.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/aaf/6aedecaaf32e0644399248.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/af1/6aedecaf1ddbc418388647.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a3a/6aedeca3a25ca659104964.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a46/6aedeca46d67e719493419.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a5b/6aedeca5ba826274192127.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/a6b/6aedeca6be2b5210530798.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/aaf/6aedecaaf32e0644399248.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/dec/af1/6aedecaf1ddbc418388647.jpeg"
+],
+"vignette": "vignettes/paquette-7685-085ac399e0.jpg"
+},
+{
+"id": "paquette-7704",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 3,
+"block": false
+},
+"ordre": 33,
+"titre": "2021 TOYOTA RAV4 TRAIL",
+"annee": 2021,
+"marque": "Toyota",
+"modele": "RAV4 Trail",
+"type": "Auto / camionnette",
+"vin": "2T3J1RFV0MW213279",
+"km": 140538,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 1/32 po, arrière 1/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 3e dans la file"
+],
+[
+"No de stock",
+"MW213279"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Moulure de porte chrome endommagée; Jantes égratignées; Tour d’aile avant gauche égratignée; Éclats de roches sur le capot; Pare-choc avant endommagé; Porte avant gauche égratignée; Porte arrière gauche égratignée; Porte arrière droite endommagée; Miroir droit égratigné. Dommages intérieurs : Console centrale égratignée; Levier de vitesse usé; Plastiques de la valise égratignés; Panneaux de portes égratignés; Voute tachée. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (1/32 po)",
+"neg"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7704",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=60wuGpx4VEHqmUKLnm24GAAQRpgdsAzO",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13199",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
+],
+"vignette": "vignettes/paquette-7704-13ccc1df25.jpg"
+},
+{
+"id": "paquette-7691",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 3,
+"block": false
+},
+"ordre": 34,
+"titre": "2021 SKI-DOO RENEGADE XRS",
+"annee": 2021,
+"marque": "Ski-Doo",
+"modele": "RENEGADE XRS",
+"type": "Motoneige",
+"vin": "2BPSULMR9MV000010",
+"km": 8728,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 3e dans la file"
+],
+[
+"No de stock",
+"MV000010"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Pare-brise manquant; Marche-pieds égratignés; Pare-choc arrière égratigné; Skis endommagés; Pare-choc avant égratigné; Tunnel égratigné. Problèmes mécaniques : Pas au moment de l’inspection; Statut SAAQ : rancart. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Statut SAAQ « au rancart » : vérification mécanique obligatoire avant de l'immatriculer",
+"neg"
+],
+[
+"Pare-brise manquant",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7691",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13090",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg"
+],
+"vignette": "vignettes/paquette-7691-e5d449493b.jpg"
+},
+{
+"id": "paquette-7694",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 4,
+"block": false
+},
+"ordre": 41,
+"titre": "2018 FORD F-150",
+"annee": 2018,
+"marque": "Ford",
+"modele": "F-150",
+"type": "Auto / camionnette",
+"vin": "1FTFW1EG3JFC17299",
+"km": 237828,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.5 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 3/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Système d'entrée sans clé, Rétroviseurs chauffants…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 4e dans la file"
+],
+[
+"No de stock",
+"C17299"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, LUMIÈRE À FREIN À MAIN. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant écaillé; Pare-choc arrière grafigné; Porte avant droite bossée. Dommages intérieurs : Siège conducteur brûlure de cigarettes. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7694",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=zksIgp8iXun1EkpHnIUCvsWfRGnwR0Ha",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13225",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
+],
+"vignette": "vignettes/paquette-7694-4e3301722f.jpg"
+},
+{
+"id": "paquette-7686",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 4,
+"block": false
+},
+"ordre": 42,
+"titre": "2019 TOYOTA RAV4 XLE",
+"annee": 2019,
+"marque": "Toyota",
+"modele": "RAV4 XLE",
+"type": "Auto / camionnette",
+"vin": "2T3R1RFV2KW046097",
+"km": 128145,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Bleu foncé, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 8/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 4e dans la file"
+],
+[
+"No de stock",
+"KW046097"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Porte chauffeur endommagée; Porte arrière gauche égratignée; Montant de toit coté gauche endommagé; Jantes égratignées; Pare-choc arrière endommagé; Aile arrière gauche endommagée; Valise égratignée; Éclats de roche sur le capot; Pare-choc avant endommagé. Dommages intérieurs : Brûlure de cigarette sur la voute; Voûte tachée; Console centrale égratignée; Cadrages de porte endommagés; Panneaux de porte égratignés; Plastiques de la valise égratignés. Problèmes mécaniques : Transmission glisse; Batterie à changer; Prendre note que vous aurez besoin d’un remorquage pour ce véhicule. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Remorquage nécessaire",
+"neg"
+],
+[
+"Transmission qui glisse",
+"neg"
+],
+[
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7686",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=yYgj7Y6/ZyVjUyJkrrwgQkZK+sBgVM2q",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13088",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/822/6aee2a8225dd2794488616.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/889/6aee2a889df6e879941678.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/906/6aee2a906b92e397096188.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/975/6aee2a975ee56919176896.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/9fb/6aee2a9fbb992266580189.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/aa0/6aee2aaa0110a538959741.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/822/6aee2a8225dd2794488616.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/889/6aee2a889df6e879941678.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/906/6aee2a906b92e397096188.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/975/6aee2a975ee56919176896.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/9fb/6aee2a9fbb992266580189.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e2a/aa0/6aee2aaa0110a538959741.jpg"
+],
+"vignette": "vignettes/paquette-7686-1cd587aaf2.jpg"
+},
+{
+"id": "paquette-7705",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 4,
+"block": false
+},
+"ordre": 43,
+"titre": "2021 TOYOTA RAV4",
+"annee": 2021,
+"marque": "Toyota",
+"modele": "RAV4",
+"type": "Auto / camionnette",
+"vin": "2T3B1RFV7MC218002",
+"km": 93617,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"2.5"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Gris foncé, intérieur noir"
+],
+[
+"Roues",
+"CAP OEM"
+],
+[
+"Pneus",
+"avant 3/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Mirroirs électriques, Régulateur de vitesse, Vitres électriques, Bluetooth, Sièges chauffants, Vitres teintées"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 4e dans la file"
+],
+[
+"No de stock",
+"218002"
+]
+],
+"description": "Problèmes mécaniques : À inspecter. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Mécanique non évaluée (à inspecter)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7705",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=wY8n2%2Fs8bnqQrL4AnzbIi5ZxN2mHYb4a",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/11263",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+],
+"vignette": "vignettes/paquette-7705-a17ed34b38.jpg"
+},
+{
+"id": "paquette-7692",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 4,
+"block": false
+},
+"ordre": 44,
+"titre": "2021 SKI-DOO SUMMIT X 165",
+"annee": 2021,
+"marque": "Ski-Doo",
+"modele": "SUMMIT X 165",
+"type": "Motoneige",
+"vin": "2BPSTDMA7MV000008",
+"km": 5549,
+"prix": 500.0,
+"mises": 1,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 600.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Odomètre affiché",
+"3 448 milles"
+],
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 4e dans la file"
+],
+[
+"No de stock",
+"MV000008"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Pare-chocs arrière brisé (manquant); Marche-pieds égratignés; Panneaux de coté endommagé; Lumière avant droit brisé; Skis avant égratignés; Poignées endommagées; Pare-choc avant égratigné; Bouton de lumière brisé. Problèmes mécaniques : Moteur démarre mais fait un bruit anormal et n’avance pas (voir le vidéo). Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"N'avance pas",
+"neg"
+],
+[
+"Bruit moteur signalé",
+"neg"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7692",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/12603",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/b35/6a63a2b35d42c293278575.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/bb0/6a63a2bb0c91d551351935.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/c26/6a63a2c26cbff742891967.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/ca0/6a63a2ca0ff60867719702.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/d05/6a63a2d05c7cc779552201.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/dab/6a63a2daba553430292519.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/b35/6a63a2b35d42c293278575.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/bb0/6a63a2bb0c91d551351935.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/c26/6a63a2c26cbff742891967.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/ca0/6a63a2ca0ff60867719702.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/d05/6a63a2d05c7cc779552201.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6a6/3a2/dab/6a63a2daba553430292519.jpg"
+],
+"vignette": "vignettes/paquette-7692-56a43945ca.jpg"
+},
+{
+"id": "paquette-7697",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 5,
+"block": false
+},
+"ordre": 51,
+"titre": "2018 HYUNDAI ELANTRA SPORT",
+"annee": 2018,
+"marque": "Hyundai",
+"modele": "Elantra Sport",
+"type": "Auto / camionnette",
+"vin": "KMHD04LB9JU688611",
+"km": 115702,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (1.6 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 5e dans la file"
+],
+[
+"No de stock",
+"688611"
+]
+],
+"description": "Dommages extérieurs : Pare-choc avant endommagé; Porte arrière gauche rouillée; Pare-choc arrière grafigné; Porte arrière droite grafignée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7697",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=p0SLO3EcNStsypEkFjXTDTROMgkMVs5L",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13188",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+],
+"vignette": "vignettes/paquette-7697-55c15ce67e.jpg"
+},
+{
+"id": "paquette-7688",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 5,
+"block": false
+},
+"ordre": 52,
+"titre": "2019 FORD TRANSIT PASSENGER WAGON",
+"annee": 2019,
+"marque": "Ford",
+"modele": "Transit Passenger Wagon",
+"type": "Utilitaire",
+"vin": "1FBAX2CG8KKA90224",
+"km": 159239,
+"prix": 900.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1000.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.5 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Noir, intérieur gris"
+],
+[
+"Roues",
+"Acier"
+],
+[
+"Pneus",
+"avant 0/32 po, arrière 0/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Intérieur en tissu, Sièges chauffants, Vitres teintées…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 5e dans la file"
+],
+[
+"No de stock",
+"KKA90224"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Toit égratigné; Capot rouillé et bossé; Portes arrière égratignés et endommagés; Pare-choc avant égratigné; Porte arrière droite endommagée; Pare-choc arrière endommagé; Coté gauche endommagée a plusieurs endroits; Lumière arrière gauche endommagée; Lumière arrière de toit endommagée. Dommages intérieurs : Siège conducteur endommagé; Banquettes arrière endommagée; Voute tachée et endommagée; Tableau de bord endommagé a plusieurs endroits; Prises de ventilation manquantes; Panneau de porte chauffeur égratigné. Problèmes mécaniques : Difficile à démarrer; Odeur d’essence quand le moteur tourne; Prendre note que vous aurez probablement besoin d’un remorquage pour ce véhicule; Panneau solaire sur le toit mais semble débranché. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Remorquage nécessaire",
+"neg"
+],
+[
+"Difficile à démarrer",
+"neg"
+],
+[
+"Odeur d'essence moteur en marche",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pneus finis (0/32 po)",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7688",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=xG3Fj+rAoJ31GRDx9zTXCBGumwfUBMkW",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13079",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/115/6aeba01158f9d007444993.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/383/6aeba0383550b821005843.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/41c/6aeba041c837c217093385.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/4e3/6aeba04e3b6bf431116311.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/70a/6aeba070a8035728155822.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/84c/6aeba084c87e6478728623.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/115/6aeba01158f9d007444993.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/383/6aeba0383550b821005843.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/41c/6aeba041c837c217093385.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/4e3/6aeba04e3b6bf431116311.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/70a/6aeba070a8035728155822.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/ba0/84c/6aeba084c87e6478728623.jpg"
+],
+"vignette": "vignettes/paquette-7688-0c1b763768.jpg"
+},
+{
+"id": "paquette-7709",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 5,
+"block": false
+},
+"ordre": 53,
+"titre": "2023 SUBARU FORESTER WILDERNESS",
+"annee": 2023,
+"marque": "Subaru",
+"modele": "Forester Wilderness",
+"type": "Auto / camionnette",
+"vin": "JF2SKELC8PH425131",
+"km": 66492,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Blanc, intérieur gris"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 0/32 po, arrière 0/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 5e dans la file"
+],
+[
+"No de stock",
+"PH425131"
+]
+],
+"description": "Témoins au tableau de bord : CHANGEMENT DE VOIE. Dommages extérieurs : Pare-brise craqué; Pare-choc avant égratigné; Porte avant gauche égratignée; Jante égratignée. Dommages intérieurs : Console centrale égratignée; Siège conducteur endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (0/32 po)",
+"neg"
+],
+[
+"Pare-brise fissuré",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7709",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=7gbh0fTMaag+7kOYe+aUX65yQ8dQ+ei9",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13221",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+],
+"vignette": "vignettes/paquette-7709-47c8433b67.jpg"
+},
+{
+"id": "paquette-7695",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 5,
+"block": false
+},
+"ordre": 54,
+"titre": "2017 JAYCO JAYFLIGHT SLX 264BHW",
+"annee": 2017,
+"marque": "Jayco",
+"modele": "JAYFLIGHT SLX 264BHW",
+"type": "VR",
+"vin": "1UJBJ0BN0H17V2219",
+"km": null,
+"prix": 500.0,
+"mises": 1,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 600.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Portes",
+"1"
+],
+[
+"Couleur",
+"Blanc, intérieur beige"
+],
+[
+"Roues",
+"Acier"
+],
+[
+"Pneus",
+"avant 40%/32, arrière 40%/32"
+],
+[
+"Équipements",
+"Climatisation"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 5e dans la file"
+],
+[
+"No de stock",
+"H17V2219"
+]
+],
+"description": "Dommages extérieurs : Pneus craqués; Bouchon de pare-choc manquant; Joints endommagés; Tongue et vérin rouillés. Dommages intérieurs : Infiltration d’eau avant et arrière; Panneaux dans la chambre endommagée et modifiés; Store endommagé; Tablette installées sur les murs; Porte craquée; Moulure de ventilation craquée. Problèmes mécaniques : Pas de batterie. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Infiltration d'eau",
+"neg"
+],
+[
+"Batterie à remplacer",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7695",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13220",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/645/6b131b6451015516063453.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/6e6/6b131b6e64386747864078.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/7c5/6b131b7c52c2a719583122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/884/6b131b8840be2254942387.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/983/6b131b983478a957536007.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/a6b/6b131ba6bd231598168332.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/645/6b131b6451015516063453.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/6e6/6b131b6e64386747864078.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/7c5/6b131b7c52c2a719583122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/884/6b131b8840be2254942387.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/983/6b131b983478a957536007.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/31b/a6b/6b131ba6bd231598168332.jpg"
+],
+"vignette": "vignettes/paquette-7695-d32268866c.jpg"
+},
+{
+"id": "paquette-7698",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 6,
+"block": false
+},
+"ordre": 61,
+"titre": "2018 KIA SPORTAGE LX",
+"annee": 2018,
+"marque": "KIA",
+"modele": "Sportage LX",
+"type": "Auto / camionnette",
+"vin": "KNDPMCAC6J7404961",
+"km": 118632,
+"prix": 800.0,
+"mises": 4,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 900.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.4 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu, Sièges chauffants, Vitres teintées"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 6e dans la file"
+],
+[
+"No de stock",
+"404961"
+]
+],
+"description": "Dommages extérieurs : Pare-choc avant grafigné; Porte avant gauche bossée et écaillée; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7698",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=yTgcDLldxhXD1cc+QwlIvqRrMhXt7Da6",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13201",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+],
+"vignette": "vignettes/paquette-7698-52fede9a26.jpg"
+},
+{
+"id": "paquette-7701",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 6,
+"block": false
+},
+"ordre": 62,
+"titre": "2019 GMC SIERRA 1500 ELEVATION",
+"annee": 2019,
+"marque": "GMC",
+"modele": "Sierra 1500 Elevation",
+"type": "Auto / camionnette",
+"vin": "1GTU9CED6KZ227096",
+"km": 115303,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 8 cylindres (5.3 L · 8 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 5/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 6e dans la file"
+],
+[
+"No de stock",
+"227096"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant écaillé, rouillé et éclat de roche; Aile avant gauche grafignée; Bas caisse côté gauche rouillé et écaillée; Aile arrière gauche rouillée et écaillée; Pare-choc arrière écaillé; Aile arrière droite rouillée et écaillée; Tailgate bossée et grafignée; Bas caisse côté droite rouillé; Miroir droite endommagé; Aile avant droite écaillée. Problèmes mécaniques : Perte exhaust. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Échappement qui fuit",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7701",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=TLJPOzRaT4qRYHZb1oyuLEnZaOijtv7y",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13218",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1cd/6b12f11cd4c68745085146.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1e3/6b12f11e3f003741034393.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1f0/6b12f11f0ae4e693524696.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/20b/6b12f120b8d2f575509911.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/338/6b12f13389bdd173812261.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/335/6b12f13354303138707964.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1cd/6b12f11cd4c68745085146.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1e3/6b12f11e3f003741034393.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/1f0/6b12f11f0ae4e693524696.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/20b/6b12f120b8d2f575509911.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/338/6b12f13389bdd173812261.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/335/6b12f13354303138707964.jpeg"
+],
+"vignette": "vignettes/paquette-7701-6419d47bd5.jpg"
+},
+{
+"id": "paquette-7689",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 6,
+"block": false
+},
+"ordre": 63,
+"titre": "2024 CHEVROLET SILVERADO 3500HD LT",
+"annee": 2024,
+"marque": "Chevrolet",
+"modele": "Silverado 3500HD LT",
+"type": "Auto / camionnette",
+"vin": "1GC4YTEY8RF161295",
+"km": 105000,
+"prix": 25200.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 25300.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 8 cylindres (6.6 L · 8 cyl)"
+],
+[
+"Carburant",
+"Diesel"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Roues",
+"Enjoliveur OEM"
+],
+[
+"Pneus",
+"avant 6/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 6e dans la file"
+],
+[
+"No de stock",
+"RF161295"
+]
+],
+"description": "Témoins au tableau de bord : FREIN TRÈS USÉ. Dommages extérieurs : Il y a du béton de collé sur la peinture à plusieurs endroits; Aile arrière droite endommagée; Peinture endommagée sur l’aile arrière gauche; Enjoliveur avant droit endommagé; Grille avant égratignée; Pare-choc avant égratigné; Intérieur de la boîte et panneaux égratignés; Lumière dans la boîte craqué; Garde-boues arrière endommagés; Tailgate endommagé. Dommages intérieurs : Cadrages de portes avant égratignés; Panneaux de porte égratignés; Besoin d’un nettoyage complet; Volant usé. Problèmes mécaniques : Pas au moment de l’inspection; Pneus usé par bosses. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Freins à vérifier",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7689",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=RTwcxGoPSDX+6wm13CxABPQZv1NjZ7tg",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13153",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/351/6b00823515c11208200755.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/3d1/6b00823d17531177936991.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/471/6b0082471d1bd926872231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/4f4/6b00824f470e7367861164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/596/6b00825960cb2152642285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/c0b/6b0082c0bad2c549444724.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/351/6b00823515c11208200755.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/3d1/6b00823d17531177936991.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/471/6b0082471d1bd926872231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/4f4/6b00824f470e7367861164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/596/6b00825960cb2152642285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/082/c0b/6b0082c0bad2c549444724.jpg"
+],
+"vignette": "vignettes/paquette-7689-fa58151b21.jpg"
+},
+{
+"id": "paquette-7699",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 7,
+"block": false
+},
+"ordre": 71,
+"titre": "2018 MITSUBISHI OUTLANDER PHEV",
+"annee": 2018,
+"marque": "Mitsubishi",
+"modele": "Outlander PHEV",
+"type": "Auto / camionnette",
+"vin": "JA4J24A57JZ606225",
+"km": 175174,
+"prix": 500.0,
+"mises": 1,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 600.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Hybride"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"Jantes après marché"
+],
+[
+"Pneus",
+"avant 2/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 7e dans la file"
+],
+[
+"No de stock",
+"JZ606225"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Jantes dans la valise; Fenêtre arrière égratignée; Éclat de roche sur le pare-brise; Toit rouillé; Montant de toit coté gauche rouillé et bossé; Supports de toit égratigné et caoutchouc manquant; Jantes égratignées; Cadrage de fenêtre porte chauffeur endommagé; Porte arrière gauche endommagé; Pare-choc arrière égratigné; Moulure chrome égratignée; Pare-choc avant égratigné; Capot bossé; Valise rouillée. Dommages intérieurs : Cuir des sièges avant endommagé; Volant usé; Panneaux de portes égratignés; Cadrage de porte endommagé; Plastiques de la valise égratignés; Console centrale égratignée; Cadrage de porte arrière gauche rouillé. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (2/32 po)",
+"neg"
+],
+[
+"Freins à vérifier",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7699",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=cXE/wG0JxUaRi/PRXXbQ9SD+4qAndNYY",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13196",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+],
+"vignette": "vignettes/paquette-7699-2dc2ecd1d5.jpg"
+},
+{
+"id": "paquette-7687",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 7,
+"block": false
+},
+"ordre": 72,
+"titre": "2020 TOYOTA TACOMA",
+"annee": 2020,
+"marque": "Toyota",
+"modele": "Tacoma",
+"type": "Auto / camionnette",
+"vin": "5TFDZ5BN9LX051280",
+"km": 160011,
+"prix": 1000.0,
+"mises": 5,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1100.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.5 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris foncé, intérieur gris"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 7e dans la file"
+],
+[
+"No de stock",
+"LX051280"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, TRAC OFF, TPMS. Dommages extérieurs : Intérieur de la boîte égratigné; Jantes égratignées; Rouille sur le toit; Lumière arrière droite égratignée; Marche-pieds coté droit endommagé; Pare-choc avant endommagé; Rouille sur le capot; Semble avoir été mal repeint. Dommages intérieurs : Siège conducteur usé; Panneaux de portes égratignés; Levier de vitesse usé. Problèmes mécaniques : Léger claquement (voir le vidéo). Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Bruit moteur signalé",
+"neg"
+],
+[
+"Semble avoir été mal repeint",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7687",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=XHB18an1PfJcCq85iPE+mkqsoOOkf5GL",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13085",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+],
+"vignette": "vignettes/paquette-7687-42476586e0.jpg"
+},
+{
+"id": "paquette-7706",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 7,
+"block": false
+},
+"ordre": 73,
+"titre": "2025 KIA SPORTAGE LX",
+"annee": 2025,
+"marque": "KIA",
+"modele": "Sportage LX",
+"type": "Auto / camionnette",
+"vin": "KNDPU3DF3S7388130",
+"km": 25193,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Gris foncé, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 6/32 po, arrière 6/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 7e dans la file"
+],
+[
+"No de stock",
+"S7388130"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Jantes égratignées; Portes coté droit égratignées et bossées; Pare-choc arrière égratigné; Pare-choc avant égratigné; Toit égratigné; Capot égratigné. Dommages intérieurs : Plastiques de la valise égratignés; Console centrale égratignée; Tapis chauffeur endommagé; Panneau de porte égratigné; Cadrage de porte endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7706",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=qmHIMi/MqvgJlorNCHTCW1DNlOXXM9au",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13190",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/e0d/6b0dbee0ddec1640677360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/eae/6b0dbeeaedb56772404254.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/f58/6b0dbef58db33380172914.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/fd3/6b0dbefd3af1a280846020.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbf/048/6b0dbf0483c1b835672377.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbf/0d7/6b0dbf0d72492800588355.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/e0d/6b0dbee0ddec1640677360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/eae/6b0dbeeaedb56772404254.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/f58/6b0dbef58db33380172914.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbe/fd3/6b0dbefd3af1a280846020.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbf/048/6b0dbf0483c1b835672377.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/dbf/0d7/6b0dbf0d72492800588355.jpg"
+],
+"vignette": "vignettes/paquette-7706-dafde680a5.jpg"
+},
+{
+"id": "paquette-7700",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 8,
+"block": false
+},
+"ordre": 81,
+"titre": "2018 VOLKSWAGEN GOLF",
+"annee": 2018,
+"marque": "Volkswagen",
+"modele": "Golf",
+"type": "Auto / camionnette",
+"vin": "3VWB17AU5JM281532",
+"km": 158606,
+"prix": 700.0,
+"mises": 1,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (1.8 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Manuelle"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Couleur",
+"Gris, intérieur noir"
+],
+[
+"Roues",
+"Jobber"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 8e dans la file"
+],
+[
+"No de stock",
+"281532"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, TPMS. Dommages extérieurs : Pare-brise fissuré; Toit écaillé; Capot écaillé; Emblème avant manquant; Bas caisse côté gauche bossé; Porte avant gauche privée manquante; Aile arrière gauche rouillée; Pare-choc arrière pièce manquante; Aile arrière droite rouillée; Bas caisse côté droit bossé. Problèmes mécaniques : Perte exhaust. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Échappement qui fuit",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7700",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=CvK6e/ZUHGOVe3WOm4ZNu6uAdiac0wVT",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13187",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2e8/6b0db02e8a425161075234.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2b9/6b0db02b99794993423034.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2da/6b0db02dab459331244149.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2f9/6b0db02f9b57e190424676.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/480/6b0db04801891697411322.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/45d/6b0db045dc7ea677312019.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2e8/6b0db02e8a425161075234.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2b9/6b0db02b99794993423034.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2da/6b0db02dab459331244149.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/2f9/6b0db02f9b57e190424676.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/480/6b0db04801891697411322.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db0/45d/6b0db045dc7ea677312019.jpeg"
+],
+"vignette": "vignettes/paquette-7700-4918f88145.jpg"
+},
+{
+"id": "atlas-1588061",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26208",
+"titre": "2021 WESTERN STAR 4900",
+"annee": 2021,
+"marque": "Western Star",
+"modele": "4900",
+"type": "Camion lourd",
+"vin": "5KJJAEFG4MPML7146",
+"km": 576817,
+"prix": 15000.0,
+"mises": 2,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:00:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie,Quebec,Canada",
+"details": [
+[
+"Moteur",
+"CUMMINS X15-565HP"
+],
+[
+"Transmission",
+"RTLO20918B-18 speeds"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"16x46"
+],
+[
+"Empattement",
+"244"
+]
+],
+"description": "Airliner suspension.",
+"raison": "",
+"drapeaux": [],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1588061/2021-WESTERN-STAR-4900",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261205/ac3559d8-982f-40ec-892a-7562594f13ce_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/3d009aa7-f23f-4ee3-9dd2-4f9d71499cb0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/8f7387a9-10c8-4573-99ea-11cb4b794007_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/1869d202-342e-41be-afea-58076b3c8788_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/af7d6238-b5ce-4f91-b9aa-39dfc71da80e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/104cbbf8-e753-46c2-b7c8-5369366937fe_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261205/ac3559d8-982f-40ec-892a-7562594f13ce_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/3d009aa7-f23f-4ee3-9dd2-4f9d71499cb0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/8f7387a9-10c8-4573-99ea-11cb4b794007_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/1869d202-342e-41be-afea-58076b3c8788_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/af7d6238-b5ce-4f91-b9aa-39dfc71da80e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261205/104cbbf8-e753-46c2-b7c8-5369366937fe_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1588061-ef16fba8b3.jpg"
+},
+{
+"id": "atlas-1585629",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26230",
+"titre": "2019 PETERBILT 389",
+"annee": 2019,
+"marque": "Peterbilt",
+"modele": "389",
+"type": "Camion lourd",
+"vin": "1XPXDP9XXKD622627",
+"km": 812452,
+"prix": 17500.0,
+"mises": 3,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:02:00-05:00",
+"lieu": "Sherbrooke, Québec",
+"lieuCarte": "Sherbrooke, Qc, Canada",
+"details": [
+[
+"Moteur",
+"PACCAR MX-13-510hp"
+],
+[
+"Transmission",
+"RTLO018918B -18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"13.2xSUPER40"
+],
+[
+"Empattement",
+"244"
+]
+],
+"description": "Prise de force (PTO) à deux voies Inspection SAAQ valide jusqu'en Septembre 2027 Réparations récentes (factures disponibles) : Transmission, radiateur, arbres à cames, embrayage, alignement et pneus neufs. Les deux réservoirs d'essence sont bossés",
+"raison": "",
+"drapeaux": [
+[
+"Factures disponibles",
+"pos"
+],
+[
+"Inspection mécanique valide jusqu'en septembre 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1585629/2019-PETERBILT-389",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261202/132a592c-caba-4707-a445-cd0cb87d69c7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/db59dfb5-6022-4c9a-8dd0-b4b4da900996_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/36853c90-e92d-447f-92cb-5e13fc83e621_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/dab54aa9-b6f8-41d8-8fe4-545ba7ab480f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/9fa43ba8-b79c-40a8-8bf6-c278618d860e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/f01ddb11-97b5-4254-9b7a-afa5eccb40cb_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261202/132a592c-caba-4707-a445-cd0cb87d69c7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/db59dfb5-6022-4c9a-8dd0-b4b4da900996_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/36853c90-e92d-447f-92cb-5e13fc83e621_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/dab54aa9-b6f8-41d8-8fe4-545ba7ab480f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/9fa43ba8-b79c-40a8-8bf6-c278618d860e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261202/f01ddb11-97b5-4254-9b7a-afa5eccb40cb_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1585629-bdbc72bcbc.jpg"
+},
+{
+"id": "atlas-1583937",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26222",
+"titre": "2024 KENWORTH W900L 100th anniversary",
+"annee": 2024,
+"marque": "Kenworth",
+"modele": "W900L 100th anniversary",
+"type": "Camion lourd",
+"vin": "1XKWD40X1RR984582",
+"km": 243380,
+"prix": 75000.0,
+"mises": 4,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:04:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"Cummins X15-565HP"
+],
+[
+"Transmission",
+"RTLO018918B -18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.58"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"280"
+]
+],
+"description": "Édition limitée 100eme anniversaire Couchette AEROCAB diamant de 86po Inspection SAAQ valide jusqu'en Avril 2027",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en avril 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1583937/2024-KENWORTH-W900L-100th-anniversary",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/a4792084-1490-41f8-acfc-f70d1314a9dc_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/e92e0a92-87aa-4843-b433-e432ee48da9f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b2210987-c726-4a4e-a50c-db1c1213a7bd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/76b8a99a-48bc-470b-b3a8-f0e33c52753b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/7ca4f5ab-fc7c-439b-aa41-6eb6e4bcb6d6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b73d0afe-37b4-4814-9957-210acff6f768_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/a4792084-1490-41f8-acfc-f70d1314a9dc_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/e92e0a92-87aa-4843-b433-e432ee48da9f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b2210987-c726-4a4e-a50c-db1c1213a7bd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/76b8a99a-48bc-470b-b3a8-f0e33c52753b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/7ca4f5ab-fc7c-439b-aa41-6eb6e4bcb6d6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b73d0afe-37b4-4814-9957-210acff6f768_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1583937-14ccf353c2.jpg"
+},
+{
+"id": "atlas-1582974",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26199",
+"titre": "2020 KENWORTH W900L",
+"annee": 2020,
+"marque": "Kenworth",
+"modele": "W900L",
+"type": "Camion lourd",
+"vin": "1XKWD40X7LR968572",
+"km": 953351,
+"prix": 27000.0,
+"mises": 3,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:06:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"Cummins X15-565HP"
+],
+[
+"Transmission",
+"RTLO018918B -18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"252"
+]
+],
+"description": "Inspection SAAQ valide jusqu'en Octobre 2027 Heures moteur : 16333",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en octobre 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1582974/2020-KENWORTH-W900L",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/daf26089-89b1-410b-beae-be6afde44848_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b94075d0-7979-4a92-9f46-99d15c6d3fc0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/55a1e675-fc49-40ba-80ef-a179ebafa0a4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/69f26224-4545-4b4f-9b35-8e10f40dfc3c_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/f7b2ee83-b85e-43fa-a2d3-9426af6c0281_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/cf4fd09f-136a-4336-b032-4db8d85d66d4_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/daf26089-89b1-410b-beae-be6afde44848_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/b94075d0-7979-4a92-9f46-99d15c6d3fc0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/55a1e675-fc49-40ba-80ef-a179ebafa0a4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/69f26224-4545-4b4f-9b35-8e10f40dfc3c_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/f7b2ee83-b85e-43fa-a2d3-9426af6c0281_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/cf4fd09f-136a-4336-b032-4db8d85d66d4_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1582974-5f8bc4e063.jpg"
+},
+{
+"id": "atlas-1581314",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26223",
+"titre": "2024 KENWORTH W900L 100th anniversary",
+"annee": 2024,
+"marque": "Kenworth",
+"modele": "W900L 100th anniversary",
+"type": "Camion lourd",
+"vin": "1XKWD40X9RR978304",
+"km": 307669,
+"prix": 61000.0,
+"mises": 2,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:08:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"CUMMINS X15-500HP"
+],
+[
+"Transmission",
+"EATON RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.58"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"265"
+]
+],
+"description": "Sleeper 86'' Aerocab Inspection SAAQ valide jusqu'en Avril 2027",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en avril 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1581314/2024-KENWORTH-W900L-100th-anniversary",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/03eff481-212f-4062-a49c-7daa184f5473_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/189f6a02-6925-4c74-a42d-20ce9d9b3dd6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/f2e2ad5d-0d0c-460d-bdd1-46b3a3683c3e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/16971ab1-012c-4113-9a0a-df87f1147fb7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/87bc390c-3ec1-481e-ae96-d2eafdc9815e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/7ede2f31-9d25-4a1f-985b-b760ff189e5d_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261127/03eff481-212f-4062-a49c-7daa184f5473_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/189f6a02-6925-4c74-a42d-20ce9d9b3dd6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/f2e2ad5d-0d0c-460d-bdd1-46b3a3683c3e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/16971ab1-012c-4113-9a0a-df87f1147fb7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/87bc390c-3ec1-481e-ae96-d2eafdc9815e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261127/7ede2f31-9d25-4a1f-985b-b760ff189e5d_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1581314-e36376f1b1.jpg"
+},
+{
+"id": "atlas-1579651",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26229",
+"titre": "2011 KENWORTH T-800 WITH HIAB 335K-4 BOOM TRUCK",
+"annee": 2011,
+"marque": "Kenworth",
+"modele": "T-800 WITH HIAB 335K-4 BOOM TRUCK",
+"type": "Camion lourd",
+"vin": "1NKDL00X7BJ946226",
+"km": 618751,
+"prix": 5000.0,
+"mises": 0,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:10:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"ISM-425HP"
+],
+[
+"Transmission",
+"F016E318B-VXP"
+],
+[
+"Différentiel",
+"Full Lock_4.30"
+],
+[
+"Essieux",
+"18X16X46"
+],
+[
+"Empattement",
+"230"
+]
+],
+"description": "Heures moteur : 26 942 Camion à flèche, flèche de modèle : HIAB 335K-4 Inspection SAAQ valide jusqu'en Février 2027",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en février 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1579651/2011-KENWORTH-T800-WITH-HIAB-335K4-BOOM-TRUCK",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261126/0a1ed664-09e0-4628-b19e-1786b6ebca0f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/d624c966-b92b-40d9-aab8-384a028ef848_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/87f43a04-642c-45ae-bc92-cfbb22081b34_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/75cac19f-084c-406f-9d12-9a282fd5bd04_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/d607e69c-6071-4b31-835a-43214cd9cac8_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/1b77e4b7-c1a9-4c88-8e0c-7b07b3d58090_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261126/0a1ed664-09e0-4628-b19e-1786b6ebca0f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/d624c966-b92b-40d9-aab8-384a028ef848_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/87f43a04-642c-45ae-bc92-cfbb22081b34_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/75cac19f-084c-406f-9d12-9a282fd5bd04_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/d607e69c-6071-4b31-835a-43214cd9cac8_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261126/1b77e4b7-c1a9-4c88-8e0c-7b07b3d58090_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1579651-749df34852.jpg"
+},
+{
+"id": "atlas-1559648",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26163",
+"titre": "2023 KENWORTH W990",
+"annee": 2023,
+"marque": "Kenworth",
+"modele": "W990",
+"type": "Camion lourd",
+"vin": "1XK1D40X2PJ999873",
+"km": 634029,
+"prix": 25000.0,
+"mises": 1,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:12:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"Cummins X15-500HP"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_TBA"
+],
+[
+"Essieux",
+"14.6x46"
+],
+[
+"Empattement",
+"250"
+]
+],
+"description": "Garanties 2028 (à venir) Inspection SAAQ valide jusqu'en Mars 2027 Heures moteur : 9804 heures",
+"raison": "",
+"drapeaux": [
+[
+"Garantie mentionnée",
+"pos"
+],
+[
+"Inspection mécanique valide jusqu'en mars 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1559648/2023-KENWORTH-W990",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4f509492-8d75-4ad1-a216-a703b382c14b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/bc59f6e9-9f26-4dac-8916-bc11fb320aaa_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/2bdb4a6a-4c0a-46d8-89d5-06ac04303b9c_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/218e93b6-3cbc-4534-978c-7b50bfdbd0c5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/cc259725-6874-4fc2-9a9a-f2f8c8be050d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e1b53722-24b3-4fde-91b5-7379a4856109_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4f509492-8d75-4ad1-a216-a703b382c14b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/bc59f6e9-9f26-4dac-8916-bc11fb320aaa_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/2bdb4a6a-4c0a-46d8-89d5-06ac04303b9c_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/218e93b6-3cbc-4534-978c-7b50bfdbd0c5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/cc259725-6874-4fc2-9a9a-f2f8c8be050d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e1b53722-24b3-4fde-91b5-7379a4856109_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1559648-d13dfe57f2.jpg"
+},
+{
+"id": "atlas-1561142",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26210",
+"titre": "2000 KENWORTH T800 WITH ATLAS 240.2E BOOM TRUCK",
+"annee": 2000,
+"marque": "Kenworth",
+"modele": "T800 WITH ATLAS 240.2E BOOM TRUCK",
+"type": "Camion lourd",
+"vin": "1NKDLU0X3YJ959782",
+"km": 484814,
+"prix": 10000.0,
+"mises": 0,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:14:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"CATERPILLAR C12-380HP"
+],
+[
+"Transmission",
+"RTO-14908LL 10 SPEEDS manual"
+],
+[
+"Différentiel",
+"Full lock_4.88"
+],
+[
+"Essieux",
+"18x46"
+],
+[
+"Empattement",
+"TBA"
+]
+],
+"description": "Heures moteur : 206 750 Châssis double Inspection SAAQ valide jusqu'en Mai 2027",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en mai 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1561142/2000-KENWORTH-T800-WITH-ATLAS-2402E-BOOM-TRUCK",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c3f7da30-a391-496d-8069-552ee2684582_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c3748083-2047-4488-912f-0da21d2de548_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/99805ca8-446c-40e9-9daf-99fbf7f6e6bd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/55a3519a-3a29-4ee1-8cd1-7a46a2e77841_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f6bce717-bc72-45d1-b657-493b312b0211_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/652d0f98-2b33-4fc0-a8b5-1687734442e3_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c3f7da30-a391-496d-8069-552ee2684582_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c3748083-2047-4488-912f-0da21d2de548_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/99805ca8-446c-40e9-9daf-99fbf7f6e6bd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/55a3519a-3a29-4ee1-8cd1-7a46a2e77841_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f6bce717-bc72-45d1-b657-493b312b0211_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/652d0f98-2b33-4fc0-a8b5-1687734442e3_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1561142-e0f3965e77.jpg"
+},
+{
+"id": "atlas-1562636",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26209",
+"titre": "2012 FREIGHTLINER FM2 WITH ATLAS 345.2 BOOM TRUCK",
+"annee": 2012,
+"marque": "Freightliner",
+"modele": "FM2 WITH ATLAS 345.2 BOOM TRUCK",
+"type": "Camion lourd",
+"vin": "1FVHC5DV4CHBH5907",
+"km": 369941,
+"prix": 18500.0,
+"mises": 18,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:16:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"DETROIT DD13-410HP"
+],
+[
+"Transmission",
+"Allison RDS-4500 (6-speed)"
+],
+[
+"Différentiel",
+"Full lock_4.3"
+],
+[
+"Essieux",
+"18x46"
+],
+[
+"Empattement",
+"304"
+]
+],
+"description": "Suspension de type : Air Liner Châssis double 12 roues Inspection SAAQ valide jusqu'en Janvier 2027 Grue de marque et modèle : ATLAS 345,2 Portée horizontale maximale : 19.6 m (64.31 pieds) Capacité de levage maximale : 2.2 t (4,850 lbs) à portée maximale Moment de levage : 229.0 kNm (168,910 pieds-lbs) Pression de service : 345 bar (~5,000 psi)",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en janvier 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1562636/2012-FREIGHTLINER-FM2-WITH-ATLAS-3452-BOOM-TRUCK",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e6aae4c2-a19a-4b09-a16b-9f68e3eb1b5a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c29b3b29-1b9f-40e5-8ed6-44a9db673fb1_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/0755b00f-79e5-4730-862a-8d13e25f225f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3f73f44b-f9e1-4737-bf51-4c52aaea4608_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4ce7894e-18e4-41bb-871b-006f0f39cb6b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/946b99a6-f9a5-4531-9604-190b68d1d966_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e6aae4c2-a19a-4b09-a16b-9f68e3eb1b5a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/c29b3b29-1b9f-40e5-8ed6-44a9db673fb1_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/0755b00f-79e5-4730-862a-8d13e25f225f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3f73f44b-f9e1-4737-bf51-4c52aaea4608_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4ce7894e-18e4-41bb-871b-006f0f39cb6b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/946b99a6-f9a5-4531-9604-190b68d1d966_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1562636-072a0e8d62.jpg"
+},
+{
+"id": "atlas-1564242",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26212",
+"titre": "2008 PETERBILT PB340 24.5 FEET PLATFORM WITH ATLAS  250.2 BOOM TRUCK",
+"annee": 2008,
+"marque": "Peterbilt",
+"modele": "PB340 24.5 FEET PLATFORM WITH ATLAS  250.2 BOOM TRUCK",
+"type": "Camion lourd",
+"vin": "2NPRLN0X58M745102",
+"km": 231398,
+"prix": 5000.0,
+"mises": 0,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:18:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie,Quebec,Canada",
+"details": [
+[
+"Moteur",
+"PACCAR PX-8 330HP"
+],
+[
+"Transmission",
+"RTO-11908LL 8-speed manual"
+],
+[
+"Différentiel",
+"Full lock_4.78"
+],
+[
+"Essieux",
+"TBA front X 46"
+],
+[
+"Empattement",
+"TBA"
+]
+],
+"description": "Inspection de la SAAQ valide jusqu'en février 2027 Camion Grue de marque ATLAS 250.2 Fourches universelles et pour panneaux de matériaux de construction de marque KINSHOFER KM 461 Voir les spécifications supplémentaires dans les documents additionnels",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en février 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1564242/2008-PETERBILT-PB340-245-FEET-PLATFORM-WITH-ATLAS-2502-BOOM-TRUCK",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/abd87e35-ddc2-4e0f-827c-1058d94292af_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/bef762cc-633b-4512-9a4f-47ad47f576e4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/552f607e-7a64-4081-ba50-7994231056e6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9e4557de-75cc-4a0c-8d8b-05867640cdd8_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3be8d315-4167-4e50-b297-03d476c62440_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/b0cc0081-d6cf-40e3-aa2c-8f559f12e36a_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/abd87e35-ddc2-4e0f-827c-1058d94292af_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/bef762cc-633b-4512-9a4f-47ad47f576e4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/552f607e-7a64-4081-ba50-7994231056e6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9e4557de-75cc-4a0c-8d8b-05867640cdd8_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3be8d315-4167-4e50-b297-03d476c62440_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/b0cc0081-d6cf-40e3-aa2c-8f559f12e36a_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1564242-e8b83dafc7.jpg"
+},
+{
+"id": "atlas-1575163",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26151",
+"titre": "2006 FREIGHTLINER M2-112 BOOM TRUCK",
+"annee": 2006,
+"marque": "Freightliner",
+"modele": "M2-112 BOOM TRUCK",
+"type": "Camion lourd",
+"vin": "1FVHC5CV96HV81043",
+"km": null,
+"prix": 10000.0,
+"mises": 0,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:20:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie,Quebec,Canada",
+"details": [
+[
+"Moteur",
+"MBE4000-435HP"
+],
+[
+"Transmission",
+"RT0-14908LL-8-speed Manual transmission"
+],
+[
+"Différentiel",
+"Full lock_4.33"
+],
+[
+"Essieux",
+"20x40"
+],
+[
+"Empattement",
+"281"
+]
+],
+"description": "HIAB 335K-4 CLX boom Meritor RT-40-145",
+"raison": "",
+"drapeaux": [],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1575163/2006-FREIGHTLINER-M2112-BOOM-TRUCK",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/7292830f-43e7-419d-bc7b-bcee499baf09_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a6289a26-5bee-4c8c-8634-8d46d99ae145_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/56b38310-23e5-4bbb-b8ce-b32bce6102de_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9d6f264a-111f-4607-a142-1cb386ddb09b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8c68bde2-02e2-49e9-bbbc-7c60590f6e01_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/49eb6865-3fea-4946-9195-8f27af9027e9_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/7292830f-43e7-419d-bc7b-bcee499baf09_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a6289a26-5bee-4c8c-8634-8d46d99ae145_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/56b38310-23e5-4bbb-b8ce-b32bce6102de_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9d6f264a-111f-4607-a142-1cb386ddb09b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8c68bde2-02e2-49e9-bbbc-7c60590f6e01_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/49eb6865-3fea-4946-9195-8f27af9027e9_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1575163-72d6a31dbe.jpg"
+},
+{
+"id": "atlas-1565535",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26204",
+"titre": "2021 KENWORTH T800",
+"annee": 2021,
+"marque": "Kenworth",
+"modele": "T800",
+"type": "Camion lourd",
+"vin": "3WKDDP0X6MF971928",
+"km": 410000,
+"prix": 25000.0,
+"mises": 1,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:22:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"PACCAR MX13-510hp"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"202"
+]
+],
+"description": "Suspension de marque AG460 Kit hydraulique (wet kit) Le réservoir a été traité avec le produit X-PROTECT Pneus de marque Michelin Inspection de la SAAQ valide jusqu'en Janvier 2027",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en janvier 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1565535/2021-KENWORTH-T800",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/1443b54e-36aa-40ec-bf75-3ec4b207efa9_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ac1f35c6-071f-40a6-8615-d8a399d51cd3_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/085c9c20-854a-4232-8a35-8dc44d106c18_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8788c4f2-02c3-437e-b46b-b802e7ddc26a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/d5b16220-82ad-4dea-9558-70a0605c976d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a415245f-132f-4e32-872b-abc846388fae_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/1443b54e-36aa-40ec-bf75-3ec4b207efa9_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ac1f35c6-071f-40a6-8615-d8a399d51cd3_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/085c9c20-854a-4232-8a35-8dc44d106c18_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8788c4f2-02c3-437e-b46b-b802e7ddc26a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/d5b16220-82ad-4dea-9558-70a0605c976d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a415245f-132f-4e32-872b-abc846388fae_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1565535-106ac6fa0f.jpg"
+},
+{
+"id": "atlas-1567065",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26194",
+"titre": "2022 WESTERN STAR 4900",
+"annee": 2022,
+"marque": "Western Star",
+"modele": "4900",
+"type": "Camion lourd",
+"vin": "5KJJAED19NPMW0468",
+"km": 702818,
+"prix": 27000.0,
+"mises": 3,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:24:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie,Quebec,Canada",
+"details": [
+[
+"Moteur",
+"DETROIT DD16-560HP"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"16x46"
+],
+[
+"Empattement",
+"244"
+]
+],
+"description": "Garantie prolongée du châssis valide jusqu'en Mai 2027 ou 966,000 km Inspection de la SAAQ valide jusqu'en Juin 2027",
+"raison": "",
+"drapeaux": [
+[
+"Garantie mentionnée",
+"pos"
+],
+[
+"Inspection mécanique valide jusqu'en juin 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1567065/2022-WESTERN-STAR-4900",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/fc7758f6-b244-4250-8da9-b1cc3f1009c5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/24e509f8-463e-4fa5-b656-31707a792fe6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/98836d76-227c-45a8-87c1-19d3bca3ff6e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/1682e50b-39e6-4c96-ab6d-e5c01779facf_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a811b74a-78e1-4426-bda7-bb02c66d7eaf_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9df4fc7e-5eb2-4372-a94d-d5509d5d399c_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/fc7758f6-b244-4250-8da9-b1cc3f1009c5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/24e509f8-463e-4fa5-b656-31707a792fe6_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/98836d76-227c-45a8-87c1-19d3bca3ff6e_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/1682e50b-39e6-4c96-ab6d-e5c01779facf_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a811b74a-78e1-4426-bda7-bb02c66d7eaf_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/9df4fc7e-5eb2-4372-a94d-d5509d5d399c_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1567065-f8ad473436.jpg"
+},
+{
+"id": "atlas-1568396",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26205",
+"titre": "2022 KENWORTH W900",
+"annee": 2022,
+"marque": "Kenworth",
+"modele": "W900",
+"type": "Camion lourd",
+"vin": "1XKWDP0X9NR983496",
+"km": 567002,
+"prix": 32500.0,
+"mises": 5,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:26:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"PACCAR MX13-510hp"
+],
+[
+"Transmission",
+"FO18E318BMXP Ultrashift+(automatic)"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"220"
+]
+],
+"description": "Suspension de marque AG460 Kit hydraulique (Wet Kit) Réservoir a été traité avec le produit X-PROTECT Pneus de la marque Michelin Problème avec la vitre du côté passager Nombre d'heures moteur : 11253,3 Inspection de la SAAQ valide jusqu'en Février 2027.",
+"raison": "",
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en février 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1568396/2022-KENWORTH-W900",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ffd11052-bdba-4036-9c0b-93bf8f353bc4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f51d3c55-60ee-47d4-b2ce-15bacfb9010d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e84ab39f-0fab-4a1f-b5c9-83d55678d05f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/09c49c81-7333-4c8c-a881-0bea865ea490_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/177ed4b7-62b5-4bca-a9c6-ca5640ce986b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/afcce6c2-fe35-4d13-a7db-37376de80af1_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ffd11052-bdba-4036-9c0b-93bf8f353bc4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f51d3c55-60ee-47d4-b2ce-15bacfb9010d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/e84ab39f-0fab-4a1f-b5c9-83d55678d05f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/09c49c81-7333-4c8c-a881-0bea865ea490_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/177ed4b7-62b5-4bca-a9c6-ca5640ce986b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/afcce6c2-fe35-4d13-a7db-37376de80af1_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1568396-3ba554baed.jpg"
+},
+{
+"id": "atlas-1569599",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26203",
+"titre": "2019 KENWORTH T880",
+"annee": 2019,
+"marque": "Kenworth",
+"modele": "T880",
+"type": "Camion lourd",
+"vin": "1XKZDP0X0KJ959837",
+"km": 542000,
+"prix": 25000.0,
+"mises": 0,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:28:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"PACCAR MX13-510hp"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.91"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"203"
+]
+],
+"description": "Filtre à particules diesel retiré (DPF deleted) Suspension de marque AG460 Kit hydraulique (Wet kit) Réservoir a été traité avec le produit X-PROTECT Pneus de la marque Michelin Les demi-vitesses ne s'enclenchent pas Manque une lumière à l'avant Inspection SAAQ valide jusqu'en Mars 2027",
+"raison": "",
+"drapeaux": [
+[
+"Système antipollution retiré (DPF/EGR)",
+"neg"
+],
+[
+"Inspection mécanique valide jusqu'en mars 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1569599/2019-KENWORTH-T880",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ba87f393-382a-449d-a38c-b20b888f51f5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/317fb45b-b9c6-4bbf-8c7d-bc1ab6a9238b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5fa5c9a5-5b32-4d1e-bbd7-aefc780e88fa_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/6f98a137-890b-4d80-9ecf-ef65064c54ad_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8e6b7b00-ddd1-4697-b1c5-20775a71e45a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a5f15048-e3af-4253-8fcd-348d81b36919_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/ba87f393-382a-449d-a38c-b20b888f51f5_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/317fb45b-b9c6-4bbf-8c7d-bc1ab6a9238b_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5fa5c9a5-5b32-4d1e-bbd7-aefc780e88fa_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/6f98a137-890b-4d80-9ecf-ef65064c54ad_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8e6b7b00-ddd1-4697-b1c5-20775a71e45a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a5f15048-e3af-4253-8fcd-348d81b36919_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1569599-61190fde85.jpg"
+},
+{
+"id": "atlas-1569979",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26200",
+"titre": "2018 KENWORTH W900L VGA",
+"annee": 2018,
+"marque": "Kenworth",
+"modele": "W900L VGA",
+"type": "Camion lourd",
+"vin": "1XKWD49X3JJ993354",
+"km": 1392460,
+"prix": 26000.0,
+"mises": 2,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:30:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"Cummins X15-500HP"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"Full lock_3.55"
+],
+[
+"Essieux",
+"12x40"
+],
+[
+"Empattement",
+"270"
+]
+],
+"description": "Véhicule gravement accidenté (VGA) Comme à l'état neuf Moteur reconstruit à 725,000 km (Factures disponibles) Kit hydraulique (wet kit) Pneus neufs La peinture a seulement 5 ans Inspection SAAQ valide jusqu'en Mai 2027",
+"raison": "",
+"drapeaux": [
+[
+"VGA (gravement accidenté)",
+"neg"
+],
+[
+"Moteur reconstruit (vérifiez les factures)",
+"info"
+],
+[
+"Factures disponibles",
+"pos"
+],
+[
+"Inspection mécanique valide jusqu'en mai 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1569979/2018-KENWORTH-W900L-VGA",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4d802c18-d82b-448e-9cca-eca60b2e76a9_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/08bf9f2e-8b9b-42eb-9a15-746cb6d01d23_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/7fe86814-e22f-4dac-a3bb-71e8c58a31e2_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a2a1fe83-26ee-443b-9dc3-dc7cfeda2c8d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/899899c6-66ef-4e4b-9c85-c0526a5bac4a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/fc3a5261-04a8-4835-ac0f-50aff93c48a8_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/4d802c18-d82b-448e-9cca-eca60b2e76a9_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/08bf9f2e-8b9b-42eb-9a15-746cb6d01d23_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/7fe86814-e22f-4dac-a3bb-71e8c58a31e2_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/a2a1fe83-26ee-443b-9dc3-dc7cfeda2c8d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/899899c6-66ef-4e4b-9c85-c0526a5bac4a_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/fc3a5261-04a8-4835-ac0f-50aff93c48a8_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1569979-ae1357d3f0.jpg"
+},
+{
+"id": "atlas-1572673",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26191",
+"titre": "2016 PETERBILT 389",
+"annee": 2016,
+"marque": "Peterbilt",
+"modele": "389",
+"type": "Camion lourd",
+"vin": "1XPXDP9X8GD344821",
+"km": 1799603,
+"prix": 12500.0,
+"mises": 6,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:32:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"PACCAR MX13-510hp"
+],
+[
+"Transmission",
+"RTLO18918B - 18 Speed"
+],
+[
+"Différentiel",
+"3.36"
+],
+[
+"Essieux",
+"12x40"
+],
+[
+"Empattement",
+"260"
+]
+],
+"description": "Moteur reconstruit en octobre 2025 à 1,673,093 km (factures disponibles sur demande) Inspection SAAQ valide jusqu'en avril 2027",
+"raison": "",
+"drapeaux": [
+[
+"Moteur reconstruit (vérifiez les factures)",
+"info"
+],
+[
+"Factures disponibles",
+"pos"
+],
+[
+"Inspection mécanique valide jusqu'en avril 2027",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1572673/2016-PETERBILT-389",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8e557fc5-e8aa-453f-93d2-e53e869a69c4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/63232d8d-091d-4379-8494-c6b4efd10612_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f947b4e6-97f1-4b29-8e85-b8f11a1c1541_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3d659f0d-69ec-43e7-a008-4dd2f2ccc1ca_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/27f207af-35a9-40b8-a1fb-41c09e37a66d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5ee5e19a-f611-4175-afe2-ef4859b00db9_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/8e557fc5-e8aa-453f-93d2-e53e869a69c4_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/63232d8d-091d-4379-8494-c6b4efd10612_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f947b4e6-97f1-4b29-8e85-b8f11a1c1541_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/3d659f0d-69ec-43e7-a008-4dd2f2ccc1ca_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/27f207af-35a9-40b8-a1fb-41c09e37a66d_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5ee5e19a-f611-4175-afe2-ef4859b00db9_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1572673-3c53d60c23.jpg"
+},
+{
+"id": "atlas-1574041",
+"encan": "Encan Atlas",
+"evId": "event-1558203",
+"evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
+"lot": "26164",
+"titre": "2019 INTERNATIONAL LT625",
+"annee": 2019,
+"marque": "International",
+"modele": "LT625",
+"type": "Camion lourd",
+"vin": "3HSDZAPT3KN370938",
+"km": 997842,
+"prix": 20000.0,
+"mises": 3,
+"reserve": "Reserve Price Not Met",
+"finISO": "2026-12-16T13:34:00-05:00",
+"lieu": "Lanoraie, Québec",
+"lieuCarte": "Lanoraie, Quebec, Canada",
+"details": [
+[
+"Moteur",
+"Cummins X15-500HP"
+],
+[
+"Transmission",
+"RTLO18918B-18 speeds"
+],
+[
+"Différentiel",
+"Full lock_3.58"
+],
+[
+"Essieux",
+"13.2x46"
+],
+[
+"Empattement",
+"230"
+]
+],
+"description": "Suspension de marque Hendrickson Cabine couchette à toit mi-haut de 68po Le radiateur a été changé à 809,796 km / 503,183 miles",
+"raison": "",
+"drapeaux": [],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1574041/2019-INTERNATIONAL-LT625",
+"fmode": "atlas",
+"frais": null,
+"photos": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/afd8b780-61ff-42c4-9237-47592fc7ba45_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/28e9b430-db23-4b80-b93c-fa2c4e535b38_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/00244cb4-e49c-4606-903e-00a4fbf5006f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5b7fface-6db0-420f-bd5f-165335b42edd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f2b1a46a-b15d-426b-841c-25e1f5c46dc0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/71c31304-76fd-4256-be03-97fd6491fd23_largesize.jpg"
+],
+"photosSource": [
+"https://event.encanatlasauction.com/Content/listingImages/20261119/afd8b780-61ff-42c4-9237-47592fc7ba45_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/28e9b430-db23-4b80-b93c-fa2c4e535b38_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/00244cb4-e49c-4606-903e-00a4fbf5006f_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/5b7fface-6db0-420f-bd5f-165335b42edd_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/f2b1a46a-b15d-426b-841c-25e1f5c46dc0_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261119/71c31304-76fd-4256-be03-97fd6491fd23_largesize.jpg"
+],
+"vignette": "vignettes/atlas-1574041-1d04bdfed5.jpg"
+}
+],
+"auto": "toutes les 2 heures"
+}
