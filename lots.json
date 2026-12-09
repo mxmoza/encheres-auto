@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-09T14:10-05:00",
+"maj": "2026-12-09T16:17-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
@@ -65,12 +65,12 @@
 "id": "paquette-42",
 "maison": "Encan Paquette",
 "nom": "Encan simultané en 4 voies",
-"detail": "Lundi 14 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 26 véhicules",
+"detail": "Lundi 14 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 35 véhicules",
 "url": "https://www.encanpaquette.com/fr/auctions",
 "finISO": "2026-12-14T14:00:00-05:00",
 "actif": true,
-"lots": 26,
-"vehicules": 26
+"lots": 35,
+"vehicules": 35
 },
 {
 "maison": "Atlas : appel d'offres",
@@ -87,7 +87,7 @@
 ],
 "lots": [
 {
-"id": "paquette-7696",
+"id": "paquette-7713",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -100,28 +100,28 @@
 "block": true
 },
 "ordre": 11,
-"titre": "2016 INFINITI QX50",
-"annee": 2016,
-"marque": "Infiniti",
-"modele": "QX50",
+"titre": "2014 MAZDA MAZDA3",
+"annee": 2014,
+"marque": "Mazda",
+"modele": "Mazda3",
 "type": "Auto / camionnette",
-"vin": "JN1BJ0RR5GM261606",
-"km": 115934,
-"prix": 1500.0,
-"mises": 6,
+"vin": "JM1BM1L75E1173266",
+"km": 208631,
+"prix": 500.0,
+"mises": 1,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1600.0,
+"miseMin": 600.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": false,
-"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
-"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
-"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.7 L · 6 cyl)"
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -133,27 +133,23 @@
 ],
 [
 "Traction",
-"Transmission intégrale"
-],
-[
-"Portes",
-"5"
+"Traction avant"
 ],
 [
 "Couleur",
-"Noir, intérieur noir"
+"Brun, intérieur noir"
 ],
 [
 "Roues",
-"Jantes OEM"
+"OEM"
 ],
 [
 "Pneus",
-"avant 3/32 po, arrière 6/32 po"
+"avant 6/32 po, arrière 6/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
 ],
 [
 "Mise de départ",
@@ -165,57 +161,48 @@
 ],
 [
 "No de stock",
-"GM261606"
+"173266"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS, ABS, ANTI-PATINAGE, AWD, ENTRETIEN. Dommages extérieurs : Prendre note qu’il y aura des frais de 275$ plus taxes pour la clé; Pneus avant usés croches; Pneus arrière droit endommagé; Jantes égratignées; Capot égratigné; Aile avant droite bossée; Pare-choc arrière endommagé; Pare-chocs avant endommagé; Porte arrière gauche endommagée; Aile avant gauche égratignée; Rouille sur le toit; Rail de toit égratigné; Porte avant gauche égratignée; Pare-brise égratigné; Porte avant droite égratignée. Dommages intérieurs : Cuir du siège conducteur endommagé; Voûte et pare-soleil tachés; Cuir du siège passager craquelé; Plastique de la valise égratigné. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Capot bossé; Pare-choc avant grafigné; Porte avant gauche grafignée; Aile arrière gauche bossée et écaillée; Montant gauche bossée et grafignée; Pare-choc arrière grafigné et pièces manquante; Montant droit bossée; Aile arrière droite endommagée; Bas caisse côté droit endommagé; Center cap arrière droite manquant porte arrière gauche grafignée; Porte avant droite mal repeint; Quel avant droite mal repeint et bossée. Dommages intérieurs : Écran radio endommagé; Clé endommagée. Problèmes mécaniques : Perte exhaust. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Témoin ABS allumé",
+"Échappement qui fuit",
 "neg"
 ],
 [
-"Clé : 275 $ + taxes en plus",
+"Semble avoir été mal repeint",
 "neg"
 ],
 [
-"Pneus usés (3/32 po)",
-"info"
-],
-[
-"Batterie à remplacer",
-"info"
+"Témoin moteur allumé",
+"neg"
 ]
 ],
-"fixes": [
-[
-"Clé (frais annoncés sur le lot)",
-275.0
-]
-],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7696",
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7713",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=il7Q0/fs9jLc3GwCSnFn1BMRCeX33Wnf",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13121",
+"carfax": "https://vhr.carfax.ca/fr/?id=lDhD7oBTLCDhzHqKD4ziNkyTTEtAt8IB",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13209",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/23e/6b119323ecb93766515176.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/248/6b1193248c60e058804648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/26e/6b119326ebe15511956359.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/273/6b1193273e5b3955761624.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/292/6b1193292dc5f385782599.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/49a/6b119349ad8e8149780785.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/23e/6b119323ecb93766515176.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/248/6b1193248c60e058804648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/26e/6b119326ebe15511956359.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/273/6b1193273e5b3955761624.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/292/6b1193292dc5f385782599.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/193/49a/6b119349ad8e8149780785.jpeg"
 ],
-"vignette": "vignettes/paquette-7696-9bf1314c1d.jpg"
+"vignette": "vignettes/paquette-7713-1f1edf705e.jpg"
 },
 {
 "id": "paquette-7700",
@@ -336,7 +323,7 @@
 "vignette": "vignettes/paquette-7700-4918f88145.jpg"
 },
 {
-"id": "paquette-7687",
+"id": "paquette-7710",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -349,32 +336,32 @@
 "block": true
 },
 "ordre": 13,
-"titre": "2020 TOYOTA TACOMA",
+"titre": "2020 KIA NIRO EV SX TOURING",
 "annee": 2020,
-"marque": "Toyota",
-"modele": "Tacoma",
+"marque": "KIA",
+"modele": "Niro EV SX Touring",
 "type": "Auto / camionnette",
-"vin": "5TFDZ5BN9LX051280",
-"km": 160011,
-"prix": 1300.0,
-"mises": 8,
+"vin": "KNDCE3LG6L5033861",
+"km": 125726,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1400.0,
+"miseMin": 500.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": false,
-"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
-"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
-"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.5 L · 6 cyl)"
+"Moteur électrique"
 ],
 [
 "Carburant",
-"Essence"
+"Électrique"
 ],
 [
 "Transmission",
@@ -382,7 +369,7 @@
 ],
 [
 "Traction",
-"Quatre roues motrices"
+"Traction avant"
 ],
 [
 "Portes",
@@ -390,15 +377,15 @@
 ],
 [
 "Couleur",
-"Gris foncé, intérieur gris"
+"Bleu foncé, intérieur noir"
 ],
 [
 "Roues",
-"Jantes OEM"
+"Jobber kia"
 ],
 [
 "Pneus",
-"avant 7/32 po, arrière 7/32 po"
+"avant 5/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
@@ -414,48 +401,35 @@
 ],
 [
 "No de stock",
-"LX051280"
+"033861"
 ]
 ],
-"description": "Témoins au tableau de bord : CHECK ENGINE, TRAC OFF, TPMS. Dommages extérieurs : Intérieur de la boîte égratigné; Jantes égratignées; Rouille sur le toit; Lumière arrière droite égratignée; Marche-pieds coté droit endommagé; Pare-choc avant endommagé; Rouille sur le capot; Semble avoir été mal repeint. Dommages intérieurs : Siège conducteur usé; Panneaux de portes égratignés; Levier de vitesse usé. Problèmes mécaniques : Léger claquement (voir le vidéo). Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-choc avant grafigné; Porte arrière gauche grafignée; Valise peinture endommagé; Porte avant droite grafignée. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [
-[
-"Bruit moteur signalé",
-"neg"
-],
-[
-"Semble avoir été mal repeint",
-"neg"
-],
-[
-"Témoin moteur allumé",
-"neg"
-]
-],
+"drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7687",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7710",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=XHB18an1PfJcCq85iPE+mkqsoOOkf5GL",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13085",
+"carfax": "https://vhr.carfax.ca/fr/?id=o6uoWcJz7x0DOjLT8gTEh04XlldIJaSW",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13041",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/ccd/6ae1fdccde90c823489448.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cca/6ae1fdcca991c754957201.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cfc/6ae1fdcfcba7f193072654.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cec/6ae1fdcec7e74491061506.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/d12/6ae1fdd12f411914964180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/e08/6ae1fde08a193963027784.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/ccd/6ae1fdccde90c823489448.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cca/6ae1fdcca991c754957201.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cfc/6ae1fdcfcba7f193072654.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/cec/6ae1fdcec7e74491061506.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/d12/6ae1fdd12f411914964180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/1fd/e08/6ae1fde08a193963027784.jpeg"
 ],
-"vignette": "vignettes/paquette-7687-42476586e0.jpg"
+"vignette": "vignettes/paquette-7710-5bcdd87568.jpg"
 },
 {
 "id": "paquette-7693",
@@ -576,7 +550,7 @@
 "vignette": "vignettes/paquette-7693-4a89d58e67.jpg"
 },
 {
-"id": "paquette-7683",
+"id": "paquette-7712",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -589,19 +563,19 @@
 "block": false
 },
 "ordre": 21,
-"titre": "2018 MAZDA CX-5 GS",
-"annee": 2018,
-"marque": "Mazda",
-"modele": "CX-5 GS",
+"titre": "2015 NISSAN ROGUE",
+"annee": 2015,
+"marque": "Nissan",
+"modele": "Rogue",
 "type": "Auto / camionnette",
-"vin": "JM3KFBCMXJ0462530",
-"km": 116588,
-"prix": 1700.0,
-"mises": 12,
+"vin": "5N1AT2MV5FC887563",
+"km": 115509,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1800.0,
+"miseMin": 500.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -625,12 +599,8 @@
 "Transmission intégrale"
 ],
 [
-"Portes",
-"4"
-],
-[
 "Couleur",
-"Rouge, intérieur noir"
+"Bleu, intérieur noir"
 ],
 [
 "Roues",
@@ -638,11 +608,11 @@
 ],
 [
 "Pneus",
-"avant 4/32 po, arrière 5/32 po"
+"avant 5/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
 ],
 [
 "Mise de départ",
@@ -654,44 +624,35 @@
 ],
 [
 "No de stock",
-"462530"
+"887563"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Porte avant gauche grafignée; Porte arrière gauche grafignée; Aile arrière gauche endommagée; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [
-[
-"Pneus usés (4/32 po)",
-"info"
-],
-[
-"Pare-brise fissuré",
-"info"
-]
-],
+"drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7683",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7712",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
+"carfax": "https://vhr.carfax.ca/?id=MEls%2F0Yl3NBuB%2FwSOFjUtvHfJEqMpxyG",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13213",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/6fb/6b11ce6fbfed4874608994.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/708/6b11ce7083381267539492.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/725/6b11ce7259c7d702024854.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/749/6b11ce749bcf8065392234.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/74d/6b11ce74d7003623884928.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/77c/6b11ce77c414f881584499.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/6fb/6b11ce6fbfed4874608994.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/708/6b11ce7083381267539492.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/725/6b11ce7259c7d702024854.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/749/6b11ce749bcf8065392234.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/74d/6b11ce74d7003623884928.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1ce/77c/6b11ce77c414f881584499.jpeg"
 ],
-"vignette": "vignettes/paquette-7683-4353fe5d27.jpg"
+"vignette": "vignettes/paquette-7712-7d524531ad.jpg"
 },
 {
 "id": "paquette-7707",
@@ -820,7 +781,7 @@
 "vignette": "vignettes/paquette-7707-2d0b8aa690.jpg"
 },
 {
-"id": "paquette-7702",
+"id": "paquette-7717",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -833,19 +794,19 @@
 "block": false
 },
 "ordre": 23,
-"titre": "2021 KIA NIRO EV",
-"annee": 2021,
-"marque": "KIA",
-"modele": "Niro EV",
+"titre": "2020 FORD FUSION ENERGI SEL",
+"annee": 2020,
+"marque": "Ford",
+"modele": "Fusion Energi SEL",
 "type": "Auto / camionnette",
-"vin": "KNDCE3LG8M5089835",
-"km": 123024,
-"prix": 4100.0,
-"mises": 34,
+"vin": "3FA6P0PU0LR182730",
+"km": 118969,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 4200.0,
+"miseMin": 500.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -854,11 +815,11 @@
 "details": [
 [
 "Moteur",
-"Moteur électrique"
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
 ],
 [
 "Carburant",
-"Électrique"
+"Hybride"
 ],
 [
 "Transmission",
@@ -869,8 +830,12 @@
 "Traction avant"
 ],
 [
+"Portes",
+"4"
+],
+[
 "Couleur",
-"Bleu foncé, intérieur noir"
+"Blanc, intérieur noir"
 ],
 [
 "Roues",
@@ -878,7 +843,7 @@
 ],
 [
 "Pneus",
-"avant 7/32 po, arrière 7/32 po"
+"avant 5/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
@@ -894,40 +859,35 @@
 ],
 [
 "No de stock",
-"089835"
+"182730"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : SYSTÈME DE FREIN, ÉCLAIR JAUNE, TPMS. Dommages extérieurs : Pare-choc avant endommagé; Aile avant gauche écaillée; Porte à chargeur manquant; Porte avant gauche endommagée; Bas caisse côté gauche grafignée; Porte arrière gauche grafignée; Aile arrière gauche écaillée; Pare-choc arrière endommagé; Aile arrière droite écaillé; Porte arrière droite bossée et grafignée; Porte avant droite bossée et grafignée; Aile avant droite endommagée; Jantes grafignée. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [
-[
-"Pare-brise fissuré",
-"info"
-]
-],
+"drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7702",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7717",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=K8BnEQExZoKgTwrix1IAEYNl6qUdqRKB",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13207",
+"carfax": "https://vhr.carfax.ca/fr/?id=UJliFO1ezXTS+Vx2PKdBhI2jn06OToBJ",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13144",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6b8/6b006b6b8ef8f192792620.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6b5/6b006b6b53787269468690.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6d6/6b006b6d6202b360351870.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6e4/6b006b6e4ab94409489593.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6fb/6b006b6fb20e9027244665.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/78d/6b006b78ddc7b527129697.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6b8/6b006b6b8ef8f192792620.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6b5/6b006b6b53787269468690.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6d6/6b006b6d6202b360351870.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6e4/6b006b6e4ab94409489593.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/6fb/6b006b6fb20e9027244665.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/06b/78d/6b006b78ddc7b527129697.jpeg"
 ],
-"vignette": "vignettes/paquette-7702-a223a6b5b5.jpg"
+"vignette": "vignettes/paquette-7717-a954dfe59e.jpg"
 },
 {
 "id": "paquette-7690",
@@ -1036,7 +996,7 @@
 "vignette": "vignettes/paquette-7690-60d7e0eb39.jpg"
 },
 {
-"id": "paquette-7684",
+"id": "paquette-7696",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -1049,28 +1009,28 @@
 "block": false
 },
 "ordre": 31,
-"titre": "2018 CHEVROLET SPARK LT",
-"annee": 2018,
-"marque": "Chevrolet",
-"modele": "Spark LT",
+"titre": "2016 INFINITI QX50",
+"annee": 2016,
+"marque": "Infiniti",
+"modele": "QX50",
 "type": "Auto / camionnette",
-"vin": "KL8CD6SA6JC453607",
-"km": 125158,
-"prix": 1500.0,
-"mises": 11,
+"vin": "JN1BJ0RR5GM261606",
+"km": 115934,
+"prix": 1600.0,
+"mises": 7,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1600.0,
+"miseMin": 1700.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
-"lieu": "Mirabel (AutoStudio72)",
-"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
-"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (1.4 L · 4 cyl)"
+"Moteur V6 (3.7 L · 6 cyl)"
 ],
 [
 "Carburant",
@@ -1082,27 +1042,27 @@
 ],
 [
 "Traction",
-"Traction avant"
+"Transmission intégrale"
 ],
 [
 "Portes",
-"4"
+"5"
 ],
 [
 "Couleur",
-"Rouge, intérieur noir"
+"Noir, intérieur noir"
 ],
 [
 "Roues",
-"OEM"
+"Jantes OEM"
 ],
 [
 "Pneus",
-"avant 6/32 po, arrière 6/32 po"
+"avant 3/32 po, arrière 6/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -1114,35 +1074,57 @@
 ],
 [
 "No de stock",
-"453607"
+"GM261606"
 ]
 ],
-"description": "Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS, ABS, ANTI-PATINAGE, AWD, ENTRETIEN. Dommages extérieurs : Prendre note qu’il y aura des frais de 275$ plus taxes pour la clé; Pneus avant usés croches; Pneus arrière droit endommagé; Jantes égratignées; Capot égratigné; Aile avant droite bossée; Pare-choc arrière endommagé; Pare-chocs avant endommagé; Porte arrière gauche endommagée; Aile avant gauche égratignée; Rouille sur le toit; Rail de toit égratigné; Porte avant gauche égratignée; Pare-brise égratigné; Porte avant droite égratignée. Dommages intérieurs : Cuir du siège conducteur endommagé; Voûte et pare-soleil tachés; Cuir du siège passager craquelé; Plastique de la valise égratigné. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [],
-"fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7684",
+"drapeaux": [
+[
+"Témoin ABS allumé",
+"neg"
+],
+[
+"Clé : 275 $ + taxes en plus",
+"neg"
+],
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Batterie à remplacer",
+"info"
+]
+],
+"fixes": [
+[
+"Clé (frais annoncés sur le lot)",
+275.0
+]
+],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7696",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/?id=KRIga6fwFEmxNG2%2B8Ue7c3XckZHp608v",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13120",
+"carfax": "https://vhr.carfax.ca/fr/?id=il7Q0/fs9jLc3GwCSnFn1BMRCeX33Wnf",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13121",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/a41/6af5f6a41da5f623498688.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/abb/6af5f6abbfc19156700092.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/b41/6af5f6b419fa5746786304.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/bd6/6af5f6bd66b0c665507218.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/c91/6af5f6c913e7d253134530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5f6/d73/6af5f6d734ee3377411115.jpg"
 ],
-"vignette": "vignettes/paquette-7684-99e27c333e.jpg"
+"vignette": "vignettes/paquette-7696-9bf1314c1d.jpg"
 },
 {
 "id": "paquette-7708",
@@ -1165,12 +1147,12 @@
 "type": "Auto / camionnette",
 "vin": "JN1BJ1CP4JW106036",
 "km": 183516,
-"prix": 700.0,
-"mises": 3,
+"prix": 800.0,
+"mises": 4,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 800.0,
+"miseMin": 900.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1263,7 +1245,7 @@
 "vignette": "vignettes/paquette-7708-83454232e9.jpg"
 },
 {
-"id": "paquette-7703",
+"id": "paquette-7718",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -1276,28 +1258,28 @@
 "block": false
 },
 "ordre": 33,
-"titre": "2021 MAZDA CX-9 GS-L",
-"annee": 2021,
-"marque": "Mazda",
-"modele": "CX-9 GS-L",
+"titre": "2020 VOLKSWAGEN TIGUAN TRENDLINE",
+"annee": 2020,
+"marque": "Volkswagen",
+"modele": "Tiguan Trendline",
 "type": "Auto / camionnette",
-"vin": "JM3TCBCY3M0454287",
-"km": 256470,
-"prix": 1100.0,
-"mises": 7,
+"vin": "3VV0B7AX9LM065706",
+"km": 177345,
+"prix": 600.0,
+"mises": 2,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1200.0,
+"miseMin": 700.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
-"lieu": "Mirabel (AutoStudio72)",
-"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
-"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -1313,23 +1295,23 @@
 ],
 [
 "Portes",
-"4"
+"5"
 ],
 [
 "Couleur",
-"Gris, intérieur noir"
+"Blanc, intérieur noir"
 ],
 [
 "Roues",
-"OEM"
+"Jantes après marché"
 ],
 [
 "Pneus",
-"avant 4/32 po, arrière 4/32 po"
+"avant 0/32 po, arrière 0/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth…"
 ],
 [
 "Mise de départ",
@@ -1341,40 +1323,48 @@
 ],
 [
 "No de stock",
-"454287"
+"LM065706"
 ]
 ],
-"description": "Dommages extérieurs : Pare-choc avant endommagé; Miroir gauche endommagé; Porte arrière gauche grafignée; Pare-choc arrière grafigné; Aile arrière droite endommagée; Aile avant droite grafignée; Jantes grafignée. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS, ENTRETIEN. Dommages extérieurs : Jantes égratignées; Porte chauffeur bossée et égratignée; Pare-brise craqué; Éclats de roches sur le capot; Lumière arrière droite égratignée; Pare-choc avant endommagé; Portes coté droit bossées; Valise bossée; Pare-choc arrière égratigné. Dommages intérieurs : Voute tachée et égratignée; Panneaux de portes égratignés; Pellicule de vitre teintée endommagée sur la vitre arrière; Cadrage de porte égratigné; Plastiques de la valise égratignés. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus usés (4/32 po)",
+"Pneus finis (0/32 po)",
+"neg"
+],
+[
+"Pare-brise fissuré",
 "info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7703",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7718",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=Jo22lUERfeu7g8WtPGgdguxeXXRYdBuS",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13197",
+"carfax": "https://vhr.carfax.ca/fr/?id=2Z49qxyhUc+wzP6azcWHIeEGoO0G7FA2",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13163",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/67c/6b04a567ca753502444285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/6e0/6b04a56e06f74546825757.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/756/6b04a5756f502291124940.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/7d4/6b04a57d4b57c771097340.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/87b/6b04a587b3994209687349.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/9fc/6b04a69fc3aed954384091.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/67c/6b04a567ca753502444285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/6e0/6b04a56e06f74546825757.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/756/6b04a5756f502291124940.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/7d4/6b04a57d4b57c771097340.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/87b/6b04a587b3994209687349.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/9fc/6b04a69fc3aed954384091.jpg"
 ],
-"vignette": "vignettes/paquette-7703-ce9632c3f7.jpg"
+"vignette": "vignettes/paquette-7718-ff5967db34.jpg"
 },
 {
 "id": "paquette-7691",
@@ -1487,7 +1477,7 @@
 "vignette": "vignettes/paquette-7691-e5d449493b.jpg"
 },
 {
-"id": "paquette-7694",
+"id": "paquette-7714",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -1500,19 +1490,19 @@
 "block": false
 },
 "ordre": 41,
-"titre": "2018 FORD F-150",
-"annee": 2018,
-"marque": "Ford",
-"modele": "F-150",
+"titre": "2017 NISSAN ROGUE",
+"annee": 2017,
+"marque": "Nissan",
+"modele": "Rogue",
 "type": "Auto / camionnette",
-"vin": "1FTFW1EG3JFC17299",
-"km": 237828,
-"prix": 1200.0,
-"mises": 4,
+"vin": "5N1AT2MV3HC833293",
+"km": 149436,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1300.0,
+"miseMin": 500.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1521,7 +1511,7 @@
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.5 L · 6 cyl)"
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -1537,7 +1527,7 @@
 ],
 [
 "Couleur",
-"Blanc, intérieur noir"
+"Bleu, intérieur noir"
 ],
 [
 "Roues",
@@ -1545,11 +1535,11 @@
 ],
 [
 "Pneus",
-"avant 3/32 po, arrière 5/32 po"
+"avant 8/32 po, arrière 8/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Système d'entrée sans clé, Rétroviseurs chauffants…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -1561,48 +1551,35 @@
 ],
 [
 "No de stock",
-"C17299"
+"833293"
 ]
 ],
-"description": "Témoins au tableau de bord : CHECK ENGINE, LUMIÈRE À FREIN À MAIN. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant écaillé; Pare-choc arrière grafigné; Porte avant droite bossée. Dommages intérieurs : Siège conducteur brûlure de cigarettes. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Capot grafigné; Pare-choc avant grafigné; Pare-choc arrière grafigné; Aile avant droite grafignée. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [
-[
-"Témoin moteur allumé",
-"neg"
-],
-[
-"Pneus usés (3/32 po)",
-"info"
-],
-[
-"Pare-brise fissuré",
-"info"
-]
-],
+"drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7694",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7714",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=zksIgp8iXun1EkpHnIUCvsWfRGnwR0Ha",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13225",
+"carfax": "https://vhr.carfax.ca/fr/?id=4L+nsHXZjq5g2XSkwGI/tETqyYXRXK9b",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13216",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/742/6b12e07429de9943800237.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/74b/6b12e074b1ffe010851903.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/76d/6b12e076d3083042099945.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/775/6b12e0775ce80585302952.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/790/6b12e07909504731920208.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/9c0/6b12e09c02448337597489.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/742/6b12e07429de9943800237.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/74b/6b12e074b1ffe010851903.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/76d/6b12e076d3083042099945.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/775/6b12e0775ce80585302952.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/790/6b12e07909504731920208.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2e0/9c0/6b12e09c02448337597489.jpeg"
 ],
-"vignette": "vignettes/paquette-7694-4e3301722f.jpg"
+"vignette": "vignettes/paquette-7714-c417f0e942.jpg"
 },
 {
 "id": "paquette-7685",
@@ -1625,12 +1602,12 @@
 "type": "Auto / camionnette",
 "vin": "1FA6P8TH5K5105022",
 "km": 127370,
-"prix": 3700.0,
-"mises": 8,
+"prix": 3900.0,
+"mises": 10,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 3800.0,
+"miseMin": 4000.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1710,7 +1687,7 @@
 "vignette": "vignettes/paquette-7685-085ac399e0.jpg"
 },
 {
-"id": "paquette-7704",
+"id": "paquette-7702",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -1723,32 +1700,32 @@
 "block": false
 },
 "ordre": 43,
-"titre": "2021 TOYOTA RAV4 TRAIL",
+"titre": "2021 KIA NIRO EV",
 "annee": 2021,
-"marque": "Toyota",
-"modele": "RAV4 Trail",
+"marque": "KIA",
+"modele": "Niro EV",
 "type": "Auto / camionnette",
-"vin": "2T3J1RFV0MW213279",
-"km": 140538,
-"prix": 1800.0,
-"mises": 14,
+"vin": "KNDCE3LG8M5089835",
+"km": 123024,
+"prix": 5900.0,
+"mises": 48,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1900.0,
+"miseMin": 6000.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
-"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
-"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
-"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+"Moteur électrique"
 ],
 [
 "Carburant",
-"Essence"
+"Électrique"
 ],
 [
 "Transmission",
@@ -1756,27 +1733,23 @@
 ],
 [
 "Traction",
-"Transmission intégrale"
-],
-[
-"Portes",
-"5"
+"Traction avant"
 ],
 [
 "Couleur",
-"Noir, intérieur noir"
+"Bleu foncé, intérieur noir"
 ],
 [
 "Roues",
-"Jantes OEM"
+"OEM"
 ],
 [
 "Pneus",
-"avant 1/32 po, arrière 1/32 po"
+"avant 7/32 po, arrière 7/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
 ],
 [
 "Mise de départ",
@@ -1788,48 +1761,40 @@
 ],
 [
 "No de stock",
-"MW213279"
+"089835"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Moulure de porte chrome endommagée; Jantes égratignées; Tour d’aile avant gauche égratignée; Éclats de roches sur le capot; Pare-choc avant endommagé; Porte avant gauche égratignée; Porte arrière gauche égratignée; Porte arrière droite endommagée; Miroir droit égratigné. Dommages intérieurs : Console centrale égratignée; Levier de vitesse usé; Plastiques de la valise égratignés; Panneaux de portes égratignés; Voute tachée. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus finis (1/32 po)",
-"neg"
-],
-[
-"Aucun problème mécanique noté à l'inspection",
-"pos"
-],
-[
-"Aucun témoin allumé",
-"pos"
+"Pare-brise fissuré",
+"info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7704",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7702",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=60wuGpx4VEHqmUKLnm24GAAQRpgdsAzO",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13199",
+"carfax": "https://vhr.carfax.ca/fr/?id=K8BnEQExZoKgTwrix1IAEYNl6qUdqRKB",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13207",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fe/6b11858fe0282882547868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/8fc/6b11858fc14f3829031691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/92e/6b118592e3cad367511385.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/931/6b118593199f6944245180.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/e92/6b1185e92d73c584336144.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/185/eb5/6b1185eb5b689195700947.jpeg"
 ],
-"vignette": "vignettes/paquette-7704-13ccc1df25.jpg"
+"vignette": "vignettes/paquette-7702-a223a6b5b5.jpg"
 },
 {
 "id": "paquette-7692",
@@ -1946,7 +1911,7 @@
 "vignette": "vignettes/paquette-7692-56a43945ca.jpg"
 },
 {
-"id": "paquette-7697",
+"id": "paquette-7683",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -1959,19 +1924,19 @@
 "block": false
 },
 "ordre": 51,
-"titre": "2018 HYUNDAI ELANTRA SPORT",
+"titre": "2018 MAZDA CX-5 GS",
 "annee": 2018,
-"marque": "Hyundai",
-"modele": "Elantra Sport",
+"marque": "Mazda",
+"modele": "CX-5 GS",
 "type": "Auto / camionnette",
-"vin": "KMHD04LB9JU688611",
-"km": 115702,
-"prix": 1400.0,
-"mises": 10,
+"vin": "JM3KFBCMXJ0462530",
+"km": 116588,
+"prix": 2200.0,
+"mises": 15,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1500.0,
+"miseMin": 2300.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1980,7 +1945,7 @@
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (1.6 L · 4 cyl)"
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -1992,7 +1957,7 @@
 ],
 [
 "Traction",
-"Traction avant"
+"Transmission intégrale"
 ],
 [
 "Portes",
@@ -2000,7 +1965,7 @@
 ],
 [
 "Couleur",
-"Gris, intérieur noir"
+"Rouge, intérieur noir"
 ],
 [
 "Roues",
@@ -2008,11 +1973,11 @@
 ],
 [
 "Pneus",
-"avant 4/32 po, arrière 4/32 po"
+"avant 4/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -2024,40 +1989,44 @@
 ],
 [
 "No de stock",
-"688611"
+"462530"
 ]
 ],
-"description": "Dommages extérieurs : Pare-choc avant endommagé; Porte arrière gauche rouillée; Pare-choc arrière grafigné; Porte arrière droite grafignée. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
 "Pneus usés (4/32 po)",
 "info"
+],
+[
+"Pare-brise fissuré",
+"info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7697",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7683",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=p0SLO3EcNStsypEkFjXTDTROMgkMVs5L",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13188",
+"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg"
 ],
-"vignette": "vignettes/paquette-7697-55c15ce67e.jpg"
+"vignette": "vignettes/paquette-7683-4353fe5d27.jpg"
 },
 {
 "id": "paquette-7686",
@@ -2080,12 +2049,12 @@
 "type": "Auto / camionnette",
 "vin": "2T3R1RFV2KW046097",
 "km": 128145,
-"prix": 2000.0,
-"mises": 12,
+"prix": 2200.0,
+"mises": 14,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2100.0,
+"miseMin": 2300.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2186,7 +2155,7 @@
 "vignette": "vignettes/paquette-7686-1cd587aaf2.jpg"
 },
 {
-"id": "paquette-7705",
+"id": "paquette-7703",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -2199,19 +2168,19 @@
 "block": false
 },
 "ordre": 53,
-"titre": "2021 TOYOTA RAV4",
+"titre": "2021 MAZDA CX-9 GS-L",
 "annee": 2021,
-"marque": "Toyota",
-"modele": "RAV4",
+"marque": "Mazda",
+"modele": "CX-9 GS-L",
 "type": "Auto / camionnette",
-"vin": "2T3B1RFV7MC218002",
-"km": 93617,
-"prix": 1900.0,
-"mises": 10,
+"vin": "JM3TCBCY3M0454287",
+"km": 256470,
+"prix": 1200.0,
+"mises": 8,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2000.0,
+"miseMin": 1300.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2220,7 +2189,7 @@
 "details": [
 [
 "Moteur",
-"2.5"
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -2232,27 +2201,27 @@
 ],
 [
 "Traction",
-"Quatre roues motrices"
+"Transmission intégrale"
 ],
 [
 "Portes",
-"5"
+"4"
 ],
 [
 "Couleur",
-"Gris foncé, intérieur noir"
+"Gris, intérieur noir"
 ],
 [
 "Roues",
-"CAP OEM"
+"OEM"
 ],
 [
 "Pneus",
-"avant 3/32 po, arrière 5/32 po"
+"avant 4/32 po, arrière 4/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Mirroirs électriques, Régulateur de vitesse, Vitres électriques, Bluetooth, Sièges chauffants, Vitres teintées"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -2264,44 +2233,40 @@
 ],
 [
 "No de stock",
-"218002"
+"454287"
 ]
 ],
-"description": "Problèmes mécaniques : À inspecter. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Pare-choc avant endommagé; Miroir gauche endommagé; Porte arrière gauche grafignée; Pare-choc arrière grafigné; Aile arrière droite endommagée; Aile avant droite grafignée; Jantes grafignée. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus usés (3/32 po)",
-"info"
-],
-[
-"Mécanique non évaluée (à inspecter)",
+"Pneus usés (4/32 po)",
 "info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7705",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7703",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=wY8n2%2Fs8bnqQrL4AnzbIi5ZxN2mHYb4a",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/11263",
+"carfax": "https://vhr.carfax.ca/fr/?id=Jo22lUERfeu7g8WtPGgdguxeXXRYdBuS",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13197",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b5b6f636497669.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/74b/6b102e74b4d34486772137.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac5/6b102eac5b575906737527.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/aab/6b102eaab55d7215376706.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/c69/6b102ec69deb1576312378.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/02e/ac2/6b102eac29c6d847489718.jpeg"
 ],
-"vignette": "vignettes/paquette-7705-a17ed34b38.jpg"
+"vignette": "vignettes/paquette-7703-ce9632c3f7.jpg"
 },
 {
 "id": "paquette-7695",
@@ -2406,7 +2371,7 @@
 "vignette": "vignettes/paquette-7695-d32268866c.jpg"
 },
 {
-"id": "paquette-7698",
+"id": "paquette-7684",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -2419,19 +2384,19 @@
 "block": false
 },
 "ordre": 61,
-"titre": "2018 KIA SPORTAGE LX",
+"titre": "2018 CHEVROLET SPARK LT",
 "annee": 2018,
-"marque": "KIA",
-"modele": "Sportage LX",
+"marque": "Chevrolet",
+"modele": "Spark LT",
 "type": "Auto / camionnette",
-"vin": "KNDPMCAC6J7404961",
-"km": 118632,
-"prix": 1300.0,
-"mises": 9,
+"vin": "KL8CD6SA6JC453607",
+"km": 125158,
+"prix": 1500.0,
+"mises": 11,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1400.0,
+"miseMin": 1600.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2440,7 +2405,7 @@
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.4 L · 4 cyl)"
+"Moteur à 4 cylindres (1.4 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -2452,7 +2417,7 @@
 ],
 [
 "Traction",
-"Quatre roues motrices"
+"Traction avant"
 ],
 [
 "Portes",
@@ -2460,7 +2425,7 @@
 ],
 [
 "Couleur",
-"Blanc, intérieur noir"
+"Rouge, intérieur noir"
 ],
 [
 "Roues",
@@ -2468,11 +2433,11 @@
 ],
 [
 "Pneus",
-"avant 7/32 po, arrière 7/32 po"
+"avant 6/32 po, arrière 6/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu, Sièges chauffants, Vitres teintées"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu"
 ],
 [
 "Mise de départ",
@@ -2484,35 +2449,35 @@
 ],
 [
 "No de stock",
-"404961"
+"453607"
 ]
 ],
-"description": "Dommages extérieurs : Pare-choc avant grafigné; Porte avant gauche bossée et écaillée; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
+"description": "Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7698",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7684",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=yTgcDLldxhXD1cc+QwlIvqRrMhXt7Da6",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13201",
+"carfax": "https://vhr.carfax.ca/?id=KRIga6fwFEmxNG2%2B8Ue7c3XckZHp608v",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13120",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/45a/6af5ed45aa09e042497135.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/465/6af5ed465c4db413042648.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/471/6af5ed47169d5197042718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/47a/6af5ed47aff29146848615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/486/6af5ed486fd64428971402.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/5ed/587/6af5ed587fdc7955664258.jpeg"
 ],
-"vignette": "vignettes/paquette-7698-52fede9a26.jpg"
+"vignette": "vignettes/paquette-7684-99e27c333e.jpg"
 },
 {
 "id": "paquette-7688",
@@ -2535,12 +2500,12 @@
 "type": "Utilitaire",
 "vin": "1FBAX2CG8KKA90224",
 "km": 159239,
-"prix": 1100.0,
-"mises": 4,
+"prix": 3000.0,
+"mises": 21,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1200.0,
+"miseMin": 3100.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2645,7 +2610,7 @@
 "vignette": "vignettes/paquette-7688-0c1b763768.jpg"
 },
 {
-"id": "paquette-7709",
+"id": "paquette-7704",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -2658,19 +2623,19 @@
 "block": false
 },
 "ordre": 63,
-"titre": "2023 SUBARU FORESTER WILDERNESS",
-"annee": 2023,
-"marque": "Subaru",
-"modele": "Forester Wilderness",
+"titre": "2021 TOYOTA RAV4 TRAIL",
+"annee": 2021,
+"marque": "Toyota",
+"modele": "RAV4 Trail",
 "type": "Auto / camionnette",
-"vin": "JF2SKELC8PH425131",
-"km": 66492,
-"prix": 1200.0,
-"mises": 7,
+"vin": "2T3J1RFV0MW213279",
+"km": 140538,
+"prix": 2000.0,
+"mises": 16,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1300.0,
+"miseMin": 2100.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2699,7 +2664,7 @@
 ],
 [
 "Couleur",
-"Blanc, intérieur gris"
+"Noir, intérieur noir"
 ],
 [
 "Roues",
@@ -2707,11 +2672,11 @@
 ],
 [
 "Pneus",
-"avant 0/32 po, arrière 0/32 po"
+"avant 1/32 po, arrière 1/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -2723,51 +2688,51 @@
 ],
 [
 "No de stock",
-"PH425131"
+"MW213279"
 ]
 ],
-"description": "Témoins au tableau de bord : CHANGEMENT DE VOIE. Dommages extérieurs : Pare-brise craqué; Pare-choc avant égratigné; Porte avant gauche égratignée; Jante égratignée. Dommages intérieurs : Console centrale égratignée; Siège conducteur endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Moulure de porte chrome endommagée; Jantes égratignées; Tour d’aile avant gauche égratignée; Éclats de roches sur le capot; Pare-choc avant endommagé; Porte avant gauche égratignée; Porte arrière gauche égratignée; Porte arrière droite endommagée; Miroir droit égratigné. Dommages intérieurs : Console centrale égratignée; Levier de vitesse usé; Plastiques de la valise égratignés; Panneaux de portes égratignés; Voute tachée. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus finis (0/32 po)",
+"Pneus finis (1/32 po)",
 "neg"
-],
-[
-"Pare-brise fissuré",
-"info"
 ],
 [
 "Aucun problème mécanique noté à l'inspection",
 "pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7709",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7704",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=7gbh0fTMaag+7kOYe+aUX65yQ8dQ+ei9",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13221",
+"carfax": "https://vhr.carfax.ca/fr/?id=60wuGpx4VEHqmUKLnm24GAAQRpgdsAzO",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13199",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/dd6/6b103add6ea3a514841892.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/e4d/6b103ae4d60fe298899462.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/ed3/6b103aed33011426903637.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/f5b/6b103af5b7eab429459390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03a/fd2/6b103afd22ccd719004974.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03b/08c/6b103b08c2ad7154295604.jpg"
 ],
-"vignette": "vignettes/paquette-7709-47c8433b67.jpg"
+"vignette": "vignettes/paquette-7704-13ccc1df25.jpg"
 },
 {
-"id": "paquette-7699",
+"id": "paquette-7694",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -2780,32 +2745,32 @@
 "block": false
 },
 "ordre": 71,
-"titre": "2018 MITSUBISHI OUTLANDER PHEV",
+"titre": "2018 FORD F-150",
 "annee": 2018,
-"marque": "Mitsubishi",
-"modele": "Outlander PHEV",
+"marque": "Ford",
+"modele": "F-150",
 "type": "Auto / camionnette",
-"vin": "JA4J24A57JZ606225",
-"km": 175174,
-"prix": 600.0,
-"mises": 2,
+"vin": "1FTFW1EG3JFC17299",
+"km": 237828,
+"prix": 1300.0,
+"mises": 5,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 700.0,
+"miseMin": 1400.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
-"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
-"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
-"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+"Moteur V6 (3.5 L · 6 cyl)"
 ],
 [
 "Carburant",
-"Hybride"
+"Essence"
 ],
 [
 "Transmission",
@@ -2816,24 +2781,20 @@
 "Transmission intégrale"
 ],
 [
-"Portes",
-"5"
-],
-[
 "Couleur",
-"Noir, intérieur noir"
+"Blanc, intérieur noir"
 ],
 [
 "Roues",
-"Jantes après marché"
+"OEM"
 ],
 [
 "Pneus",
-"avant 2/32 po, arrière 4/32 po"
+"avant 3/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Système d'entrée sans clé, Rétroviseurs chauffants…"
 ],
 [
 "Mise de départ",
@@ -2845,44 +2806,48 @@
 ],
 [
 "No de stock",
-"JZ606225"
+"C17299"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Jantes dans la valise; Fenêtre arrière égratignée; Éclat de roche sur le pare-brise; Toit rouillé; Montant de toit coté gauche rouillé et bossé; Supports de toit égratigné et caoutchouc manquant; Jantes égratignées; Cadrage de fenêtre porte chauffeur endommagé; Porte arrière gauche endommagé; Pare-choc arrière égratigné; Moulure chrome égratignée; Pare-choc avant égratigné; Capot bossé; Valise rouillée. Dommages intérieurs : Cuir des sièges avant endommagé; Volant usé; Panneaux de portes égratignés; Cadrage de porte endommagé; Plastiques de la valise égratignés; Console centrale égratignée; Cadrage de porte arrière gauche rouillé. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : CHECK ENGINE, LUMIÈRE À FREIN À MAIN. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant écaillé; Pare-choc arrière grafigné; Porte avant droite bossée. Dommages intérieurs : Siège conducteur brûlure de cigarettes. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus finis (2/32 po)",
+"Témoin moteur allumé",
 "neg"
 ],
 [
-"Freins à vérifier",
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
 "info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7699",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7694",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=cXE/wG0JxUaRi/PRXXbQ9SD+4qAndNYY",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13196",
+"carfax": "https://vhr.carfax.ca/fr/?id=zksIgp8iXun1EkpHnIUCvsWfRGnwR0Ha",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13225",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/24b/6b172124b48a9973749259.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/259/6b1721259b109873273092.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/26c/6b172126c73bc735775974.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/278/6b1721278b708888791084.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726009a084175438.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/721/726/6b1721726a763103182479.jpeg"
 ],
-"vignette": "vignettes/paquette-7699-2dc2ecd1d5.jpg"
+"vignette": "vignettes/paquette-7694-4e3301722f.jpg"
 },
 {
 "id": "paquette-7701",
@@ -2905,12 +2870,12 @@
 "type": "Auto / camionnette",
 "vin": "1GTU9CED6KZ227096",
 "km": 115303,
-"prix": 1000.0,
-"mises": 6,
+"prix": 1200.0,
+"mises": 8,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1100.0,
+"miseMin": 1300.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3007,7 +2972,7 @@
 "vignette": "vignettes/paquette-7701-6419d47bd5.jpg"
 },
 {
-"id": "paquette-7706",
+"id": "paquette-7705",
 "encan": "Encan Paquette",
 "evId": "paquette-42",
 "evenement": "Encan simultané",
@@ -3020,6 +2985,1050 @@
 "block": false
 },
 "ordre": 73,
+"titre": "2021 TOYOTA RAV4",
+"annee": 2021,
+"marque": "Toyota",
+"modele": "RAV4",
+"type": "Auto / camionnette",
+"vin": "2T3B1RFV7MC218002",
+"km": 93617,
+"prix": 2100.0,
+"mises": 12,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 2200.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"2.5"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Gris foncé, intérieur noir"
+],
+[
+"Roues",
+"CAP OEM"
+],
+[
+"Pneus",
+"avant 3/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Mirroirs électriques, Régulateur de vitesse, Vitres électriques, Bluetooth, Sièges chauffants, Vitres teintées"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 7e dans la file"
+],
+[
+"No de stock",
+"218002"
+]
+],
+"description": "Problèmes mécaniques : À inspecter. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Mécanique non évaluée (à inspecter)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7705",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=wY8n2%2Fs8bnqQrL4AnzbIi5ZxN2mHYb4a",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/11263",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fa/69b2223faeabe529472439.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fb/69b2223fbc7d9288531751.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fd/69b2223fda35d456010299.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/3fe/69b2223fea481594863242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/400/69b22240081e7582008243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/222/401/69b2224013966012779806.jpg"
+],
+"vignette": "vignettes/paquette-7705-a17ed34b38.jpg"
+},
+{
+"id": "paquette-7697",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 8,
+"block": false
+},
+"ordre": 81,
+"titre": "2018 HYUNDAI ELANTRA SPORT",
+"annee": 2018,
+"marque": "Hyundai",
+"modele": "Elantra Sport",
+"type": "Auto / camionnette",
+"vin": "KMHD04LB9JU688611",
+"km": 115702,
+"prix": 1800.0,
+"mises": 14,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1900.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (1.6 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 8e dans la file"
+],
+[
+"No de stock",
+"688611"
+]
+],
+"description": "Dommages extérieurs : Pare-choc avant endommagé; Porte arrière gauche rouillée; Pare-choc arrière grafigné; Porte arrière droite grafignée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7697",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=p0SLO3EcNStsypEkFjXTDTROMgkMVs5L",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13188",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ed0/6b0db2ed05091897004837.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/ee1/6b0db2ee156b1012427174.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/efa/6b0db2efa3a9e852829287.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db2/f11/6b0db2f11fe05034393016.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/1df/6b0db31df3cfb799722025.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/db3/21d/6b0db321d723f956974830.jpeg"
+],
+"vignette": "vignettes/paquette-7697-55c15ce67e.jpg"
+},
+{
+"id": "paquette-7711",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 8,
+"block": false
+},
+"ordre": 82,
+"titre": "2019 LEXUS IS IS 300",
+"annee": 2019,
+"marque": "Lexus",
+"modele": "IS IS 300",
+"type": "Auto / camionnette",
+"vin": "JTHC81D2XK5039898",
+"km": 151846,
+"prix": 5100.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 5200.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.5 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Blanc, intérieur rouge"
+],
+[
+"Roues",
+"Jobber"
+],
+[
+"Pneus",
+"avant 8/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 8e dans la file"
+],
+[
+"No de stock",
+"039898"
+]
+],
+"description": "Dommages extérieurs : Pare-brise fissuré; Pare-choc avant grafigné et fissuré; Porte avant gauche grafignée; Bas caisse côté gauche grafignée; Porte arrière gauche grafignée; Aile avant droite endommagée; Jantes grafignée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7711",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=8vmVWHQz6YXVfDadMRhC0yEsYpZ%2FaxsI",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13210",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c5e/6b11aac5e5a09934719971.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c61/6b11aac617dac028028250.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c84/6b11aac84a16a161438563.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c8a/6b11aac8aa29b451933701.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/ee3/6b11aaee3ad34228648035.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/eee/6b11aaeee2776861298068.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c5e/6b11aac5e5a09934719971.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c61/6b11aac617dac028028250.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c84/6b11aac84a16a161438563.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/c8a/6b11aac8aa29b451933701.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/ee3/6b11aaee3ad34228648035.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/1aa/eee/6b11aaeee2776861298068.jpeg"
+],
+"vignette": "vignettes/paquette-7711-b1823e86fc.jpg"
+},
+{
+"id": "paquette-7715",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 8,
+"block": false
+},
+"ordre": 83,
+"titre": "2022 HYUNDAI ELANTRA ESSENTIAL",
+"annee": 2022,
+"marque": "Hyundai",
+"modele": "Elantra Essential",
+"type": "Auto / camionnette",
+"vin": "KMHLM4AG5NU247000",
+"km": 121738,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 6/32 po, arrière 6/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 8e dans la file"
+],
+[
+"No de stock",
+"247000"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Capot endommagé; Pare-choc avant endommagé; Aile arrière gauche bossée; Valise endommagée; Porte avant droite grafignée. Dommages intérieurs : Caméra de recul non fonctionnelle. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7715",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=91fZ3ak8vi4/HVs8LhPMeSKEVW/6oiH/",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13194",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/736/6b0ef47367371843152058.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/736/6b0ef47367754463819357.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/793/6b0ef47934c18028430085.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/759/6b0ef47597763558021623.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/77a/6b0ef477aa679762208745.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/d6a/6b0ef4d6aad1f211419882.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/736/6b0ef47367371843152058.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/736/6b0ef47367754463819357.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/793/6b0ef47934c18028430085.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/759/6b0ef47597763558021623.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/77a/6b0ef477aa679762208745.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/ef4/d6a/6b0ef4d6aad1f211419882.jpeg"
+],
+"vignette": "vignettes/paquette-7715-9551d2fe8a.jpg"
+},
+{
+"id": "paquette-7698",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 9,
+"block": false
+},
+"ordre": 91,
+"titre": "2018 KIA SPORTAGE LX",
+"annee": 2018,
+"marque": "KIA",
+"modele": "Sportage LX",
+"type": "Auto / camionnette",
+"vin": "KNDPMCAC6J7404961",
+"km": 118632,
+"prix": 1600.0,
+"mises": 12,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.4 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu, Sièges chauffants, Vitres teintées"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 9e dans la file"
+],
+[
+"No de stock",
+"404961"
+]
+],
+"description": "Dommages extérieurs : Pare-choc avant grafigné; Porte avant gauche bossée et écaillée; Pare-choc arrière grafigné. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7698",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=yTgcDLldxhXD1cc+QwlIvqRrMhXt7Da6",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13201",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/e8e/6b103ee8ebc9f823359741.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eb1/6b103eeb163ab657558447.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eae/6b103eeae3799845720792.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eca/6b103eeca4781655198568.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03e/eda/6b103eeda3e56036526344.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/03f/229/6b103f22941d4944801911.jpeg"
+],
+"vignette": "vignettes/paquette-7698-52fede9a26.jpg"
+},
+{
+"id": "paquette-7716",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 9,
+"block": false
+},
+"ordre": 92,
+"titre": "2019 KIA SPORTAGE LX",
+"annee": 2019,
+"marque": "KIA",
+"modele": "Sportage LX",
+"type": "Auto / camionnette",
+"vin": "KNDPMCAC3K7500547",
+"km": 190349,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.4 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques, Caméra de recul, Bluetooth, Intérieur en tissu…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 9e dans la file"
+],
+[
+"No de stock",
+"K7500547"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Aile avant gauche égratignée; Pare-choc arrière égratigné; Porte arrière gauche rouillée; Garde-boue arrière droit brisé; Porte arrière droite rouillée; Capot rouillé; Montants de fenêtre arrière rouillés; Phares avant usé; Pare-choc avant égratigné; Jantes égratignées; Aile avant droite égratignée. Dommages intérieurs : Voute tachée et égratignée; Plastiques de la valise égratignés; Cadrage de porte chauffeur égratigné; Cadrage de porte arrière bossé; Panneaux de portes arrière égratignés. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+],
+[
+"Freins à vérifier",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7716",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=tAvTCYP8+yxzztXCZNtEOZgPLbnyJE05",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13217",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/927/6b12f19278377934534103.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/9d8/6b12f19d8abbd363954756.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/a40/6b12f1a406459402423232.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/aa5/6b12f1aa5679b916977203.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/b24/6b12f1b24a069087450243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/c63/6b12f1c63cc66690920028.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/927/6b12f19278377934534103.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/9d8/6b12f19d8abbd363954756.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/a40/6b12f1a406459402423232.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/aa5/6b12f1aa5679b916977203.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/b24/6b12f1b24a069087450243.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/2f1/c63/6b12f1c63cc66690920028.jpg"
+],
+"vignette": "vignettes/paquette-7716-e969bdf44e.jpg"
+},
+{
+"id": "paquette-7709",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 9,
+"block": false
+},
+"ordre": 93,
+"titre": "2023 SUBARU FORESTER WILDERNESS",
+"annee": 2023,
+"marque": "Subaru",
+"modele": "Forester Wilderness",
+"type": "Auto / camionnette",
+"vin": "JF2SKELC8PH425131",
+"km": 66492,
+"prix": 1300.0,
+"mises": 8,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1400.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Blanc, intérieur gris"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 0/32 po, arrière 0/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 9e dans la file"
+],
+[
+"No de stock",
+"PH425131"
+]
+],
+"description": "Témoins au tableau de bord : CHANGEMENT DE VOIE. Dommages extérieurs : Pare-brise craqué; Pare-choc avant égratigné; Porte avant gauche égratignée; Jante égratignée. Dommages intérieurs : Console centrale égratignée; Siège conducteur endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (0/32 po)",
+"neg"
+],
+[
+"Pare-brise fissuré",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7709",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=7gbh0fTMaag+7kOYe+aUX65yQ8dQ+ei9",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13221",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/0b7/6b16dc0b70d47507939480.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/126/6b16dc126af81600614389.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/199/6b16dc1999aac411846247.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/205/6b16dc205dcb6894207160.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/27d/6b16dc27d918d531152844.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/6dc/346/6b16dc3465908287888465.jpg"
+],
+"vignette": "vignettes/paquette-7709-47c8433b67.jpg"
+},
+{
+"id": "paquette-7699",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 10,
+"block": false
+},
+"ordre": 101,
+"titre": "2018 MITSUBISHI OUTLANDER PHEV",
+"annee": 2018,
+"marque": "Mitsubishi",
+"modele": "Outlander PHEV",
+"type": "Auto / camionnette",
+"vin": "JA4J24A57JZ606225",
+"km": 175174,
+"prix": 600.0,
+"mises": 2,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 700.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Hybride"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Noir, intérieur noir"
+],
+[
+"Roues",
+"Jantes après marché"
+],
+[
+"Pneus",
+"avant 2/32 po, arrière 4/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 10e dans la file"
+],
+[
+"No de stock",
+"JZ606225"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Jantes dans la valise; Fenêtre arrière égratignée; Éclat de roche sur le pare-brise; Toit rouillé; Montant de toit coté gauche rouillé et bossé; Supports de toit égratigné et caoutchouc manquant; Jantes égratignées; Cadrage de fenêtre porte chauffeur endommagé; Porte arrière gauche endommagé; Pare-choc arrière égratigné; Moulure chrome égratignée; Pare-choc avant égratigné; Capot bossé; Valise rouillée. Dommages intérieurs : Cuir des sièges avant endommagé; Volant usé; Panneaux de portes égratignés; Cadrage de porte endommagé; Plastiques de la valise égratignés; Console centrale égratignée; Cadrage de porte arrière gauche rouillé. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (2/32 po)",
+"neg"
+],
+[
+"Freins à vérifier",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7699",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=cXE/wG0JxUaRi/PRXXbQ9SD+4qAndNYY",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13196",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/b53/6b0f2fb5399be385101416.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/bc7/6b0f2fbc7b4e0836097360.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/ca5/6b0f2fca5e95b167253248.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d1b/6b0f2fd1b6054442377412.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/d7a/6b0f2fd7a0965239496049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/f2f/e3c/6b0f2fe3c973e809894400.jpg"
+],
+"vignette": "vignettes/paquette-7699-2dc2ecd1d5.jpg"
+},
+{
+"id": "paquette-7687",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 10,
+"block": false
+},
+"ordre": 102,
+"titre": "2020 TOYOTA TACOMA",
+"annee": 2020,
+"marque": "Toyota",
+"modele": "Tacoma",
+"type": "Auto / camionnette",
+"vin": "5TFDZ5BN9LX051280",
+"km": 160011,
+"prix": 1500.0,
+"mises": 10,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1600.0,
+"finISO": "2026-12-14T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur V6 (3.5 L · 6 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Gris foncé, intérieur gris"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 7/32 po, arrière 7/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 10e dans la file"
+],
+[
+"No de stock",
+"LX051280"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE, TRAC OFF, TPMS. Dommages extérieurs : Intérieur de la boîte égratigné; Jantes égratignées; Rouille sur le toit; Lumière arrière droite égratignée; Marche-pieds coté droit endommagé; Pare-choc avant endommagé; Rouille sur le capot; Semble avoir été mal repeint. Dommages intérieurs : Siège conducteur usé; Panneaux de portes égratignés; Levier de vitesse usé. Problèmes mécaniques : Léger claquement (voir le vidéo). Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Bruit moteur signalé",
+"neg"
+],
+[
+"Semble avoir été mal repeint",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7687",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=XHB18an1PfJcCq85iPE+mkqsoOOkf5GL",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13085",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e08/e8d/6aee08e8d52f4974796362.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/099/6aee09099f517669359953.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/120/6aee091206144223016964.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/198/6aee091981739280650239.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/23c/6aee0923c4ff6384004886.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e09/333/6aee09333584f052486717.jpg"
+],
+"vignette": "vignettes/paquette-7687-42476586e0.jpg"
+},
+{
+"id": "paquette-7706",
+"encan": "Encan Paquette",
+"evId": "paquette-42",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 10,
+"block": false
+},
+"ordre": 103,
 "titre": "2025 KIA SPORTAGE LX",
 "annee": 2025,
 "marque": "KIA",
@@ -3081,7 +4090,7 @@
 ],
 [
 "Voie",
-"Voie 3 (orange), 7e dans la file"
+"Voie 3 (orange), 10e dans la file"
 ],
 [
 "No de stock",
@@ -3204,10 +4213,10 @@
 "evId": "event-1558203",
 "evenement": "ATLAS Heavy Trucks, Trailers, RVs Auction! Wed, december 16,2026 1:00PM ET Active (#1558203)",
 "lot": "26208",
-"titre": "2021 WESTERN STAR 4900",
+"titre": "2021 WESTERN STAR 4900SF",
 "annee": 2021,
 "marque": "Western Star",
-"modele": "4900",
+"modele": "4900SF",
 "type": "Camion lourd",
 "vin": "5KJJAEFG4MPML7146",
 "km": 576817,
@@ -3216,7 +4225,7 @@
 "reserve": "Reserve Price Not Met",
 "finISO": "2026-12-16T13:02:00-05:00",
 "lieu": "Lanoraie, Québec",
-"lieuCarte": "Lanoraie,Quebec,Canada",
+"lieuCarte": "Lanoraie, Quebec, Canada",
 "details": [
 [
 "Moteur",
@@ -3239,10 +4248,19 @@
 "244"
 ]
 ],
-"description": "Airliner suspension.",
+"description": "Suspension de marque Airliner Inspection SAAQ valide jusqu'en Octobre 2026 Filtre à particules diesel retiré (DPF Delete)",
 "raison": "",
-"drapeaux": [],
-"url": "https://event.encanatlasauction.com/Event/LotDetails/1588061/2021-WESTERN-STAR-4900",
+"drapeaux": [
+[
+"Système antipollution retiré (DPF/EGR)",
+"neg"
+],
+[
+"Inspection mécanique valide jusqu'en octobre 2026",
+"pos"
+]
+],
+"url": "https://event.encanatlasauction.com/Event/LotDetails/1588061/2021-WESTERN-STAR-4900SF",
 "fmode": "atlas",
 "frais": null,
 "photos": [
@@ -3320,7 +4338,7 @@
 "fmode": "atlas",
 "frais": null,
 "photos": [
-"https://event.encanatlasauction.com/Content/listingImages/20261202/132a592c-caba-4707-a445-cd0cb87d69c7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261209/22c708ff-e7cf-4303-ab76-d81bae604835_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/db59dfb5-6022-4c9a-8dd0-b4b4da900996_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/36853c90-e92d-447f-92cb-5e13fc83e621_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/dab54aa9-b6f8-41d8-8fe4-545ba7ab480f_largesize.jpg",
@@ -3328,14 +4346,14 @@
 "https://event.encanatlasauction.com/Content/listingImages/20261202/f01ddb11-97b5-4254-9b7a-afa5eccb40cb_largesize.jpg"
 ],
 "photosSource": [
-"https://event.encanatlasauction.com/Content/listingImages/20261202/132a592c-caba-4707-a445-cd0cb87d69c7_largesize.jpg",
+"https://event.encanatlasauction.com/Content/listingImages/20261209/22c708ff-e7cf-4303-ab76-d81bae604835_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/db59dfb5-6022-4c9a-8dd0-b4b4da900996_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/36853c90-e92d-447f-92cb-5e13fc83e621_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/dab54aa9-b6f8-41d8-8fe4-545ba7ab480f_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/9fa43ba8-b79c-40a8-8bf6-c278618d860e_largesize.jpg",
 "https://event.encanatlasauction.com/Content/listingImages/20261202/f01ddb11-97b5-4254-9b7a-afa5eccb40cb_largesize.jpg"
 ],
-"vignette": "vignettes/atlas-1585629-bdbc72bcbc.jpg"
+"vignette": "vignettes/atlas-1585629-ea39d67027.jpg"
 },
 {
 "id": "atlas-1583937",
@@ -3913,7 +4931,7 @@
 "modele": "M2-112 BOOM TRUCK",
 "type": "Camion lourd",
 "vin": "1FVHC5CV96HV81043",
-"km": null,
+"km": 628839,
 "prix": 10000.0,
 "mises": 0,
 "reserve": "Reserve Price Not Met",
