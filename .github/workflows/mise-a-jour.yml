@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.publier.outputs.page_url }}
+      url: ${{ steps.publier.outputs.page_url || steps.publier2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -79,4 +79,14 @@ jobs:
           path: _site
       - name: Publier le site
         id: publier
+        continue-on-error: true   # GitHub ne trouve parfois pas l'envoi tout de suite : 2e essai plus bas
+        uses: actions/deploy-pages@v5
+
+      - name: Attendre avant le 2e essai
+        if: steps.publier.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publier le site (2e essai)
+        id: publier2
+        if: steps.publier.outcome == 'failure'
         uses: actions/deploy-pages@v5
