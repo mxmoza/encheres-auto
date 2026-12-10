@@ -31,7 +31,7 @@
   --ok:#166534;--okbg:color-mix(in oklab,#16a34a 15%,transparent);--warnbg:#fef3c7;--warnfg:#713f12;
   --inv:oklch(0.145 0 0);--invfg:oklch(0.985 0 0);--invmut:oklch(0.82 0 0);--invneg:oklch(0.704 0.191 22.216);--invok:#4ade80;
   --sh:0 1px 2px rgb(15 23 42/.06);--shh:0 18px 34px -20px rgb(15 23 42/.34);
-  --g:max(16px,4vw,env(safe-area-inset-left,0px));--r:.5rem;color-scheme:light;
+  --g:max(16px,min(2.6vw,48px),env(safe-area-inset-left,0px));--r:.5rem;color-scheme:light;
   --text:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--disp:"Inter Tight",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
@@ -56,7 +56,7 @@ h1,h2,h3{font-family:var(--disp);letter-spacing:-.02em;text-wrap:balance}
 a{color:var(--redt);text-underline-offset:3px}
 img{max-width:100%}
 :focus-visible{outline:2px solid var(--ring);outline-offset:2px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 var(--g)}
+.wrap{max-width:1880px;margin:0 auto;padding:0 var(--g)}
 .small{font-size:14px;color:var(--mfg)}
 .neg{color:var(--redt)}
 .pos{color:var(--ok)}
@@ -64,7 +64,7 @@ img{max-width:100%}
 
 /* barre d'onglets */
 .nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.navin{display:flex;align-items:center;gap:8px;max-width:1240px;margin:0 auto;padding:0 calc(var(--g) - 4px)}
+.navin{display:flex;align-items:center;gap:8px;max-width:1880px;margin:0 auto;padding:0 calc(var(--g) - 4px)}
 .brand{display:flex;align-items:center;gap:10px;margin:0 22px 0 4px;font:700 18px/1 var(--disp);letter-spacing:-.02em;white-space:nowrap}
 .brand img{width:30px;height:30px;border-radius:8px;display:block}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
@@ -174,6 +174,7 @@ input:disabled{background-color:var(--muted);color:var(--mfg)}
 .apill:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
 .fshade{display:none}
 .shop .cgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,248px),1fr));gap:24px 18px}
+@media(min-width:1500px){.shop{grid-template-columns:300px minmax(0,1fr);gap:40px}.shop .cgrid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px 22px}}
 .specs{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 2px;padding:0;list-style:none;font-size:14px;color:var(--fg)}
 .specs li{display:inline-flex;align-items:center;gap:6px}
 .specs svg{width:17px;height:17px;flex:none;color:var(--mfg)}
@@ -284,12 +285,12 @@ div.ph{cursor:default}
 /* fenêtres (fiche, formulaire) */
 .ov{position:fixed;inset:0;background:rgb(10 10 10/.55);display:none;align-items:flex-start;justify-content:center;padding:0 16px;overflow-y:auto;z-index:10;overscroll-behavior:contain}
 .ov.on{display:flex}
-.dlg{background:var(--bg);border-radius:20px;width:min(1120px,100%);border:1px solid var(--line);margin:3vh 0}
+.dlg{background:var(--bg);border-radius:20px;width:min(1440px,100%);border:1px solid var(--line);margin:3vh 0}
 #fo.dlg{width:min(880px,100%)}
 .dbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line);border-radius:20px 20px 0 0}
 .dbar .t{margin:0;font:700 17px/1.2 var(--disp);letter-spacing:-.015em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
 .dbody{padding:22px clamp(16px,3vw,32px) 32px;display:grid;gap:16px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"fh side" "steps side";gap:26px 30px;align-items:start}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,28vw,400px);grid-template-areas:"fh side" "steps side";gap:26px 30px;align-items:start}
 .fh{grid-area:fh;display:grid;gap:18px}
 .fh .ph{border-radius:16px;aspect-ratio:16/10}
 .fh h2{margin:0;font:700 clamp(30px,3.6vw,44px)/1.04 var(--disp);letter-spacing:-.03em}
@@ -517,7 +518,7 @@ details.blk[open]{padding-bottom:22px}
         <h2>Comment ça marche</h2>
         <ol class="steps5">
           <li><b>Choisissez un véhicule</b> dans l'onglet « À vendre ».</li>
-          <li><b>Touchez « Voir la fiche ».</b> Vous voyez le prix total avec les frais et les taxes, quand et où il est vendu, et pourquoi.</li>
+          <li><b>Touchez « Voir la fiche ».</b> Vous voyez toutes ses photos et le prix total avec les frais et les taxes.</li>
           <li><b>Cherchez sa valeur sur Carfax Canada.</b> La fiche vous donne le NIV, le kilométrage et le code postal à copier.</li>
           <li><b>Lisez votre prix d'achat idéal.</b> C'est la mise à ne pas dépasser pour garder votre profit.</li>
           <li><b>Touchez « Ajouter à mes véhicules »</b> pour le retrouver dans l'onglet « Mes véhicules ».</li>
