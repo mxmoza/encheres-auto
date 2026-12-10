@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <title>Suivi enchères auto</title>
-<meta name="claude:search" content="Suivi d'encans de véhicules au Québec pour l'achat-revente, en trois onglets. À vendre : une bande rouge montre les prochains encans (Encan Atlas, CAG, Encan Paquette) comme des billets à toucher pour filtrer, puis les véhicules en cartes avec photo, temps restant, mise et total avec frais et taxes. Chaque fiche a un panneau de prix et 4 étapes : coût, prix d'achat idéal selon Carfax Canada, quand, où et pourquoi il est vendu, comment l'acheter. Mes véhicules : suivi et profit estimé. Thème rouge et blanc Scarlet Snow, clair et sombre.">
+<meta name="claude:search" content="Suivi d'encans de véhicules au Québec pour l'achat-revente, en trois onglets. À vendre : une bande rouge montre les prochains encans (Encan Atlas, CAG, Encan Paquette) comme des billets à toucher pour filtrer, puis les véhicules en cartes avec photo, temps restant, mise et total avec frais et taxes. Chaque fiche montre toutes les photos de l'encan, un panneau de prix et 2 étapes : combien ça coûte avec frais et taxes, et le prix d'achat idéal selon Carfax Canada. Mes véhicules : suivi et profit estimé. Thème rouge et blanc Scarlet Snow, clair et sombre.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
@@ -1014,29 +1014,6 @@ function openFiche(id,noPush){
     <p class="verdict" id="fa-verdict"></p>
     <button type="button" class="btn pri" id="fa-save">${old?"Mettre à jour dans mes véhicules":"Ajouter à mes véhicules"}</button>
   </section>
-  <section class="blk" aria-labelledby="fs3">
-    <h3 id="fs3"><span class="num">3</span>À savoir avant de miser</h3>
-    <dl class="info">
-      <dt>Quand</dt><dd>${qh}</dd>
-      <dt>Où</dt><dd><b>${esc(l.lieu||"Pas indiqué sur la fiche du lot")}</b>${atYard?`<br><span class="small">${esc(h.cour.adresse)}</span>`:l.adresse?`<br><span class="small">${esc(l.adresse)}</span>`:""}<br><span class="small">Le transport est à vos frais.</span>${dest?`<div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=${mq}" target="_blank" rel="noopener">Voir sur la carte</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=${encodeURIComponent(CP)}&amp;destination=${mq}" target="_blank" rel="noopener">Itinéraire depuis ${CP}</a></div>`:""}</dd>
-      <dt>Pourquoi il est vendu</dt><dd><b>${esc(R[0])}</b><br><span class="small">${esc(R[1])}</span></dd>
-      ${res?`<dt>Réserve</dt><dd><b>${esc(res)}</b>${RESTXT[res]?" : "+esc(RESTXT[res]):""}</dd>`:""}
-      ${flags.length?`<dt>État</dt><dd><span class="small">${l.encan==="Encan Paquette"?"Selon le rapport d'état de l'encan :":"Selon la description du lot :"}</span><div class="flags">${flags.map(f=>`<span class="flag ${f[1]}">${esc(f[0])}</span>`).join("")}</div></dd>`:""}
-      <dt>Visite</dt><dd>${esc(h.inspection)}</dd>
-      <dt>Paiement</dt><dd>${esc(h.paiement(t))}</dd>
-      <dt>Retrait</dt><dd>${esc(h.retrait)}</dd>
-    </dl>
-  </section>
-  <section class="blk" aria-labelledby="fs4">
-    <h3 id="fs4"><span class="num">4</span>Comment l'acheter</h3>
-    <ol class="steps" id="fa-steps"></ol>
-    ${l.encan==="Encan Paquette"?`<p class="small" style="margin:12px 0 0"><a href="https://www.encanpaquette.com/fr/conditions" target="_blank" rel="noopener">Conditions complètes de Paquette</a></p>`:""}
-  </section>
-  <details class="blk"><summary>Fiche technique et description</summary>
-    <dl class="kv">${kvRow("Année",l.annee)}${kvRow("Marque",l.marque)}${kvRow("Modèle",l.modele)}${kvRow("Type",l.type)}${kvRow("Kilométrage",kmTxt(l.km)||"Pas indiqué")}${kvRow("NIV",l.vin||"Pas indiqué")}${det.map(d=>kvRow(d[0],d[1])).join("")}</dl>
-    ${l.description?`<p class="desc">${esc(l.description)}</p>`:""}
-  </details>
-  ${T.c&&typeof T.c.texte==="string"&&T.c.texte?`<details class="blk"><summary>Conditions complètes de l'encan (en anglais)</summary><p class="terms">${esc(T.c.texte)}</p>${typeof T.c.livraison==="string"&&T.c.livraison?`<p class="terms">${esc(T.c.livraison)}</p>`:""}</details>`:""}
   </div>
   </div>
   </div>`;
@@ -1081,7 +1058,7 @@ function upFiche(){
   else if(!Number.isFinite(px))v.textContent=`Ne misez pas plus de ${money(mx)}.`;
   else if(px<mx){v.textContent=`Mise actuelle : ${money(px)}. Vous pouvez monter jusqu'à ${money(mx)}, soit ${money(mx-px)} de plus.`;v.classList.add("pos")}
   else{const p2=R-costT(T,px,pay,pctU,taxOn,rep);v.textContent=`La mise actuelle dépasse déjà votre prix idéal de ${money(px-mx)}. À ce prix, le profit tombe à ${money(p2)}.`;v.classList.add("neg")}
-  $("fa-steps").innerHTML=fsteps(l,T,mx).map(x=>`<li>${x}</li>`).join("");
+  if($("fa-steps"))$("fa-steps").innerHTML=fsteps(l,T,mx).map(x=>`<li>${x}</li>`).join("");
 }
 function saveFiche(){
   const l=faLot;if(!l)return;
