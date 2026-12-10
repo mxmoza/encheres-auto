@@ -134,6 +134,69 @@ input:disabled{background-color:var(--muted);color:var(--mfg)}
 .links.mid{justify-content:center}
 .count{margin:0 0 16px;font-size:14px;color:var(--mfg)}
 
+/* boutique : filtres à gauche */
+.band{position:relative;overflow:hidden;isolation:isolate}
+.band::before{content:"";position:absolute;z-index:-1;inset:-60% -8% -60% 52%;background:repeating-linear-gradient(112deg,rgb(255 255 255/.075) 0 22px,transparent 22px 58px);transform:skewX(-8deg);pointer-events:none}
+.band::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,rgb(255 255 255/.5) 0 38px,transparent 38px 64px);opacity:.55;pointer-events:none}
+.kick{margin:0 0 10px;font:600 13px/1.3 var(--text);letter-spacing:.08em;text-transform:uppercase;color:rgb(255 255 255/.82)}
+.shop{display:grid;grid-template-columns:272px minmax(0,1fr);gap:32px;align-items:start}
+.filters{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;overscroll-behavior:contain;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);scrollbar-width:thin}
+.fhead{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;padding:18px 20px 14px;background:var(--card);border-bottom:1px solid var(--line)}
+.fhead h2{margin:0;margin-right:auto;font:700 21px/1.2 var(--disp);letter-spacing:-.02em}
+.fhead .ln{font-size:14px}
+.fx{display:none;min-width:46px;padding:0}
+.fbody{padding:4px 20px 20px}
+.fgp{padding:16px 0;border-top:1px solid var(--line)}
+.fgp:first-child{border-top:0}
+.fgp h3{margin:0 0 10px;font:600 13px/1.3 var(--text);letter-spacing:.06em;text-transform:uppercase;color:var(--mfg)}
+.fgp select{width:100%}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.frow .f{display:grid;gap:4px;font-size:13px;color:var(--mfg)}
+.fcs{display:flex;flex-wrap:wrap;gap:7px}
+.fchip{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:500 14px/1.2 var(--text);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.fchip small{font-size:13px;color:var(--mfg);font-variant-numeric:tabular-nums}
+.fchip:hover{border-color:color-mix(in oklab,var(--fg) 35%,var(--line))}
+.fchip:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.fchip[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.fchip[aria-pressed=true]::before{content:"✓";font-weight:700}
+.fchip[aria-pressed=true] small{color:inherit;opacity:.75}
+.fchip:disabled{opacity:.42;cursor:default}
+.fchip:disabled:hover{border-color:var(--line)}
+.fmore{margin-top:10px;font-size:14px}
+.ffoot{display:none}
+.fbtn{display:none}
+.fnum{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--btn);color:#fff;font-size:13px}
+.active{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.active:empty{display:none}
+.apill{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 8px 0 13px;border-radius:99px;background:color-mix(in oklab,var(--btn) 10%,var(--card));border:1px solid color-mix(in oklab,var(--btn) 30%,var(--line));color:var(--fg);font:500 14px/1.2 var(--text);cursor:pointer}
+.apill::after{content:"✕";display:grid;place-items:center;width:22px;height:22px;border-radius:99px;font-size:12px;color:var(--redt)}
+.apill:hover::after{background:color-mix(in oklab,var(--btn) 18%,transparent)}
+.apill:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.fshade{display:none}
+.shop .cgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,248px),1fr));gap:24px 18px}
+.specs{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 2px;padding:0;list-style:none;font-size:14px;color:var(--fg)}
+.specs li{display:inline-flex;align-items:center;gap:6px}
+.specs svg{width:17px;height:17px;flex:none;color:var(--mfg)}
+.specs .green{padding:2px 9px 2px 7px;border-radius:99px;background:var(--okbg);color:var(--ok);font-weight:600}
+.specs .green svg{color:currentColor}
+.eco{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:99px;background:#15803d;color:#fff;font:600 13px/1.2 var(--text);box-shadow:0 2px 8px rgb(0 0 0/.2)}
+.eco.hy{background:#0f766e}
+.eco svg{width:14px;height:14px}
+@media(max-width:1100px) and (min-width:901px){.shop{grid-template-columns:248px minmax(0,1fr);gap:24px}.cgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}}
+@media(max-width:900px){
+  .shop{display:block}
+  .fbtn{display:inline-flex;flex:0 0 auto}
+  .filters{position:fixed;z-index:60;inset:auto 0 0 0;top:auto;max-height:88vh;max-height:88dvh;border-radius:20px 20px 0 0;border-bottom:0;transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s;display:flex;flex-direction:column;overflow:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
+  .filters.on{transform:none;visibility:visible;transition:transform .25s ease}
+  .fbody{overflow:auto;overscroll-behavior:contain;flex:1 1 auto}
+  .fhead{position:static}
+  .fx{display:inline-flex}
+  .ffoot{display:block;padding:12px 20px 16px;border-top:1px solid var(--line);background:var(--card)}
+  .fshade{display:block;position:fixed;inset:0;z-index:59;background:rgb(0 0 0/.45)}
+  .fshade[hidden]{display:none}
+  .band::before{inset:-60% -30% -60% 45%}
+}
+@media(prefers-reduced-motion:reduce){.filters,.filters.on{transition:none}}
 /* cartes du catalogue */
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px 22px}
 .car{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh);transition:transform .2s ease,box-shadow .2s ease,border-color .2s}
@@ -364,27 +427,52 @@ details.blk[open]{padding-bottom:22px}
     <header class="band">
       <div class="wrap">
         <div class="intro">
-          <h1 id="h-vendre">Véhicules à vendre</h1>
-          <p class="lead">Touchez un véhicule pour voir son prix total avec frais et taxes, et votre prix d'achat idéal.</p>
+          <p class="kick">Encans du Québec, mis à jour toutes les 2 heures</p>
+          <h1 id="h-vendre">Trouvez votre prochain véhicule</h1>
+          <p class="lead">Filtrez à gauche, puis touchez un véhicule pour voir son prix total avec frais et taxes, et votre prix d'achat idéal.</p>
           <p class="status" id="cnote">Chargement…</p>
           <p class="status" id="evoff" hidden></p>
         </div>
         <div class="chips" id="evs" role="group" aria-label="Choisir un encan"></div>
       </div>
     </header>
-    <div class="wrap">
-      <div class="bar">
-        <input id="cq" type="search" placeholder="Chercher : marque, modèle, ville, NIV" aria-label="Chercher un véhicule">
-        <select id="ct" aria-label="Type de véhicule"><option value="">Tous les types</option></select>
-        <select id="co" aria-label="Ordre d'affichage">
-          <option value="fin">Finit bientôt</option>
-          <option value="pa">Prix le plus bas</option>
-          <option value="pd">Prix le plus haut</option>
-          <option value="mises">Le plus de mises</option>
-        </select>
+    <div class="wrap shop">
+      <aside class="filters" id="filters" aria-labelledby="flt-h">
+        <div class="fhead">
+          <h2 id="flt-h">Filtres</h2>
+          <button type="button" class="ln" id="fclear" hidden>Tout effacer</button>
+          <button type="button" class="btn fx" id="fclose" aria-label="Fermer les filtres">✕</button>
+        </div>
+        <div class="fbody">
+          <div class="fgp"><h3>Type de véhicule</h3><div class="fcs" data-grp="type"></div></div>
+          <div class="fgp"><h3>Marque</h3><div class="fcs" data-grp="marque"></div></div>
+          <div class="fgp"><h3>Année</h3><div class="frow"><label class="f">De<select id="fan1"></select></label><label class="f">À<select id="fan2"></select></label></div></div>
+          <div class="fgp"><h3>Boîte de vitesses</h3><div class="fcs" data-grp="boite"></div></div>
+          <div class="fgp"><h3>Carburant</h3><div class="fcs" data-grp="carb"></div></div>
+          <div class="fgp"><h3>Traction</h3><div class="fcs" data-grp="trac"></div></div>
+          <div class="fgp"><h3>Mise actuelle maximale</h3><select id="fprix" aria-label="Mise actuelle maximale"></select></div>
+          <div class="fgp"><h3>Kilométrage maximal</h3><select id="fkm" aria-label="Kilométrage maximal"></select></div>
+        </div>
+        <div class="ffoot"><button type="button" class="btn pri full" id="fdone">Voir les véhicules</button></div>
+      </aside>
+      <div class="results">
+        <div class="bar">
+          <input id="cq" type="search" placeholder="Chercher : marque, modèle, ville, NIV" aria-label="Chercher un véhicule">
+          <button type="button" class="btn fbtn" id="fopen" aria-controls="filters" aria-expanded="false">Filtres<span class="fnum" id="fnum" hidden></span></button>
+          <select id="co" aria-label="Ordre d'affichage">
+            <option value="fin">Finit bientôt</option>
+            <option value="pa">Prix le plus bas</option>
+            <option value="pd">Prix le plus haut</option>
+            <option value="an">Année la plus récente</option>
+            <option value="km">Kilométrage le plus bas</option>
+            <option value="mises">Le plus de mises</option>
+          </select>
+        </div>
+        <div class="active" id="factive" aria-live="polite"></div>
+        <p class="count" id="ccount" aria-live="polite"></p>
+        <div class="cgrid" id="cgrid"></div>
       </div>
-      <p class="count" id="ccount" aria-live="polite"></p>
-      <div class="cgrid" id="cgrid"></div>
+      <div class="fshade" id="fshade" hidden></div>
     </div>
   </section>
 
@@ -793,18 +881,101 @@ function clockHtml(l){
   const L=lotLeft(l),pre=voieOf(l)?"Encan dans ":"Fin dans ";
   return`<span class="clock${L.cls==="urg"?" urg":""}"><span data-end="${t}" data-pre="${pre}"${l.finApres?' data-apres="1"':""}>${esc(L.cls==="end"||L.txt==="En attente"?L.txt:pre+L.txt)}</span></span>`;
 }
+/* ---------- filtres de la liste ---------- */
+const IC={
+  km:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19a9 9 0 1 1 14.2 0"/><path d="m12 13 4-4"/><circle cx="12" cy="13" r="1.2"/></svg>',
+  bt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v10M12 7v10M18 7v5H6"/></svg>',
+  fu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M3 21h12M4 10h10"/><path d="M14 8h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>',
+  el:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+  tr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="4" height="6" rx="1"/><rect x="17" y="3" width="4" height="6" rx="1"/><rect x="3" y="15" width="4" height="6" rx="1"/><rect x="17" y="15" width="4" height="6" rx="1"/><path d="M7 6h10M7 18h10M12 6v12"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'
+};
+const FUELS=["Essence","Diesel","Hybride","Hybride rechargeable","Électrique"],BOXES=["Automatique","Manuelle"],DRIVES=["Intégrale ou 4x4","Avant","Arrière"];
+const SPC=new WeakMap();
+function specs(l){
+  if(SPC.has(l))return SPC.get(l);
+  const d={};for(const x of l.details||[])if(Array.isArray(x)&&x[0])d[x[0]]=String(x[1]??"");
+  const c=(d.Carburant||"").toLowerCase(),m=d.Moteur||"",txt=[l.titre,l.modele,l.description].join(" ");
+  let f="";
+  if(/électrique|electrique|electric/.test(c)||(!c&&/moteur électrique/i.test(m)))f="Électrique";
+  else if(/hybride|hybrid/.test(c))f=/\bphev\b|plug-?in|rechargeable|\benergi\b|\bprime\b|\b4xe\b/i.test(txt)?"Hybride rechargeable":"Hybride";
+  else if(/diesel/.test(c)||/diesel|cummins|paccar|detroit|caterpillar|\bism\b|\bisx|\bmbe\s?\d|\bdd1\d|\bmx-?1\d|\bpx-?\d|\btdi\b|duramax|power ?stroke/i.test(m+(c?"":" "+txt)))f="Diesel";
+  else if(/essence|gas/.test(c))f="Essence";
+  const t=d.Transmission||"";let b="";
+  if(/auto|ultrashift|allison|\bcvt\b/i.test(t))b="Automatique";else if(/manu|rtlo|\brto|\brt0|speed|vitesses/i.test(t))b="Manuelle";
+  const w0=(d.Traction||"").toLowerCase();let w="";
+  if(/intégrale|integrale|4x4|quatre|4 roues|awd|4wd/.test(w0))w="Intégrale ou 4x4";else if(/avant/.test(w0))w="Avant";else if(/arrière|arriere/.test(w0))w="Arrière";
+  const o={f,b,w};SPC.set(l,o);return o;
+}
+const mkName=m=>{m=String(m||"").trim();return m.toUpperCase()==="KIA"?"Kia":m};
+const FS={type:new Set(),marque:new Set(),boite:new Set(),carb:new Set(),trac:new Set()};
+const GV={type:l=>l.type||"",marque:l=>mkName(l.marque),boite:l=>specs(l).b,carb:l=>specs(l).f,trac:l=>specs(l).w};
+const GL={type:"Type",marque:"Marque",boite:"Boîte",carb:"Carburant",trac:"Traction"};
+let mkAll=false;
+const fVal=id=>$(id)?$(id).value:"";
+function passes(l,skip,q){
+  if(evF&&l.evId!==evF)return false;
+  for(const g in GV){if(g===skip)continue;const S=FS[g];if(S.size&&!S.has(GV[g](l)))return false}
+  const y=num(l.annee),a1=num(fVal("fan1")),a2=num(fVal("fan2")),px=num(fVal("fprix")),km=num(fVal("fkm"));
+  if(Number.isFinite(a1)&&!(y>=a1))return false;
+  if(Number.isFinite(a2)&&!(y<=a2))return false;
+  if(Number.isFinite(px)){const v=priceInfo(l).v;if(Number.isFinite(v)&&v>px)return false}
+  if(Number.isFinite(km)){const k=num(l.km);if(Number.isFinite(k)&&k>km)return false}
+  if(q){const hay=[l.titre,lotName(l),l.lot,l.type,l.vin,l.lieu,l.encan,lotLab(l),specs(l).f,specs(l).b].join(" ").toLowerCase();if(!hay.includes(q))return false}
+  return true;
+}
+function nFilters(){let n=0;for(const g in FS)n+=FS[g].size;for(const id of["fan1","fan2","fprix","fkm"])if(fVal(id))n++;return n}
+function fillSelects(){
+  const ys=[...new Set(cat.lots.map(l=>num(l.annee)).filter(Number.isFinite))].sort((a,b)=>b-a);
+  const keep=id=>fVal(id);
+  const opt=(v,t,cur)=>`<option value="${esc(v)}"${String(cur)===String(v)?" selected":""}>${esc(t)}</option>`;
+  const a1=keep("fan1"),a2=keep("fan2"),px=keep("fprix"),km=keep("fkm");
+  $("fan1").innerHTML=opt("","Toutes",a1)+ys.slice().reverse().map(y=>opt(y,y,a1)).join("");
+  $("fan2").innerHTML=opt("","Toutes",a2)+ys.map(y=>opt(y,y,a2)).join("");
+  $("fprix").innerHTML=opt("","Toutes les mises",px)+[1000,2500,5000,10000,15000,25000,50000,100000].map(v=>opt(v,"Jusqu'à "+money(v),px)).join("");
+  $("fkm").innerHTML=opt("","Tous les kilométrages",km)+[50000,100000,150000,200000,300000,500000].map(v=>opt(v,"Jusqu'à "+v.toLocaleString("fr-CA")+" km",km)).join("");
+}
+function renderFilters(q){
+  const L=cat.lots;
+  for(const box of document.querySelectorAll("#filters [data-grp]")){
+    const g=box.dataset.grp,S=FS[g];
+    const base=L.filter(l=>passes(l,g,q));
+    let vals;
+    if(g==="carb")vals=FUELS;else if(g==="boite")vals=BOXES;else if(g==="trac")vals=DRIVES;
+    else{const c={};for(const l of L){const v=GV[g](l);if(v)c[v]=(c[v]||0)+1}vals=Object.keys(c).sort((a,b)=>g==="marque"?a.localeCompare(b,"fr"):c[b]-c[a]||a.localeCompare(b,"fr"))}
+    let shown=vals;
+    if(g==="marque"&&!mkAll&&vals.length>10){const cnt=v=>base.filter(l=>GV[g](l)===v).length;const top=vals.slice().sort((a,b)=>cnt(b)-cnt(a)||a.localeCompare(b,"fr")).slice(0,10);shown=vals.filter(v=>top.includes(v)||S.has(v))}
+    box.innerHTML=shown.map(v=>{const n=base.filter(l=>GV[g](l)===v).length,on=S.has(v);return`<button type="button" class="fchip" data-fg="${g}" data-fv="${esc(v)}" aria-pressed="${on}"${!n&&!on?" disabled":""}><span>${esc(v)}</span><small>${n}</small></button>`}).join("")
+      +(g==="marque"&&vals.length>10?`<button type="button" class="ln fmore" data-mkall>${mkAll?"Moins de marques":`Voir les ${vals.length} marques`}</button>`:"");
+  }
+  const pills=[];
+  for(const g in FS)for(const v of FS[g])pills.push(`<button type="button" class="apill" data-rm="${g}" data-rv="${esc(v)}" aria-label="Retirer le filtre ${esc(v)}">${esc(v)}</button>`);
+  const a1=fVal("fan1"),a2=fVal("fan2");
+  if(a1||a2)pills.push(`<button type="button" class="apill" data-rm="an" aria-label="Retirer le filtre d'année">${a1&&a2?(a1===a2?esc(a1):esc(a1)+" à "+esc(a2)):a1?esc(a1)+" et plus récent":esc(a2)+" et plus ancien"}</button>`);
+  if(fVal("fprix"))pills.push(`<button type="button" class="apill" data-rm="fprix" aria-label="Retirer le filtre de mise">Mise jusqu'à ${money(num(fVal("fprix")))}</button>`);
+  if(fVal("fkm"))pills.push(`<button type="button" class="apill" data-rm="fkm" aria-label="Retirer le filtre de kilométrage">Jusqu'à ${num(fVal("fkm")).toLocaleString("fr-CA")} km</button>`);
+  $("factive").innerHTML=pills.join("");
+  const n=nFilters();
+  $("fnum").textContent=n;$("fnum").hidden=!n;$("fclear").hidden=!n;
+}
+function clearFilters(){for(const g in FS)FS[g].clear();for(const id of["fan1","fan2","fprix","fkm"])if($(id))$(id).value=""}
+function openFilters(){if(isOn("filters"))return;fBack=document.activeElement;$("filters").classList.add("on");$("fshade").hidden=false;$("fopen").setAttribute("aria-expanded","true");pushOv("filters");lockSync();setTimeout(()=>$("fclose").focus(),50)}
+function closeFilters(){$("filters").classList.remove("on");$("fshade").hidden=true;$("fopen").setAttribute("aria-expanded","false");lockSync();if(fBack&&fBack.focus&&document.contains(fBack))fBack.focus()}
+let fBack=null;
 const quandCourt=l=>{const t=lotEnd(l);if(!t)return"date non indiquée";const V=voieOf(l);return(V?"vente le ":"fin le ")+dshort(t)+(V&&l.finApres?" dès ":" à ")+hm(t)};
 function catCard(l,tracked){
   const ph=(l.photos||[]).map(safePhoto).filter(Boolean),name=lotName(l),lab=lotLab(l);
   const T=lotTerms(l),P=priceInfo(l),B=Number.isFinite(P.v)?bd(T,P.v,T.h.pay[0][0],""):null,noPrime=!T.tiers&&!Number.isFinite(T.pct);
   const fl=flagList(l),more=fl.length-2;
-  const where=[kmTxt(l.km)||"Kilométrage non indiqué",l.lieu?"à "+l.lieu:""].filter(Boolean).join(", ");
+  const where=l.lieu?"À "+l.lieu:"Lieu non indiqué",S=specs(l);
+  const sp=[[IC.km,kmTxt(l.km)||"Km non indiqué"],S.b&&[IC.bt,S.b],S.f&&[S.f==="Essence"||S.f==="Diesel"?IC.fu:IC.el,S.f,!(S.f==="Essence"||S.f==="Diesel")],S.w==="Intégrale ou 4x4"&&[IC.tr,"Intégrale ou 4x4"]].filter(Boolean);
   const extras=`${clockHtml(l)}${lab?`<span class="lotn">${esc(cap(lab))}</span>`:""}${ph.length>1?`<span class="pc">${ph.length} photos</span>`:""}`;
   return`<article class="car">
     ${ph.length?`<button type="button" class="ph" data-photos="${esc(l.id)}" aria-label="Voir les photos : ${esc(name)}"><img src="${esc(cover(l))}" alt="" loading="lazy" decoding="async">${extras}</button>`:`<button type="button" class="ph" data-fiche="${esc(l.id)}" aria-label="Voir la fiche : ${esc(name)}"><span class="nop">Pas de photo</span>${extras}</button>`}
     <div class="cb">
       ${tracked?'<span class="trk">Dans mes véhicules</span>':""}
       <h3><button type="button" class="tl" data-fiche="${esc(l.id)}">${esc(name)}</button></h3>
+      <ul class="specs" aria-label="Caractéristiques">${sp.map(x=>`<li${x[2]?' class="green"':""}>${x[0]}${esc(x[1])}</li>`).join("")}</ul>
       <p class="meta">${esc(where)}</p>
       <p class="house">${esc(l.encan||"Encan")}, ${esc(quandCourt(l))}</p>
       <div class="price"><div><small>${P.lab}</small><b>${money(P.v)}</b><span>${esc(P.sub)}</span></div>${B?`<div><small>Total à payer</small><strong>${money(B.tot)}${noPrime?" +":""}</strong><span>${noPrime?"sans la prime":"frais et taxes compris"}</span></div>`:""}</div>
@@ -833,20 +1004,21 @@ function catStatus(){
   $("cnote").innerHTML=catState==="load"?"Chargement…":catState==="none"||!agoTxt?"":`Mis à jour ${esc(agoTxt)}${cat.auto?", automatiquement "+esc(cat.auto):""}.${late?` <b class="neg">La mise à jour a du retard : vérifiez les mises sur le site de l'encan.</b>`:""}`;
 }
 function renderGrid(){
-  const L=cat.lots,q=$("cq").value.trim().toLowerCase(),ct=$("ct").value,co=$("co").value;
+  const L=cat.lots,q=$("cq").value.trim().toLowerCase(),co=$("co").value;
   const tracked=new Set(items.map(v=>v.srcId).filter(Boolean));
-  const pv=l=>priceInfo(l).v;
-  const key={fin:l=>lotEnd(l)||9e15,pa:l=>Number.isFinite(pv(l))?pv(l):9e15,pd:l=>-(Number.isFinite(pv(l))?pv(l):0),mises:l=>-(l.mises||0)}[co]||(()=>0);
+  const pv=l=>priceInfo(l).v,nn=(v,d)=>Number.isFinite(v)?v:d;
+  const key={fin:l=>lotEnd(l)||9e15,pa:l=>nn(pv(l),9e15),pd:l=>-nn(pv(l),0),an:l=>-nn(num(l.annee),0),km:l=>nn(num(l.km),9e15),mises:l=>-(l.mises||0)}[co]||(()=>0);
   const vp=l=>{const v=voieOf(l);return v?(v.pos|0)*10+(v.n|0):0};
-  const hay=l=>[l.titre,lotName(l),l.lot,l.type,l.vin,l.lieu,l.encan,lotLab(l)].join(" ").toLowerCase();
-  const r=L.filter(l=>(!evF||l.evId===evF)&&(!ct||l.type===ct)&&(!q||hay(l).includes(q))).sort((a,b)=>key(a)-key(b)||vp(a)-vp(b));
-  const fil=!!(evF||ct||q);
+  const r=L.filter(l=>passes(l,"",q)).sort((a,b)=>key(a)-key(b)||vp(a)-vp(b));
+  const fil=!!(evF||q||nFilters());
+  renderFilters(q);
   $("cgrid").innerHTML=r.length?r.map(l=>catCard(l,tracked.has(l.id))).join(""):`<div class="empty">${catState==="load"?"Chargement des véhicules…":catState==="none"?"Impossible de charger les véhicules pour l'instant. Réessayez dans quelques minutes.":L.length?`Aucun véhicule ne correspond. <button type="button" class="ln" data-reset="cat">Tout afficher</button>`:"Aucun véhicule en vente pour l'instant."}</div>`;
-  $("ccount").innerHTML=catState==="ok"&&L.length&&r.length?(fil?`${r.length} sur ${plural(L.length,"véhicule")}. <button type="button" class="ln" data-reset="cat">Tout afficher</button>`:plural(L.length,"véhicule")):"";
+  $("ccount").innerHTML=catState==="ok"&&L.length&&r.length?(fil?`<b>${r.length}</b> sur ${plural(L.length,"véhicule")}. <button type="button" class="ln" data-reset="cat">Tout afficher</button>`:`<b>${plural(L.length,"véhicule")}</b>`):"";
+  $("fdone").textContent=r.length?`Voir ${r.length>1?"les "+plural(r.length,"véhicule"):"le véhicule"}`:"Aucun véhicule";
 }
 function renderCat(){
   renderEvs();
-  setOpts("ct",[...new Set(cat.lots.map(l=>l.type).filter(Boolean))].sort(),"Tous les types");
+  fillSelects();
   catStatus();renderGrid();
 }
 
@@ -907,11 +1079,11 @@ setInterval(()=>{if(catState==="ok")catStatus()},60000);
 
 /* ---------- fenêtres et bouton Retour du téléphone ---------- */
 const isOn=id=>$(id).classList.contains("on");
-const lockSync=()=>document.documentElement.classList.toggle("lock",["ov","fa","lb"].some(isOn));
+const lockSync=()=>document.documentElement.classList.toggle("lock",["ov","fa","lb","filters"].some(isOn));
 function pushOv(id){try{history.pushState({ov:id},"")}catch(e){}}
 function closeVia(id,fn){let st=null;try{st=history.state}catch(e){}if(st&&st.ov===id){try{history.back();return}catch(e){}}fn()}
 try{if(history.state&&history.state.ov)history.replaceState(null,"")}catch(e){}
-window.addEventListener("popstate",()=>{if(isOn("lb"))closeLb();else if(isOn("ov"))closeForm();else if(isOn("fa"))closeFiche()});
+window.addEventListener("popstate",()=>{if(isOn("filters"))closeFilters();else if(isOn("lb"))closeLb();else if(isOn("ov"))closeForm();else if(isOn("fa"))closeFiche()});
 
 /* ---------- photos ---------- */
 function openLb(id){
@@ -1143,7 +1315,7 @@ function flash(t,undo){$("tm").textContent=t;$("undo").hidden=!undo;$("toast").c
 document.addEventListener("keydown",e=>{
   if(isOn("lb")){if(e.key==="Escape")closeVia("lb",closeLb);else if(e.key==="ArrowRight")lbGo(1);else if(e.key==="ArrowLeft")lbGo(-1);return}
   if(e.key!=="Escape")return;
-  if(isOn("ov"))closeVia("ov",closeForm);else if(isOn("fa"))closeVia("fa",closeFiche);
+  if(isOn("filters"))closeVia("filters",closeFilters);else if(isOn("ov"))closeVia("ov",closeForm);else if(isOn("fa"))closeVia("fa",closeFiche);
 });
 
 /* ---------- exporter, importer, copier pour Excel ---------- */
@@ -1182,7 +1354,7 @@ async function copyCsv(){
 document.addEventListener("click",e=>{
   const tb=e.target.closest("[data-tab]");if(tb){showTab(tb.dataset.tab);return}
   const x=e.target.closest("[data-x]");if(x){const k=x.dataset.x;if(k==="exp")exportItems();else if(k==="imp")$("impf").click();else if(k==="csv")copyCsv();return}
-  const rs=e.target.closest("[data-reset]");if(rs){if(rs.dataset.reset==="cat"){evF="";$("cq").value="";$("ct").value="";renderCat()}else{$("q").value="";$("fs").value="";$("hp").checked=false;renderMes()}return}
+  const rs=e.target.closest("[data-reset]");if(rs){if(rs.dataset.reset==="cat"){evF="";$("cq").value="";clearFilters();renderCat()}else{$("q").value="";$("fs").value="";$("hp").checked=false;renderMes()}return}
   if(e.target.closest("[data-add]"))open(null,true);
 });
 $("evs").addEventListener("click",e=>{
@@ -1194,8 +1366,24 @@ $("evs").addEventListener("click",e=>{
 $("add").onclick=()=>open(null,true);
 ["q","fs","so","hp"].forEach(id=>$(id).addEventListener("input",renderMes));
 $("hp").addEventListener("change",renderMes);
-["cq","ct","co"].forEach(id=>$(id).addEventListener("input",renderGrid));
-["ct","co"].forEach(id=>$(id).addEventListener("change",renderGrid));
+["cq","co"].forEach(id=>$(id).addEventListener("input",renderGrid));
+["co","fan1","fan2","fprix","fkm"].forEach(id=>$(id).addEventListener("change",()=>{
+  const a=num(fVal("fan1")),b=num(fVal("fan2"));if(Number.isFinite(a)&&Number.isFinite(b)&&a>b){if(document.activeElement===$("fan1"))$("fan2").value=$("fan1").value;else $("fan1").value=$("fan2").value}
+  renderGrid()}));
+$("filters").addEventListener("click",e=>{
+  const c=e.target.closest("[data-fg]");if(c){const S=FS[c.dataset.fg],v=c.dataset.fv;S.has(v)?S.delete(v):S.add(v);renderGrid();const again=$("filters").querySelector(`[data-fg="${c.dataset.fg}"][data-fv="${CSS.escape(v)}"]`);if(again)again.focus();return}
+  if(e.target.closest("[data-mkall]")){mkAll=!mkAll;renderGrid();const m=$("filters").querySelector("[data-mkall]");if(m)m.focus();return}
+});
+$("fclear").onclick=()=>{clearFilters();renderGrid()};
+$("factive").addEventListener("click",e=>{
+  const p=e.target.closest("[data-rm]");if(!p)return;const g=p.dataset.rm;
+  if(FS[g])FS[g].delete(p.dataset.rv);else if(g==="an"){$("fan1").value="";$("fan2").value=""}else $(g).value="";
+  renderGrid();
+});
+$("fopen").onclick=openFilters;
+$("fclose").onclick=()=>closeVia("filters",closeFilters);
+$("fdone").onclick=()=>closeVia("filters",closeFilters);
+$("fshade").onclick=()=>closeVia("filters",closeFilters);
 $("cgrid").addEventListener("click",e=>{
   const f=e.target.closest("[data-fiche]");if(f){openFiche(f.dataset.fiche);return}
   const p=e.target.closest("[data-photos]");if(p)openLb(p.dataset.photos);
