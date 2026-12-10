@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-10T06:00-05:00",
+"maj": "2026-12-10T06:52-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
@@ -2591,12 +2591,12 @@
 "type": "Auto / camionnette",
 "vin": "KL8CD6SA6JC453607",
 "km": 125158,
-"prix": 1800.0,
-"mises": 14,
+"prix": 2000.0,
+"mises": 16,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1900.0,
+"miseMin": 2100.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
