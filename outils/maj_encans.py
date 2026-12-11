@@ -780,14 +780,14 @@ def main():
     events.append({"id": paq.get("id", ""), "maison": "Encan Paquette", "nom": paq["statut"], "detail": paq.get("detail", ""), "url": PAQ,
                    "finISO": paq.get("finISO", ""), "actif": paq["etat"] in ("ok", "a_analyser") or bool(paq_lots),
                    "lots": len(paq_lots) or None, "vehicules": len(paq_lots) or None})
-    for fn in (sources_plus.gcsurplus, sources_plus.valade):
+    for fn in (sources_plus.gcsurplus, sources_plus.valade, sources_plus.maison_encans):
         try:
             ev, new, ok = fn(get, TZ, category, raison_flags, MAX_PHOTOS)
         except Exception as e:  # format du site changé : on garde la version précédente
             print("ERREUR", fn.__name__, e, file=sys.stderr)
             ev, new, ok = None, [], False
         if not ok:
-            name = {"gcsurplus": "GCSurplus", "valade": "Valade (véhicules saisis)"}[fn.__name__]
+            name = {"gcsurplus": "GCSurplus", "valade": "Valade (véhicules saisis)", "maison_encans": "La Maison des Encans"}[fn.__name__]
             new = [reuse(l) for l in prev["lots"] if isinstance(l, dict) and l.get("encan") == name and still_open(l, now)]
             pe = next((e for e in prev_evs if e.get("maison") == name), None)
             ev = dict(pe, detail=stale(prev.get("maj", ""))) if pe else None

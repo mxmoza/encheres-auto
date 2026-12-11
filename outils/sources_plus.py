@@ -233,3 +233,67 @@ def valade(get, tz, category, raison_flags, max_photos):
     fins = sorted(l["finISO"] for l in lots if l["finISO"])
     ev.update(finISO=fins[0] if fins else "", lots=len(lots), vehicules=len(lots), actif=bool(lots))
     return ev, lots, True
+
+
+MDE = "https://live.encans.pro"
+MARQUES = ("acura|alfa romeo|audi|bmw|buick|cadillac|chevrolet|chevy|chrysler|dodge|fiat|ford|genesis|gmc|honda|hummer|hyundai|"
+           "infiniti|jaguar|jeep|kia|land rover|lexus|lincoln|mazda|mercedes|mini|mitsubishi|nissan|pontiac|porsche|ram|saturn|"
+           "smart|subaru|suzuki|tesla|toyota|volkswagen|vw|volvo|polaris|ski-doo|can-am|yamaha|harley|kawasaki|arctic cat|kenworth|"
+           "peterbilt|freightliner|mack|hino|isuzu")
+VEH = re.compile(r"\b(?:19[5-9]\d|20[0-3]\d)\b.{0,40}\b(?:" + MARQUES + r")\b|\b(?:" + MARQUES + r")\b.{0,40}\b(?:19[5-9]\d|20[0-3]\d)\b"
+                 r"|\b(?:voiture|automobile|camionnette|camion|motocyclette|moto|motoneige|vtt|roulotte|remorque|véhicule|vehicule)\b",
+                 re.I)
+JOUETS = re.compile(r"miniature|jouet|mod[eè]le r[ée]duit|die.?cast|hot wheels|dinky|tonka|matchbox|échelle|1/\d\d|affiche|plaque|"
+                     r"livre|revue|enseigne|pièce de monnaie|monnaie|billet|timbre|carte|bijou|montre|figurine|dollars?|cents?|\bonces?\b|lingot|médaille|medaille", re.I)
+
+
+def maison_encans(get, tz, category, raison_flags, max_photos):
+    """La Maison des Encans (4556, rue de Rouen) : surtout des objets. On lit chaque catalogue
+    et on garde seulement les lots qui sont de vrais véhicules (année + marque, ou « voiture »...)."""
+    ev = {"id": "maison-encans", "maison": "La Maison des Encans", "nom": "Aucun véhicule dans les encans en cours",
+          "url": MDE + "/encans", "actif": False}
+    page = get(MDE + "/encans")
+    if page is None:
+        return ev, [], False
+    lots = []
+    seen = set()
+    for m in re.finditer(r'<h4 class="media-heading date"[^>]*>(.*?)</h4>\s*<h4 class="media-heading title"[^>]*><a href="(/vendeur/[^"]+/catalogue/(\w+))"[^>]*>(.*?)</a>', page, re.S):
+        when, href, aid, title = _text(m.group(1)), m.group(2), m.group(3), _text(m.group(4))
+        if aid in seen:
+            continue
+        seen.add(aid)
+        try:
+            fin = datetime.strptime(re.sub(r"\s*E[SD]T\s*$", "", when), "%A, %B %d, %Y %I:%M %p").replace(tzinfo=tz).isoformat()
+        except ValueError:
+            fin = ""
+        cat = get(MDE + href)
+        if cat is None:
+            continue
+        pct = re.search(r"(\d{1,2}(?:[.,]\d+)?)\s*%\s*de frais", _text(cat), re.I)
+        for m2 in re.finditer(r'<strong[^>]*><a href="(/(?:seller|vendeur)/[^"]+/lot/(\w+))"[^>]*>(.*?)</a></strong>(?:<br[^>]*>)?(?:<div[^>]*>(.*?)</div>)?', cat, re.S):
+            lhref, lid, ltitle, ldesc = m2.group(1), m2.group(2), m2.group(3), m2.group(4) or ""
+            im = re.findall(r'<img[^>]*src="([^"]+)"', cat[max(0, m2.start() - 700):m2.start()])
+            img = im[-1] if im else ""
+            txt = _text(ltitle) + " " + _text(ldesc)
+            if not VEH.search(txt) or JOUETS.search(txt):
+                continue
+            ym = re.search(r"\b(19[5-9]\d|20[0-3]\d)\b", txt)
+            mk = re.search(r"\b(" + MARQUES + r")\b", txt, re.I)
+            photo = ("https:" + html.unescape(img).split("?")[0]) if img and img.startswith("//") else ""
+            name = _text(ltitle)[:120]
+            raison, flags = raison_flags(txt)
+            lots.append({
+                "id": f"mde-{lid}", "encan": "La Maison des Encans", "evId": ev["id"], "evenement": title[:120], "lot": "",
+                "titre": name, "annee": int(ym.group(1)) if ym else None, "marque": _mk(mk.group(1)) if mk else "",
+                "modele": "", "type": category(name), "vin": "", "km": None, "prix": None, "mises": None, "reserve": "",
+                "finISO": fin, "finApres": True, "lieu": "Montréal", "adresse": "La Maison des Encans : 4556, rue de Rouen, Montréal",
+                "lieuCarte": "4556 rue de Rouen, Montréal, QC H1V 3V9", "details": [], "description": _text(ldesc)[:1500],
+                "raison": raison, "drapeaux": flags, "url": MDE + lhref, "fmode": "pct",
+                "frais": float(pct.group(1).replace(",", ".")) if pct else 15.0,
+                "photos": [photo] if photo else [], "photosSource": [photo] if photo else [],
+            })
+        time.sleep(0.3)
+    if lots:
+        fins = sorted(l["finISO"] for l in lots if l["finISO"])
+        ev.update(nom="Encan en direct", finISO=fins[0] if fins else "", actif=True, lots=len(lots), vehicules=len(lots))
+    return ev, lots, True

@@ -579,6 +579,7 @@ details.blk[open]{padding-bottom:20px}
         <a href="https://www.encanpaquette.com/fr/auctions" target="_blank" rel="noopener"><b>Encan Paquette</b><span>Encans de voitures et de camions chaque semaine.</span></a>
         <a href="https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&amp;vndsld=0&amp;sc=ach-shop&amp;hpcs=2300" target="_blank" rel="noopener"><b>GCSurplus</b><span>Véhicules du gouvernement fédéral situés au Québec (2350, rue Dickson, Montréal, et ailleurs).</span></a>
         <a href="https://huissiersvalade.com/vente-sabot/" target="_blank" rel="noopener"><b>Valade (véhicules saisis)</b><span>Ventes sur offre, chaque jeudi à 12 h. Véhicules chez Remorquage Météor, 9405, boul. Saint-Michel.</span></a>
+        <a href="https://live.encans.pro/encans" target="_blank" rel="noopener"><b>La Maison des Encans</b><span>4556, rue de Rouen, Montréal. Surtout des objets : le robot lit chaque catalogue et garde seulement les véhicules.</span></a>
         <a href="https://www.openlane.ca/fr/" target="_blank" rel="noopener"><b>OPENLANE</b><span>Réservé aux concessionnaires. Ajoutez ses véhicules à la main dans « Mes véhicules ».</span></a>
       </div>
       </section>
@@ -593,7 +594,7 @@ details.blk[open]{padding-bottom:20px}
           <li><b>Registre des ventes du ministère de la Justice</b> : ventes sous contrôle de justice partout au Québec. Le site bloque les robots. <a href="https://www.registredesventes.justice.gouv.qc.ca/" target="_blank" rel="noopener">Voir le registre</a></li>
           <li><b>Revenu Québec, biens non réclamés</b> : vendus par des liquidateurs, le lieu change. <a href="https://www.revenuquebec.ca/fr/biens-non-reclames/sinformer/ventes-de-biens/" target="_blank" rel="noopener">Voir les ventes</a></li>
           <li><b>Copart</b> (Montréal) et <b>IAA</b> (715, rue Dubois, Saint-Eustache) : un particulier doit passer par un courtier. <a href="https://www.copart.com/fr-CA/locations/montreal-qc-205" target="_blank" rel="noopener">Copart</a> · <a href="https://www.iaai.com/fr-ca/" target="_blank" rel="noopener">IAA</a></li>
-          <li><b>Pas de véhicules</b> : La Maison des Encans (monnaie, objets), Kavanagh, Enchères Champagne, Iegor et Heffel (art et antiquités), ventes d'immeubles pour taxes de Montréal et de Laval.</li>
+          <li><b>Pas de véhicules</b> : Kavanagh, Enchères Champagne, Iegor et Heffel (art et antiquités), ventes d'immeubles pour taxes de Montréal et de Laval.</li>
           <li><b>Pas de liste en ligne trouvée</b> : Encans Québec, Nova Encanteurs, Fournier Encanteurs, Encan Direct H. Grégoire (marchand d'autos, 2470, boul. Curé-Labelle), Encan &amp; Liquidation de Faillites, Encans Liquid'Action. Appelez-les pour connaître leurs ventes.</li>
         </ul>
       </section>
@@ -621,6 +622,7 @@ details.blk[open]{padding-bottom:20px}
         <li><b>Paquette :</b> 375 $ de frais de récupération (Carfax inclus) et les frais écrits sur certains lots (une clé, par exemple). Sa prime d'acheteur n'est pas publiée : elle n'est pas comptée.</li>
         <li><b>GCSurplus :</b> pas de prime d'acheteur. Les taxes s'appliquent.</li>
         <li><b>Valade :</b> pas de frais annoncés. Vous payez votre offre et les taxes, plus 28,74 $ par jour si vous ne prenez pas le véhicule le jour même.</li>
+        <li><b>La Maison des Encans :</b> 15 % de frais d'encan, plus les taxes.</li>
         <li><b>OPENLANE :</b> entrez ses frais dans « Frais fixes ».</li>
         <li><b>Taxes :</b> TPS 5 % et TVQ 9,975 %.</li>
       </ul>
@@ -698,7 +700,7 @@ details.blk[open]{padding-bottom:20px}
     </div>
   </form>
 </div>
-<datalist id="maisons"><option>Encan Atlas</option><option>Encan Atlas (appel d'offres)</option><option>CAG (via Atlas)</option><option>Encan Paquette</option><option>GCSurplus</option><option>Valade (véhicules saisis)</option><option>OPENLANE</option></datalist>
+<datalist id="maisons"><option>Encan Atlas</option><option>Encan Atlas (appel d'offres)</option><option>CAG (via Atlas)</option><option>Encan Paquette</option><option>GCSurplus</option><option>Valade (véhicules saisis)</option><option>La Maison des Encans</option><option>OPENLANE</option></datalist>
 <div class="ov" id="fa" role="dialog" aria-modal="true" aria-labelledby="fat"><div class="dlg" id="fad"></div></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photos du véhicule">
   <div class="lbh"><div class="lbt"><b id="lbt"></b><a id="lbl" href="#" target="_blank" rel="noopener">Voir sur le site de l'encan</a></div><button type="button" class="btn" id="lbx">Fermer</button></div>
@@ -727,7 +729,7 @@ const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Dat
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const plus=k=>ymd(new Date(today().getTime()+k*864e5));
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
-const PHOTO_URL=/^https:\/\/(?:(?:[\w-]+\.)*(?:encanatlasauction\.com|encanpaquette\.com|gcsurplus\.ca|huissiersvalade\.com)|nerdauto-dealer-encanpaquette-[\w-]+\.s3(?:[.-][\w-]+)*\.amazonaws\.com)\/[\w\-.\/%~+]+$/i;
+const PHOTO_URL=/^https:\/\/(?:(?:[\w-]+\.)*(?:encanatlasauction\.com|encanpaquette\.com|gcsurplus\.ca|huissiersvalade\.com|speedpixel\.net)|nerdauto-dealer-encanpaquette-[\w-]+\.s3(?:[.-][\w-]+)*\.amazonaws\.com)\/[\w\-.\/%~+]+$/i;
 const safePhoto=p=>/^(?:photos|vignettes)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(p||"")||PHOTO_URL.test(p||"")?p:"";
 const cover=l=>safePhoto(l&&l.vignette)||safePhoto(((l&&l.photos)||[])[0]);
 const endOf=v=>{const d=parse(v.date);if(!d)return null;const m=/^(\d{1,2}):(\d{2})/.exec(v.heure||"");if(m)d.setHours(+m[1],+m[2]);else d.setHours(23,59);return d.getTime()};
@@ -815,6 +817,14 @@ const HOUSES={
     inspection:"Le mercredi avant la vente, de 13 h à 15 h, chez Remorquage Météor, 9405, boul. Saint-Michel, Montréal.",
     paiement:()=>"Dans l'heure après l'adjudication, par virement Interac.",
     retrait:"Le jour même avant 16 h. Ensuite : 28,74 $ par jour d'entreposage.",
+  },
+  "La Maison des Encans":{
+    fmode:"pct",frais:15,primeLab:"Frais d'encan",fixes:[],pay:[["std","Sur place ou par téléphone, dans les 48 h"]],
+    raisonT:"Encan d'objets et de successions",
+    raison:"La Maison des Encans de Montréal vend surtout des objets (successions, collections). Les véhicules y sont rares.",
+    inspection:"Sur place, du lundi au vendredi de 10 h à 16 h 30 (sauf le mercredi), au 4556, rue de Rouen.",
+    paiement:()=>"Sur place ou par téléphone, dans les 48 h après la vente.",
+    retrait:"Dans les 48 h, au 4556, rue de Rouen, Montréal.",
   },
   "Encan Paquette":{
     fmode:"pct",frais:null,primeLab:"Prime d'acheteur",fixes:[["Frais de récupération (Carfax inclus)",375]],pay:[["std","Chèque certifié, traite ou virement"]],
@@ -941,7 +951,7 @@ function showTab(t){
 }
 
 /* ---------- catalogue (À vendre) ---------- */
-const OFFN={"Atlas : appel d'offres":"les appels d'offres d'Atlas","CAG (via Atlas)":"le CAG"};
+const OFFN={"Atlas : appel d'offres":"les appels d'offres d'Atlas","CAG (via Atlas)":"le CAG","La Maison des Encans":"La Maison des Encans (aucun véhicule dans ses encans)"};
 function setOpts(sel,vals,all){const cur=$(sel).value;$(sel).innerHTML=`<option value="">${all}</option>`+vals.map(s=>`<option${s===cur?" selected":""}>${esc(s)}</option>`).join("")}
 function priceInfo(l){
   const px=num(l.prix),dep=num(l.miseDepart),n=l.mises|0;
