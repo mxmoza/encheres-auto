@@ -34,8 +34,14 @@ tour) et sa fiche : entrepôt et adresse, caractéristiques, constat d'état
 clé), rapport CARFAX et fiche PDF fournis par l'encan, photos. La prime
 d'acheteur n'est pas publiée : "frais" reste null. Si la page change de
 format, elle est copiée dans OUT_DIR/paquette.html ("paquette":"a_analyser").
+
+GCSurplus (Québec seulement) et Valade (véhicules saisis, sur offre) : voir
+sources_plus.py.
 """
 import hashlib, io, json, os, re, sys, html, time, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sources_plus  # noqa: E402  GCSurplus et Valade
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -774,6 +780,22 @@ def main():
     events.append({"id": paq.get("id", ""), "maison": "Encan Paquette", "nom": paq["statut"], "detail": paq.get("detail", ""), "url": PAQ,
                    "finISO": paq.get("finISO", ""), "actif": paq["etat"] in ("ok", "a_analyser") or bool(paq_lots),
                    "lots": len(paq_lots) or None, "vehicules": len(paq_lots) or None})
+    for fn in (sources_plus.gcsurplus, sources_plus.valade):
+        try:
+            ev, new, ok = fn(get, TZ, category, raison_flags, MAX_PHOTOS)
+        except Exception as e:  # format du site changé : on garde la version précédente
+            print("ERREUR", fn.__name__, e, file=sys.stderr)
+            ev, new, ok = None, [], False
+        if not ok:
+            name = {"gcsurplus": "GCSurplus", "valade": "Valade (véhicules saisis)"}[fn.__name__]
+            new = [reuse(l) for l in prev["lots"] if isinstance(l, dict) and l.get("encan") == name and still_open(l, now)]
+            pe = next((e for e in prev_evs if e.get("maison") == name), None)
+            ev = dict(pe, detail=stale(prev.get("maj", ""))) if pe else None
+            pannes.append(f"{name} injoignable ({len(new)} lots repris)")
+        new = [l for l in new if still_open(l, now)]
+        lots += new
+        if ev:
+            events.append(ev)
     if paq["etat"] == "a_analyser":
         open(os.path.join(out, "paquette.html"), "w", encoding="utf-8").write(paq_html)
     for name in ("Encan Atlas", "Atlas : appel d'offres", "CAG (via Atlas)"):

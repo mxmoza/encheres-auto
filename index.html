@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <title>Suivi enchères auto</title>
-<meta name="claude:search" content="Suivi d'encans de véhicules au Québec pour l'achat-revente, en trois onglets. À vendre : les prochains encans (Encan Atlas, CAG, Encan Paquette) en cartes à toucher pour filtrer, des filtres à gauche, puis les véhicules en cartes avec photo, temps restant, mise et total avec frais et taxes. Chaque fiche montre toutes les photos de l'encan, un panneau de prix et 2 étapes : combien ça coûte avec frais et taxes, et le prix d'achat idéal selon Carfax Canada. Mes véhicules : suivi et profit estimé. Apparence sobre et minimaliste (noir, gris, blanc cassé), barre latérale, thème clair, sombre ou automatique.">
+<meta name="claude:search" content="Suivi d'encans de véhicules au Québec pour l'achat-revente, en trois onglets. À vendre : les prochains encans (Encan Atlas, CAG, Encan Paquette, GCSurplus, véhicules saisis de Valade) en cartes à toucher pour filtrer, des filtres à gauche dont la région du Québec, puis les véhicules en cartes avec photo, temps restant, mise et total avec frais et taxes. Chaque fiche montre toutes les photos de l'encan, un panneau de prix et 2 étapes : combien ça coûte avec frais et taxes, et le prix d'achat idéal selon Carfax Canada. Mes véhicules : suivi et profit estimé. Apparence sobre et minimaliste (noir, gris, blanc cassé), barre latérale, thème clair, sombre ou automatique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -489,6 +489,7 @@ details.blk[open]{padding-bottom:20px}
           <button type="button" class="btn fx" id="fclose" aria-label="Fermer les filtres">✕</button>
         </div>
         <div class="fbody">
+          <div class="fgp"><h3>Région</h3><div class="fcs" data-grp="region"></div></div>
           <div class="fgp"><h3>Type de véhicule</h3><div class="fcs" data-grp="type"></div></div>
           <div class="fgp"><h3>Marque</h3><div class="fcs" data-grp="marque"></div></div>
           <div class="fgp"><h3>Année</h3><div class="frow"><label class="f">De<select id="fan1"></select></label><label class="f">À<select id="fan2"></select></label></div></div>
@@ -576,8 +577,25 @@ details.blk[open]{padding-bottom:20px}
         <a href="https://bid.encanatlasauction.com/?ViewFilter=Current" target="_blank" rel="noopener"><b>Atlas : appels d'offres</b><span>Le prix minimum est affiché. Toutes les offres sont étudiées.</span></a>
         <a href="https://encanatlasauction.com/" target="_blank" rel="noopener"><b>CAG (via Atlas)</b><span>Véhicules des organismes publics du Québec.</span></a>
         <a href="https://www.encanpaquette.com/fr/auctions" target="_blank" rel="noopener"><b>Encan Paquette</b><span>Encans de voitures et de camions chaque semaine.</span></a>
+        <a href="https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&amp;vndsld=0&amp;sc=ach-shop&amp;hpcs=2300" target="_blank" rel="noopener"><b>GCSurplus</b><span>Véhicules du gouvernement fédéral situés au Québec (2350, rue Dickson, Montréal, et ailleurs).</span></a>
+        <a href="https://huissiersvalade.com/vente-sabot/" target="_blank" rel="noopener"><b>Valade (véhicules saisis)</b><span>Ventes sur offre, chaque jeudi à 12 h. Véhicules chez Remorquage Météor, 9405, boul. Saint-Michel.</span></a>
         <a href="https://www.openlane.ca/fr/" target="_blank" rel="noopener"><b>OPENLANE</b><span>Réservé aux concessionnaires. Ajoutez ses véhicules à la main dans « Mes véhicules ».</span></a>
       </div>
+      </section>
+      <section>
+        <h2>Les autres encans, à vérifier vous-même</h2>
+        <p class="small">Ces encans ne sont pas lus automatiquement : leur site bloque les robots, il ne vend pas de véhicules, ou il n'a pas de liste en ligne.</p>
+        <ul class="how olist">
+          <li><b>Encan municipal de Laval</b> : fourrière, 1535, rue Cunard (Info-Encan : 450 662-5030). Une ou deux ventes par année sur FollowMyBid. <a href="https://www.laval.ca/calendrier-activites/encan-municipal/" target="_blank" rel="noopener">Voir les dates</a></li>
+          <li><b>CBL Huissiers</b> : véhicules saisis, 9405, boul. Saint-Michel. Le site bloque les robots. <a href="https://huissier.qc.ca/ventes-sabots/" target="_blank" rel="noopener">Voir les véhicules</a></li>
+          <li><b>Ritchie Bros</b> : 1373, rue Brière, Mont-Saint-Hilaire. Le site bloque les robots. <a href="https://www.rbauction.com/" target="_blank" rel="noopener">Voir le site</a></li>
+          <li><b>Encans des Laurentides</b> (Saint-Jérôme) et <b>Encan West Island</b> (3700, rue Griffith) : sur HiBid, qui bloque les robots. Surtout des objets. <a href="https://encansdeslaurentides.hibid.com/" target="_blank" rel="noopener">Laurentides</a> · <a href="https://encanwestisland.com/" target="_blank" rel="noopener">West Island</a></li>
+          <li><b>Registre des ventes du ministère de la Justice</b> : ventes sous contrôle de justice partout au Québec. Le site bloque les robots. <a href="https://www.registredesventes.justice.gouv.qc.ca/" target="_blank" rel="noopener">Voir le registre</a></li>
+          <li><b>Revenu Québec, biens non réclamés</b> : vendus par des liquidateurs, le lieu change. <a href="https://www.revenuquebec.ca/fr/biens-non-reclames/sinformer/ventes-de-biens/" target="_blank" rel="noopener">Voir les ventes</a></li>
+          <li><b>Copart</b> (Montréal) et <b>IAA</b> (715, rue Dubois, Saint-Eustache) : un particulier doit passer par un courtier. <a href="https://www.copart.com/fr-CA/locations/montreal-qc-205" target="_blank" rel="noopener">Copart</a> · <a href="https://www.iaai.com/fr-ca/" target="_blank" rel="noopener">IAA</a></li>
+          <li><b>Pas de véhicules</b> : La Maison des Encans (monnaie, objets), Kavanagh, Enchères Champagne, Iegor et Heffel (art et antiquités), ventes d'immeubles pour taxes de Montréal et de Laval.</li>
+          <li><b>Pas de liste en ligne trouvée</b> : Encans Québec, Nova Encanteurs, Fournier Encanteurs, Encan Direct H. Grégoire (marchand d'autos, 2470, boul. Curé-Labelle), Encan &amp; Liquidation de Faillites, Encans Liquid'Action. Appelez-les pour connaître leurs ventes.</li>
+        </ul>
       </section>
       <section>
         <h2>Outils utiles</h2>
@@ -601,6 +619,8 @@ details.blk[open]{padding-bottom:20px}
         <li><b>Atlas :</b> une prime de 18 % jusqu'à 9 999 $, 13,5 % de 10 000 $ à 50 000 $, 10 % jusqu'à 100 000 $, 8 % jusqu'à 200 000 $, puis 5 %. Plus 310 $ de frais fixes : 250 $ de documentation et 60 $ pour vérifier les dettes (RDPRM).</li>
         <li><b>CAG :</b> 10 % de frais.</li>
         <li><b>Paquette :</b> 375 $ de frais de récupération (Carfax inclus) et les frais écrits sur certains lots (une clé, par exemple). Sa prime d'acheteur n'est pas publiée : elle n'est pas comptée.</li>
+        <li><b>GCSurplus :</b> pas de prime d'acheteur. Les taxes s'appliquent.</li>
+        <li><b>Valade :</b> pas de frais annoncés. Vous payez votre offre et les taxes, plus 28,74 $ par jour si vous ne prenez pas le véhicule le jour même.</li>
         <li><b>OPENLANE :</b> entrez ses frais dans « Frais fixes ».</li>
         <li><b>Taxes :</b> TPS 5 % et TVQ 9,975 %.</li>
       </ul>
@@ -678,7 +698,7 @@ details.blk[open]{padding-bottom:20px}
     </div>
   </form>
 </div>
-<datalist id="maisons"><option>Encan Atlas</option><option>Encan Atlas (appel d'offres)</option><option>CAG (via Atlas)</option><option>Encan Paquette</option><option>OPENLANE</option></datalist>
+<datalist id="maisons"><option>Encan Atlas</option><option>Encan Atlas (appel d'offres)</option><option>CAG (via Atlas)</option><option>Encan Paquette</option><option>GCSurplus</option><option>Valade (véhicules saisis)</option><option>OPENLANE</option></datalist>
 <div class="ov" id="fa" role="dialog" aria-modal="true" aria-labelledby="fat"><div class="dlg" id="fad"></div></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photos du véhicule">
   <div class="lbh"><div class="lbt"><b id="lbt"></b><a id="lbl" href="#" target="_blank" rel="noopener">Voir sur le site de l'encan</a></div><button type="button" class="btn" id="lbx">Fermer</button></div>
@@ -707,7 +727,7 @@ const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Dat
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const plus=k=>ymd(new Date(today().getTime()+k*864e5));
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
-const PHOTO_URL=/^https:\/\/(?:(?:[\w-]+\.)*(?:encanatlasauction\.com|encanpaquette\.com)|nerdauto-dealer-encanpaquette-[\w-]+\.s3(?:[.-][\w-]+)*\.amazonaws\.com)\/[\w\-.\/%~+]+$/i;
+const PHOTO_URL=/^https:\/\/(?:(?:[\w-]+\.)*(?:encanatlasauction\.com|encanpaquette\.com|gcsurplus\.ca|huissiersvalade\.com)|nerdauto-dealer-encanpaquette-[\w-]+\.s3(?:[.-][\w-]+)*\.amazonaws\.com)\/[\w\-.\/%~+]+$/i;
 const safePhoto=p=>/^(?:photos|vignettes)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(p||"")||PHOTO_URL.test(p||"")?p:"";
 const cover=l=>safePhoto(l&&l.vignette)||safePhoto(((l&&l.photos)||[])[0]);
 const endOf=v=>{const d=parse(v.date);if(!d)return null;const m=/^(\d{1,2}):(\d{2})/.exec(v.heure||"");if(m)d.setHours(+m[1],+m[2]);else d.setHours(23,59);return d.getTime()};
@@ -780,6 +800,22 @@ const HOUSES={
     paiement:t=>t?`Payez tout et récupérez le véhicule au plus tard le ${dlong(t+3*DAY)}. Après : 50 $ + taxes par jour de retard.`:"Payez tout et récupérez le véhicule dans les 3 jours.",
     retrait:"Dans les 3 jours, au 3675, boul. Saint-Jean-Baptiste, Montréal. Pas de mécanique sur place.",
   },
+  "GCSurplus":{
+    fmode:"pct",frais:0,primeLab:"Prime d'acheteur",fixes:[],pay:[["std","Carte, débit, traite ou chèque certifié"]],
+    raisonT:"Surplus du gouvernement du Canada",
+    raison:"Bien d'un ministère fédéral, vendu par GCSurplus (Services publics et Approvisionnement Canada). Pas de prime d'acheteur.",
+    inspection:"Sur rendez-vous seulement, en semaine : GCSurplus Québec, 514 283-5511.",
+    paiement:()=>"Après la vente, en ligne par carte ou sur rendez-vous au centre de vente.",
+    retrait:"Sur rendez-vous, à vos frais. Les heures de clôture peuvent être prolongées de 2 minutes si quelqu'un mise à la fin.",
+  },
+  "Valade (véhicules saisis)":{
+    fmode:"pct",frais:0,primeLab:"Prime d'acheteur",fixes:[],pay:[["std","Virement Interac dans l'heure"]],
+    raisonT:"Véhicule saisi",
+    raison:"Vente sous contrôle de justice, de gré à gré, par Valade et associés, huissiers. Vous faites une offre écrite; la plus haute offre jugée raisonnable gagne.",
+    inspection:"Le mercredi avant la vente, de 13 h à 15 h, chez Remorquage Météor, 9405, boul. Saint-Michel, Montréal.",
+    paiement:()=>"Dans l'heure après l'adjudication, par virement Interac.",
+    retrait:"Le jour même avant 16 h. Ensuite : 28,74 $ par jour d'entreposage.",
+  },
   "Encan Paquette":{
     fmode:"pct",frais:null,primeLab:"Prime d'acheteur",fixes:[["Frais de récupération (Carfax inclus)",375]],pay:[["std","Chèque certifié, traite ou virement"]],
     raisonT:"Vendu par un huissier pour un créancier",
@@ -805,7 +841,7 @@ function lotTerms(l){
 function rateOf(T,b,pctU){if(T.tiers){const t=T.tiers.find(t=>b<=t[1])||T.tiers[T.tiers.length-1];return t[2]}return(Number.isFinite(T.pct)?T.pct:(num(pctU)||0))/100}
 function bd(T,b,pay,pctU){
   const p=rateOf(T,b,pctU),lab=T.h.primeLab||"Prime d'acheteur",unk=!T.tiers&&!Number.isFinite(T.pct)&&!Number.isFinite(num(pctU));
-  const rows=[["Mise gagnante",b],unk?[lab,0,"pas publiée"]:[`${lab} (${pctTxt(p)})`,b*p]];
+  const rows=[["Mise gagnante",b],unk?[lab,0,"pas publiée"]:p===0&&!T.tiers?[`${lab} : aucune`,0]:[`${lab} (${pctTxt(p)})`,b*p]];
   for(const f of T.fixes)rows.push([f[0],f[1]]);
   if(pay==="vir"&&T.virement)rows.push(["Virement bancaire",T.virement]);
   const sub=rows.reduce((a,r)=>a+r[1],0),tps=sub*.05,tvq=sub*.09975,tt=sub+tps+tvq;
@@ -909,6 +945,8 @@ const OFFN={"Atlas : appel d'offres":"les appels d'offres d'Atlas","CAG (via Atl
 function setOpts(sel,vals,all){const cur=$(sel).value;$(sel).innerHTML=`<option value="">${all}</option>`+vals.map(s=>`<option${s===cur?" selected":""}>${esc(s)}</option>`).join("")}
 function priceInfo(l){
   const px=num(l.prix),dep=num(l.miseDepart),n=l.mises|0;
+  if(l.surOffre)return{lab:"Vente sur offre",v:NaN,sub:"aucun prix minimum publié"};
+  if(Number.isFinite(px)&&l.misesInconnues)return{lab:"Mise actuelle",v:px,sub:"nombre de mises non publié"};
   if(Number.isFinite(px)&&n>0)return{lab:"Mise actuelle",v:px,sub:plural(n,"mise")};
   if(Number.isFinite(px))return{lab:"Mise de départ",v:px,sub:"aucune mise"};
   if(Number.isFinite(dep))return{lab:"Mise de départ",v:dep,sub:"aucune mise"};
@@ -952,10 +990,43 @@ function specs(l){
   if(/intégrale|integrale|4x4|quatre|4 roues|awd|4wd/.test(w0))w="Intégrale ou 4x4";else if(/avant/.test(w0))w="Avant";else if(/arrière|arriere/.test(w0))w="Arrière";
   const o={f,b,w};SPC.set(l,o);return o;
 }
+const REGIONS={
+"Montréal":"montreal|montreal-nord|montreal-est|montreal-ouest|anjou|lachine|lasalle|verdun|saint-laurent|saint-leonard|outremont|rosemont|hochelaga|riviere-des-prairies|pointe-aux-trembles|rdp|ahuntsic|villeray|cote-des-neiges|ndg|notre-dame-de-grace|westmount|mont-royal|dorval|pointe-claire|kirkland|beaconsfield|baie-d urfe|sainte-anne-de-bellevue|pierrefonds|roxboro|dollard-des-ormeaux|ile-bizard|cote-saint-luc|hampstead|montreal-est|senneville",
+"Laval":"laval|chomedey|vimont|auteuil|duvernay|sainte-rose|fabreville|laval-des-rapides|pont-viau|saint-francois|saint-vincent-de-paul|laval-ouest|sainte-dorothee|laval-sur-le-lac|ile-jesus",
+"Laurentides":"mirabel|saint-eustache|saint-jerome|blainville|boisbriand|sainte-therese|rosemere|lorraine|bois-des-filion|sainte-anne-des-plaines|deux-montagnes|sainte-marthe-sur-le-lac|pointe-calumet|saint-joseph-du-lac|oka|saint-placide|saint-colomban|sainte-sophie|prevost|piedmont|saint-sauveur|sainte-adele|sainte-agathe-des-monts|val-david|val-morin|mont-tremblant|labelle|riviere-rouge|mont-laurier|la macaza|lachute|brownsburg-chatham|saint-hippolyte|sainte-anne-des-lacs|saint-lin|gore|wentworth-nord|grenville|ferme-neuve|l annonciation|nominingue|morin-heights|estérel|esterel|saint-adolphe-d howard",
+"Lanaudière":"lanoraie|repentigny|terrebonne|mascouche|lachenaie|la plaine|joliette|berthierville|saint-lin-laurentides|l assomption|lavaltrie|saint-sulpice|l epiphanie|saint-charles-borromee|notre-dame-des-prairies|rawdon|saint-gabriel|saint-jean-de-matha|sainte-julienne|saint-felix-de-valois|saint-roch-de-l achigan|saint-esprit|crabtree|saint-paul|saint-thomas|saint-donat|chertsey|saint-calixte|saint-jacques",
+"Montérégie":"longueuil|brossard|boucherville|saint-bruno|saint-lambert|greenfield park|saint-hubert|la prairie|candiac|delson|sainte-catherine|saint-constant|chateauguay|mercier|beauharnois|salaberry-de-valleyfield|valleyfield|vaudreuil|vaudreuil-dorion|pincourt|ile-perrot|les cedres|coteau-du-lac|saint-lazare|hudson|rigaud|saint-jean-sur-richelieu|chambly|carignan|beloeil|mont-saint-hilaire|otterburn park|mcmasterville|saint-basile-le-grand|sainte-julie|varennes|vercheres|contrecoeur|sorel-tracy|sorel|tracy|saint-hyacinthe|granby|bromont|cowansville|farnham|marieville|richelieu|iberville|napierville|saint-remi|huntingdon|ormstown|acton vale|saint-pie|saint-amable|calixa-lavallee|saint-ours|saint-denis-sur-richelieu|lacolle|sutton|waterloo|dunham|bedford|saint-cesaire",
+"Estrie":"sherbrooke|magog|coaticook|lac-megantic|east angus|windsor|asbestos|val-des-sources|richmond|north hatley|stanstead|ayer s cliff|lennoxville|fleurimont|rock forest|bromptonville|cookshire|weedon|danville|eastman|orford",
+"Capitale-Nationale":"quebec|ville de quebec|levis-quebec|sainte-foy|charlesbourg|beauport|ancienne-lorette|l ancienne-lorette|saint-augustin-de-desmaures|cap-rouge|loretteville|val-belair|lac-beauport|stoneham|shannon|la jacques-cartier|sainte-catherine-de-la-jacques-cartier|pont-rouge|donnacona|saint-raymond|portneuf|baie-saint-paul|la malbaie|clermont|chateau-richer|sainte-anne-de-beaupre|boischatel|l ange-gardien|ile d orleans|saint-marc-des-carrieres|deschambault",
+"Chaudière-Appalaches":"levis|saint-romuald|saint-nicolas|charny|saint-georges|beauceville|sainte-marie|saint-joseph-de-beauce|thetford mines|montmagny|lac-etchemin|saint-apollinaire|saint-lambert-de-lauzon|scott|vallee-jonction|saint-henri|sainte-claire|l islet|saint-jean-port-joli|disraeli|black lake",
+"Mauricie":"trois-rivieres|shawinigan|la tuque|louiseville|cap-de-la-madeleine|grand-mere|saint-tite|sainte-anne-de-la-perade|notre-dame-du-mont-carmel|saint-boniface|yamachiche|pointe-du-lac",
+"Centre-du-Québec":"drummondville|victoriaville|becancour|nicolet|plessisville|warwick|princeville|kingsey falls|saint-cyrille-de-wendover|daveluyville|saint-germain-de-grantham|wickham",
+"Outaouais":"gatineau|hull|aylmer|buckingham|masson-angers|chelsea|cantley|val-des-monts|maniwaki|papineauville|thurso|shawville|wakefield|la peche|pontiac|gracefield|montebello|saint-andre-avellin",
+"Saguenay–Lac-Saint-Jean":"saguenay|chicoutimi|jonquiere|la baie|alma|roberval|dolbeau-mistassini|saint-felicien|chambord|metabetchouan|desbiens|saint-honore|normandin|saint-prime",
+"Bas-Saint-Laurent":"rimouski|riviere-du-loup|matane|amqui|mont-joli|trois-pistoles|cabano|temiscouata-sur-le-lac|pohenegamook|la pocatiere|saint-pascal|degelis|sayabec|causapscal|le bic",
+"Abitibi-Témiscamingue":"rouyn-noranda|val-d or|amos|la sarre|ville-marie|temiscaming|senneterre|malartic|macamic",
+"Côte-Nord":"baie-comeau|sept-iles|port-cartier|forestville|havre-saint-pierre|fermont|les escoumins|tadoussac|chute-aux-outardes|ragueneau|natashquan|blanc-sablon",
+"Gaspésie–Îles-de-la-Madeleine":"gaspe|chandler|carleton-sur-mer|new richmond|bonaventure|sainte-anne-des-monts|maria|paspebiac|grande-riviere|perce|murdochville|iles-de-la-madeleine|cap-aux-meules|fatima|havre-aubert|grande-entree|l etang-du-nord",
+"Nord-du-Québec":"chibougamau|chapais|lebel-sur-quevillon|matagami|radisson|kuujjuaq|chisasibi|mistissini|waswanipi"};
+const CITY_REG=(()=>{const m=new Map();for(const r in REGIONS)for(const c of REGIONS[r].split("|"))m.set(c,r);return m})();
+const RGC=new WeakMap();
+function regionOf(l){
+  if(RGC.has(l))return RGC.get(l);
+  const raw=[l.lieu,l.adresse,l.lieuCarte].filter(Boolean).join(" , ");
+  let r="";
+  if(/\b(ontario|on)\b\s*$|,\s*(ontario|on)\b/i.test(l.lieu||""))r="Hors Québec";
+  else{
+    const f=fold(raw).replace(/[(),:;.]/g," , ");
+    const parts=f.split(" , ").map(x=>x.trim()).filter(Boolean);
+    for(const[i,p]of parts.entries()){if(p==="qc"||p==="canada"||(p==="quebec"&&i>0))continue;if(CITY_REG.has(p)){r=CITY_REG.get(p);break}}
+    if(!r){const h=" "+f.replace(/,/g," ").replace(/\b(qc|quebec|canada)\s*$/,"")+" ";let best="";for(const c of CITY_REG.keys())if(c!=="quebec"&&c.length>best.length&&h.includes(" "+c+" "))best=c;if(best)r=CITY_REG.get(best)}
+  }
+  r=r||"Autre ou non précisée";RGC.set(l,r);return r;
+}
 const mkName=m=>{m=String(m||"").trim();return m.toUpperCase()==="KIA"?"Kia":m};
-const FS={type:new Set(),marque:new Set(),boite:new Set(),carb:new Set(),trac:new Set()};
-const GV={type:l=>l.type||"",marque:l=>mkName(l.marque),boite:l=>specs(l).b,carb:l=>specs(l).f,trac:l=>specs(l).w};
-const GL={type:"Type",marque:"Marque",boite:"Boîte",carb:"Carburant",trac:"Traction"};
+const FS={region:new Set(),type:new Set(),marque:new Set(),boite:new Set(),carb:new Set(),trac:new Set()};
+const GV={region:l=>regionOf(l),type:l=>l.type||"",marque:l=>mkName(l.marque),boite:l=>specs(l).b,carb:l=>specs(l).f,trac:l=>specs(l).w};
+const GL={region:"Région",type:"Type",marque:"Marque",boite:"Boîte",carb:"Carburant",trac:"Traction"};
 let mkAll=false;
 const fold=t=>String(t??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’']/g," ").replace(/\bste?-/g,m=>m==="ste-"?"sainte-":"saint-").replace(/\s+/g," ").trim();
 function matchQ(q,parts){
@@ -973,7 +1044,7 @@ function passes(l,skip,q){
   if(Number.isFinite(a2)&&!(y<=a2))return false;
   if(Number.isFinite(px)){const v=priceInfo(l).v;if(Number.isFinite(v)&&v>px)return false}
   if(Number.isFinite(km)){const k=num(l.km);if(Number.isFinite(k)&&k>km)return false}
-  if(q&&!matchQ(q,[l.titre,lotName(l),l.annee,l.marque,l.modele,l.lot,l.type,l.vin,l.lieu,l.adresse,l.encan,lotLab(l),specs(l).f,specs(l).b,specs(l).w]))return false;
+  if(q&&!matchQ(q,[l.titre,lotName(l),l.annee,l.marque,l.modele,l.lot,l.type,l.vin,l.lieu,l.adresse,l.encan,regionOf(l),lotLab(l),specs(l).f,specs(l).b,specs(l).w]))return false;
   return true;
 }
 function nFilters(){let n=0;for(const g in FS)n+=FS[g].size;for(const id of["fan1","fan2","fprix","fkm"])if(fVal(id))n++;return n}
@@ -994,7 +1065,7 @@ function renderFilters(q){
     const base=L.filter(l=>passes(l,g,q));
     let vals;
     if(g==="carb")vals=FUELS;else if(g==="boite")vals=BOXES;else if(g==="trac")vals=DRIVES;
-    else{const c={};for(const l of L){const v=GV[g](l);if(v)c[v]=(c[v]||0)+1}vals=Object.keys(c).sort((a,b)=>g==="marque"?a.localeCompare(b,"fr"):c[b]-c[a]||a.localeCompare(b,"fr"))}
+    else{const c={};for(const l of L){const v=GV[g](l);if(v)c[v]=(c[v]||0)+1}const last=v=>g==="region"&&/^(Autre|Hors)/.test(v)?1:0;vals=Object.keys(c).sort((a,b)=>g==="marque"?a.localeCompare(b,"fr"):last(a)-last(b)||c[b]-c[a]||a.localeCompare(b,"fr"))}
     let shown=vals;
     if(g==="marque"&&!mkAll&&vals.length>10){const cnt=v=>base.filter(l=>GV[g](l)===v).length;const top=vals.slice().sort((a,b)=>cnt(b)-cnt(a)||a.localeCompare(b,"fr")).slice(0,10);shown=vals.filter(v=>top.includes(v)||S.has(v))}
     box.innerHTML=shown.map(v=>{const n=base.filter(l=>GV[g](l)===v).length,on=S.has(v);return`<button type="button" class="fchip" data-fg="${g}" data-fv="${esc(v)}" aria-pressed="${on}"${!n&&!on?" disabled":""}><span>${esc(v)}</span><small>${n}</small></button>`}).join("")
@@ -1019,7 +1090,7 @@ function catCard(l,tracked){
   const ph=(l.photos||[]).map(safePhoto).filter(Boolean),name=lotName(l),lab=lotLab(l);
   const T=lotTerms(l),P=priceInfo(l),B=Number.isFinite(P.v)?bd(T,P.v,T.h.pay[0][0],""):null,noPrime=!T.tiers&&!Number.isFinite(T.pct);
   const fl=flagList(l),more=fl.length-2;
-  const where=l.lieu?"À "+l.lieu:"Lieu non indiqué",S=specs(l);
+  const rg=regionOf(l),where=(l.lieu?"À "+l.lieu:"Lieu non indiqué")+(/^(Autre|Hors)/.test(rg)||fold(l.lieu).startsWith(fold(rg))?"":` (${rg})`),S=specs(l);
   const sp=[[IC.km,kmTxt(l.km)||"Km non indiqué"],S.b&&[IC.bt,S.b],S.f&&[S.f==="Essence"||S.f==="Diesel"?IC.fu:IC.el,S.f,!(S.f==="Essence"||S.f==="Diesel")],S.w==="Intégrale ou 4x4"&&[IC.tr,"Intégrale ou 4x4"]].filter(Boolean);
   const extras=`${clockHtml(l)}${lab?`<span class="lotn">${esc(cap(lab))}</span>`:""}${ph.length>1?`<span class="pc">${ph.length} photos</span>`:""}`;
   return`<article class="car">
@@ -1208,7 +1279,7 @@ function openFiche(id,noPush){
   <section class="blk" aria-labelledby="fs1">
     <h3 id="fs1"><span class="num">1</span>Combien ça coûte</h3>
     <div class="fin">
-      <label class="f">Si vous gagnez à ($)<input id="fa-b" type="number" inputmode="numeric" min="0" step="50" value="${esc(bVal)}"></label>
+      <label class="f">${l.surOffre?"Votre offre ($)":"Si vous gagnez à ($)"}<input id="fa-b" type="number" inputmode="numeric" min="0" step="50" value="${esc(bVal)}"></label>
       ${h.pay.length>1?`<label class="f">Paiement<select id="fa-pay">${h.pay.map(p=>`<option value="${p[0]}">${esc(p[1])}</option>`).join("")}</select></label>`:`<input type="hidden" id="fa-pay" value="${esc(h.pay[0][0])}">`}
       <label class="f">Taxes<select id="fa-tx"><option value="1">Je les paie</option><option value="0"${ov("taxes")==="0"?" selected":""}>Je les récupère (entreprise inscrite)</option></select></label>
       ${primeKnown?"":`<label class="f">Prime d'acheteur (%)<input id="fa-pct" type="number" inputmode="decimal" min="0" step="0.5" placeholder="pas publiée" value="${esc(ov("frais"))}"></label>`}
@@ -1266,7 +1337,7 @@ function upFiche(){
   $("fa-cnote").textContent=notes.join(" ");
   const px=num(l.prix),kx=Number.isFinite(px)?px:num(l.miseDepart);
   if(Number.isFinite(kx)){$("fa-k1").textContent=money(bd(T,kx,pay,pctU).tot)+(noPrime?" +":"");$("fa-k1s").textContent=(Number.isFinite(px)?"au prix actuel":"à la mise de départ")+(noPrime?", sans la prime":", frais et taxes compris")}
-  else{$("fa-k1").textContent="—";$("fa-k1s").textContent="pas encore de mise"}
+  else{$("fa-k1").textContent="—";$("fa-k1s").textContent=l.surOffre?"entrez votre offre à l'étape 1":"pas encore de mise"}
   const mx=maxBidT(T,R,rep,mar,taxOn,pay,pctU),okMx=Number.isFinite(mx)&&mx>0;
   $("fa-max").textContent=money(mx);
   $("fa-k2").textContent=okMx?money(mx):"—";
