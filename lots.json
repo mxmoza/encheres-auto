@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-12T09:17-05:00",
+"maj": "2026-12-12T09:30-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
@@ -1571,12 +1571,12 @@
 "type": "Auto / camionnette",
 "vin": "JF2SKEDC5MH429471",
 "km": 103380,
-"prix": 3600.0,
-"mises": 20,
+"prix": 3700.0,
+"mises": 21,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 3700.0,
+"miseMin": 3800.0,
 "finISO": "2026-12-14T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
