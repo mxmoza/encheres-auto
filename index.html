@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script>try{var t=localStorage.getItem("encheres-auto-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("encheres-auto-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;if(localStorage.getItem("encheres-auto-nav")==="mini")document.documentElement.dataset.nav="mini"}catch(e){}</script>
 <style>
 /* VOICE  plain, short French for a car flipper; calm and exact, like a well-made tool
    IDEA   a quiet workbench: auctions are data, the vehicle photo is the only colour on the page
@@ -98,6 +98,22 @@ svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .thm:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .thm b{margin-left:auto;font:500 13px/1 var(--text);color:var(--fg3)}
 main{margin-left:var(--side)}
+.fold{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;border-radius:8px;font:500 14px/1 var(--text);color:var(--fg3);cursor:pointer;white-space:nowrap}
+.fold:hover{background:var(--hover);color:var(--fg)}
+.fold:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.fold svg{transition:transform .2s}
+.nav,main{transition:width .2s ease,margin-left .2s ease}
+@media(min-width:1024px){
+  html[data-nav=mini]{--side:68px}
+  html[data-nav=mini] .navin{padding-left:10px;padding-right:10px}
+  html[data-nav=mini] .brand{padding:4px 10px 20px 10px}
+  html[data-nav=mini] .brand>span:last-child,html[data-nav=mini] .navlab,html[data-nav=mini] .thm span,html[data-nav=mini] .thm b,html[data-nav=mini] .fold span{display:none}
+  html[data-nav=mini] .tab{font-size:0;justify-content:center;padding:0;position:relative}
+  html[data-nav=mini] .tab .cnt{position:absolute;top:3px;right:2px;min-width:18px;height:17px;padding:0 4px;font-size:11px;line-height:17px}
+  html[data-nav=mini] .thm,html[data-nav=mini] .fold{justify-content:center;padding:0}
+  html[data-nav=mini] .fold svg{transform:rotate(180deg)}
+}
+@media(max-width:1023px){.fold{display:none}}
 
 /* en-tête de page */
 .pane{padding:0 0 96px}
@@ -470,12 +486,13 @@ details.blk[open]{padding-bottom:20px}
     <div class="brand"><span class="mk" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M3 16.5h18M5 16.5l2.2-5.2A2 2 0 0 1 9 10h6a2 2 0 0 1 1.8 1.3l2.2 5.2"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/></svg></span><span>Encans auto<small>Suivi personnel</small></span></div>
     <p class="navlab">Menu</p>
     <div class="tabs">
-      <button type="button" class="tab" data-tab="vendre" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>À vendre</button>
-      <button type="button" class="tab" data-tab="mes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10a1 1 0 0 1 1 1v16l-6-4-6 4v-16a1 1 0 0 1 1-1z"/></svg>Mes véhicules<span class="cnt" id="nmes" hidden></span></button>
-      <button type="button" class="tab" data-tab="aide"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.1-2.4 3.5"/><path d="M12 17h.01"/></svg>Aide</button>
+      <button type="button" class="tab" data-tab="vendre" title="À vendre" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>À vendre</button>
+      <button type="button" class="tab" data-tab="mes" title="Mes véhicules"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10a1 1 0 0 1 1 1v16l-6-4-6 4v-16a1 1 0 0 1 1-1z"/></svg>Mes véhicules<span class="cnt" id="nmes" hidden></span></button>
+      <button type="button" class="tab" data-tab="aide" title="Aide"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.1-2.4 3.5"/><path d="M12 17h.01"/></svg>Aide</button>
     </div>
     <div class="navfoot">
       <button type="button" class="thm" id="thm" aria-label="Thème : automatique"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg><span>Thème</span><b id="thml">Auto</b></button>
+      <button type="button" class="fold" id="fold" aria-label="Réduire le menu" title="Réduire le menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 7l-5 5 5 5"/><path d="M4.5 4v16"/></svg><span>Réduire le menu</span></button>
     </div>
   </div>
 </nav>
@@ -1608,6 +1625,9 @@ $("fopen").onclick=openFilters;
 const THK="encheres-auto-theme",THL={"":"Auto",light:"Clair",dark:"Sombre"};
 function applyTheme(t){const r=document.documentElement;if(t==="light"||t==="dark")r.dataset.theme=t;else{t="";delete r.dataset.theme}$("thml").textContent=THL[t];$("thm").setAttribute("aria-label","Thème : "+THL[t].toLowerCase()+". Toucher pour changer.")}
 {let t="";try{t=localStorage.getItem(THK)||""}catch(e){}applyTheme(t)}
+function applyNav(m){document.documentElement.dataset.nav=m?"mini":"";const b=$("fold"),t=m?"Agrandir le menu":"Réduire le menu";b.setAttribute("aria-label",t);b.title=t;b.querySelector("span").textContent=t;b.setAttribute("aria-expanded",m?"false":"true")}
+applyNav(document.documentElement.dataset.nav==="mini");
+$("fold").onclick=()=>{const m=document.documentElement.dataset.nav!=="mini";try{m?localStorage.setItem("encheres-auto-nav","mini"):localStorage.removeItem("encheres-auto-nav")}catch(e){}applyNav(m)};
 $("thm").onclick=()=>{const o=["","light","dark"],c=document.documentElement.dataset.theme||"",t=o[(o.indexOf(c)+1)%3];try{t?localStorage.setItem(THK,t):localStorage.removeItem(THK)}catch(e){}applyTheme(t)};
 matchMedia("(min-width:901px)").addEventListener("change",e=>{if(e.matches&&isOn("filters"))closeVia("filters",closeFilters)});
 $("fclose").onclick=()=>closeVia("filters",closeFilters);
