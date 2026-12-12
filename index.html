@@ -328,6 +328,19 @@ div.ph{cursor:default}
 .ct tr.tot td{font-weight:600;color:var(--fg);border-bottom:1px solid var(--fg)}
 .ct tr.big td{border-bottom:0;padding-top:14px;font:600 18px/1.3 var(--text);color:var(--fg)}
 .ct tr.big td:last-child{font:600 20px/1.3 var(--text);letter-spacing:-.02em}
+.ct tr.est td{color:var(--fg3);border-bottom:0;padding-top:12px}
+.ct tr.est td:last-child{color:var(--fg2)}
+.pb{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 12px}
+.pb td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:baseline;color:var(--fg2)}
+.pb td:first-child .flag{color:var(--fg)}
+.pb td small{display:block;color:var(--fg3);font-size:12.5px;margin-top:2px}
+.pb td:last-child{text-align:right;white-space:nowrap;padding-left:12px;font-size:13px;color:var(--fg)}
+.pb tr.sum td{border-bottom:0;font-weight:600;color:var(--fg);padding-top:12px}
+.okl{display:flex;flex-wrap:wrap;gap:4px 12px;margin:0 0 12px}
+.blk details{margin-top:8px;font-size:14px;color:var(--fg2)}
+.blk details summary{cursor:pointer;color:var(--fg);font-weight:500}
+.blk details ul{margin:8px 0 0;padding-left:18px}
+.blk details li{margin:2px 0}
 #fa-cnote{margin:12px 0 0}
 .cps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
 .cps .cp:first-child{grid-column:1/-1}
@@ -1250,6 +1263,60 @@ $("lbx").onclick=()=>closeVia("lb",closeLb);
 let faLot=null,faBack=null;
 const kvRow=(k,v)=>v===undefined||v===null||v===""?"":`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`;
 const cpChip=(lab,val,shown,mono)=>`<div class="cp"><span><small>${lab}</small><span${mono?' class="mono"':""}>${esc(shown||"—")}</span></span><button type="button" class="btn" data-cpv="${esc(val)}" data-lab="${lab}">Copier</button></div>`;
+/* ---------- problèmes et estimation des réparations (approximative, jamais comptée dans le total) ---------- */
+const PROBS=[
+ ["cle","Pas de clé",/pas de cl[ée]|cl[ée] ?: ?non-?disponible|aucune cl[ée]/,250,600,"faire tailler et programmer une clé"],
+ ["vga","Gravement accidenté (VGA)",/\bvga\b|gravement accident/,null,null,"reconstruction et inspection SAAQ : coûts élevés, à évaluer"],
+ ["pieces","Vendu pour pièces",/pour pi[èe]ces/,null,null,"pas fait pour reprendre la route"],
+ ["rancart","Statut SAAQ « au rancart »",/au rancart/,150,300,"vérification mécanique SAAQ obligatoire, sans les réparations"],
+ ["nedem","Ne démarre pas",/ne d[ée]marre pas|ne d[ée]marrait pas/,200,3000,"cause inconnue : de la batterie au moteur"],
+ ["difdem","Difficile à démarrer",/difficile [àa] d[ée]marrer/,150,1000,"cause inconnue"],
+ ["navance","N'avance pas",/n.avance pas/,1000,5000,"souvent la transmission"],
+ ["trans","Transmission qui glisse",/transmission qui glisse|transmission (d[ée]fectueuse|bris[ée]e)/,1500,4500,"réparation ou transmission usagée"],
+ ["bruit","Bruit moteur",/bruit (au |du )?moteur|cognement/,500,4000,"cause inconnue"],
+ ["chauffe","Le moteur surchauffe",/temp[ée]rature [ée]lev[ée]e du moteur|surchauffe/,300,3000,"thermostat, pompe à eau, radiateur… ou plus grave"],
+ ["moteur","Témoin moteur allumé",/t[ée]moin moteur allum|check engine|anomalie du moteur est allum/,150,1500,"diagnostic, puis la pièce en cause"],
+ ["airbag","Témoin de coussin gonflable allumé",/coussin gonflable allum|air ?bag/,200,1200,""],
+ ["abs","Témoin ABS allumé",/t[ée]moin abs|\babs\b/,150,800,"souvent un capteur de roue"],
+ ["tpms","Témoin de pression des pneus",/\btpms\b/,50,250,"capteur de pression"],
+ ["essence","Odeur d'essence",/odeur d.essence/,150,800,"fuite à trouver avant de rouler"],
+ ["echap","Échappement qui fuit",/[ée]chappement qui fuit|perte exhaust|fuite d.[ée]chappement/,200,1000,""],
+ ["antipol","Système antipollution retiré",/antipollution retir/,1500,5000,"pour le remettre en place"],
+ ["freins","Freins à vérifier",/freins? ([àa] v[ée]rifier|us[ée]s|fini)/,300,900,"plaquettes et disques"],
+ ["susp","Suspension à réparer",/suspension[^.;]{0,30}(à remplacer|à réparer|bris[ée]e|d[ée]fectueuse)/,400,1500,""],
+ ["plancher","Plancher percé ou rouille avancée",/plancher (est )?perc|rouille avanc/,null,null,"structure : à évaluer, peut empêcher l'inspection"],
+ ["eau","Infiltration d'eau",/infiltration d.eau/,200,1500,""],
+ ["pneus","Pneus à changer",/pneus? (finis?|us[ée]s?)/,600,1000,"4 pneus d'occasion ou d'entrée de gamme"],
+ ["fuite","Fuite lente à un pneu",/fuite lente (au|à un) pneu/,30,80,"réparation de crevaison"],
+ ["pbm","Pare-brise manquant",/pare-brise manquant/,300,700,"pare-brise posé"],
+ ["pbf","Pare-brise fissuré",/pare-brise fissur|(fissures?|craques?) (au|dans le|sur le) pare-brise/,300,700,"pare-brise posé"],
+ ["pbe","Éclats sur le pare-brise",/[ée]clats? de (pierre|roche) sur le pare-brise/,0,150,"réparation des éclats"],
+ ["batt","Batterie faible",/batterie ([àa] remplacer|ne tient|morte|faible|[àa] plat)|survolt/,150,300,"batterie neuve"],
+ ["radio","Écran de radio défectueux",/[ée]cran (de la )?radio (endommag|d[ée]fectu)|[ée]cran de la radio est d[ée]fectu/,100,600,""],
+ ["remorq","Remorquage nécessaire",/remorquage n[ée]cessaire|(devra|doit) [êe]tre remorqu/,100,350,"selon la distance"],
+ ["rouille","Rouille",/rouill/,null,null,"à voir sur place"],
+ ["repeint","Semble avoir été mal repeint",/mal repeint/,null,null,"cherchez des traces d'accident"],
+ ["noinsp","Mécanique non inspectée",/m[ée]canique non [ée]valu|n.a pas subi d.inspection/,null,null,"d'autres réparations inconnues sont possibles"],
+];
+function probList(l){
+  const out=[],seen=new Set(),fl=(l.drapeaux||[]).filter(f=>Array.isArray(f)&&f[0]&&f[1]!=="pos");
+  const add=(k,lab,lo,hi,why)=>{if(seen.has(k))return;seen.add(k);out.push({lab,lo,hi,why})};
+  for(const f of fl){
+    const t=String(f[0]),k=t.match(/^Cl[ée] : ([\d\s ]+) \$/);
+    if(k){const v=Math.round(num(k[1].replace(/\s/g,""))*1.14975);seen.add("cle");out.push({lab:"Clé vendue à part par l'encan",lo:v,hi:v,why:t});continue}
+    const P=PROBS.find(p=>p[2].test(t.toLowerCase()));
+    if(P)add(P[0],t,P[3],P[4],P[5]);else add("f:"+t,t,null,null,"");
+  }
+  const txt=[l.description||"",...(l.details||[]).filter(Array.isArray).map(d=>d.join(" : "))].join(" ").toLowerCase();
+  for(const P of PROBS)if(P[2].test(txt))add(P[0],P[1],P[3],P[4],P[5]);
+  return out;
+}
+function probSum(pl){const c=pl.filter(p=>Number.isFinite(p.lo));return c.length?{lo:c.reduce((a,p)=>a+p.lo,0),hi:c.reduce((a,p)=>a+p.hi,0),nc:pl.length-c.length}:{lo:NaN,hi:NaN,nc:pl.length}}
+const rng=(a,b)=>a===b?money(a):`${money(a)} à ${money(b)}`;
+function noted(l){
+  const out=[];for(const seg of String(l.description||"").split(/\.\s+/)){const m=seg.match(/^(Dommages extérieurs|Dommages intérieurs|Problèmes mécaniques)\s*:\s*(.+)$/);if(m)out.push([m[1],m[2].split(/\s*;\s*/).filter(Boolean)])}
+  return out;
+}
 function openFiche(id,noPush){
   const l=cat.lots.find(x=>x.id===id);if(!l)return;
   const was=isOn("fa");faLot=l;if(!was)faBack=document.activeElement;
@@ -1266,6 +1333,7 @@ function openFiche(id,noPush){
   const R=l.raison?[l.raison,"Écrit dans la description du lot. "+h.raison]:[h.raisonT,h.raison];
   const kmv=Number.isFinite(num(l.km))?String(num(l.km)):"",name=lotName(l),lab=lotLab(l),P=priceInfo(l);
   const primeKnown=T.tiers||Number.isFinite(T.pct);
+  const pl=probList(l),PS=probSum(pl),okf=(l.drapeaux||[]).filter(f=>Array.isArray(f)&&f[0]&&f[1]==="pos"),nt=noted(l);
   const bVal=Number.isFinite(num(l.prix))?num(l.prix):Number.isFinite(num(l.miseMin))?num(l.miseMin):Number.isFinite(dep)?dep:"";
   let qh=t?`<b>${esc(cap(dlong(t)))} ${V&&l.finApres?"dès":"à"} ${esc(hm(t))}</b>`:"Pas indiquée";
   if(V)qh+=`<br>${V.block||vp<2?`Il est le premier de la ${vn}.`:`Il est ${vp}e de la ${vn} : il passe quand ${vp>2?"les "+(vp-1)+" véhicules devant lui sont vendus":"le véhicule devant lui est vendu"}. Vous pouvez déjà miser.`} Chaque mise à la fin ajoute 2 minutes.`;
@@ -1292,10 +1360,20 @@ function openFiche(id,noPush){
         <div class="hl">Prix d'achat idéal<b id="fa-k2">—</b><small id="fa-k2s">voir l'étape 2</small></div>
       </div>
       <div class="links">${u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">Voir sur le site de l'encan</a>`:""}${cfr?`<a class="btn" href="${esc(cfr)}" target="_blank" rel="noopener">Rapport CARFAX</a>`:""}${pdf?`<a class="btn" href="${esc(pdf)}" target="_blank" rel="noopener">Fiche PDF de l'encan</a>`:""}</div>
+      ${Number.isFinite(PS.lo)?`<p class="small">Réparations estimées : <b>${esc(rng(PS.lo,PS.hi))}</b>, en plus et à titre indicatif (pas comptées dans le total).</p>`:pl.length?`<p class="small">Problèmes signalés : voir « État du véhicule ».</p>`:""}
       <p class="small">Les mises changent vite : vérifiez sur le site de l'encan avant de miser.</p>
     </div>
   </aside>
   <div class="fsteps">
+  <section class="blk" aria-labelledby="fs0">
+    <h3 id="fs0">État du véhicule</h3>
+    ${pl.length?`<table class="pb"><tbody>${pl.map(p=>`<tr><td><span class="flag neg">${esc(p.lab)}</span>${p.why?`<small>${esc(p.why)}</small>`:""}</td><td>${Number.isFinite(p.lo)?esc(rng(p.lo,p.hi)):"non estimé"}</td></tr>`).join("")}${Number.isFinite(PS.lo)?`<tr class="sum"><td>Réparations estimées</td><td>${esc(rng(PS.lo,PS.hi))}</td></tr>`:""}</tbody></table>
+    <p class="small">Estimation approximative pour vous donner une idée, selon ce que l'encan a noté.${PS.nc?" Certains problèmes ne sont pas chiffrés.":""} Elle n'est pas comptée dans le total à payer ni dans le prix idéal. Faites inspecter le véhicule si vous pouvez.</p>
+    ${Number.isFinite(PS.lo)?`<p class="links"><button type="button" class="btn" id="fa-useest">Mettre ${esc(money(Math.round((PS.lo+PS.hi)/2/50)*50))} dans « Réparations » (étape 2)</button></p>`:""}`
+    :`<p>Aucun problème signalé par l'encan. Ça ne garantit rien : vérifiez sur place si vous pouvez.</p>`}
+    ${okf.length?`<div class="okl">${okf.map(f=>`<span class="flag pos">${esc(f[0])}</span>`).join("")}</div>`:""}
+    ${nt.length?`<details><summary>Tout ce que l'encan a noté</summary>${nt.map(n=>`<p style="margin:10px 0 0"><b>${esc(n[0])}</b></p><ul>${n[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</details>`:l.description?`<details><summary>Description de l'encan</summary><p style="margin-top:8px">${esc(l.description)}</p></details>`:""}
+  </section>
   <section class="blk" aria-labelledby="fs1">
     <h3 id="fs1"><span class="num">1</span>Combien ça coûte</h3>
     <div class="fin">
@@ -1336,7 +1414,7 @@ function openFiche(id,noPush){
   $("fa").classList.add("on");if(!was&&!noPush)pushOv("fa");lockSync();$("fa").scrollTop=0;upFiche();$("fa-close").focus();
 }
 function upFiche(){
-  const l=faLot;if(!l||!$("fa-b"))return;
+  const l=faLot;if(!l||!$("fa-b"))return;const PSf=probSum(probList(l));
   const T=lotTerms(l),pay=$("fa-pay").value,taxOn=$("fa-tx").value!=="0",pctU=$("fa-pct")?$("fa-pct").value:"";
   const b=num($("fa-b").value),rep=num($("fa-rep").value)||0,mar=num($("fa-mar").value)||0;
   const lo=num($("fa-lo").value),hi=num($("fa-hi").value),cote=num($("fa-cote").value);
@@ -1349,7 +1427,8 @@ function upFiche(){
       +(B.cc?`<tr><td>Frais de carte de crédit (${pctTxt(T.carte/100)})</td><td>${money(B.cc)}</td></tr>`:"")
       +`<tr class="tot"><td>Total à payer à l'encan</td><td>${money(B.tot)}</td></tr>`
       +`<tr><td>Réparations et transport (étape 2)</td><td>${money(rep)}</td></tr>`
-      +`<tr class="big"><td>Coût total${taxOn?"":" (taxes récupérées)"}</td><td>${money(cr)}</td></tr>`;
+      +`<tr class="big"><td>Coût total${taxOn?"":" (taxes récupérées)"}</td><td>${money(cr)}</td></tr>`
+      +(Number.isFinite(PSf.lo)?`<tr class="est"><td>Pour une idée globale : total à l'encan + réparations estimées (${esc(rng(PSf.lo,PSf.hi))}, pas obligatoires)</td><td>${esc(rng(B.tot+PSf.lo,B.tot+PSf.hi))}</td></tr>`:"");
   }else $("fa-rows").innerHTML=`<tr><td>Entrez un prix pour voir le détail.</td><td></td></tr>`;
   const notes=[];
   if(noPrime)notes.push("La prime d'acheteur de cet encan n'est pas publiée : elle n'est pas comptée. Entrez-la quand elle est affichée.");
@@ -1406,6 +1485,7 @@ $("fad").addEventListener("click",e=>{
   const c=e.target.closest("[data-cpv]");if(c){if(c.dataset.cpv)copy(c.dataset.cpv,c.dataset.lab||"Valeur");else flash("Pas indiqué pour ce véhicule",false);return}
   if(e.target.closest("#fa-close")){closeVia("fa",closeFiche);return}
   if(e.target.closest("#fa-save"))saveFiche();
+  if(e.target.closest("#fa-useest")){const P=probSum(probList(faLot));if(Number.isFinite(P.lo)){$("fa-rep").value=Math.round((P.lo+P.hi)/2/50)*50;upFiche();flash("Estimation mise dans « Réparations » (étape 2)",false)}}
 });
 $("fa").addEventListener("click",e=>{if(e.target===$("fa"))closeVia("fa",closeFiche)});
 
