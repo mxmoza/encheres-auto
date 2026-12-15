@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-14T22:47-05:00",
+"maj": "2026-12-15T10:46-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -79,8 +79,8 @@
 "url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&vndsld=0&sc=ach-shop&hpcs=2300",
 "actif": true,
 "finISO": "2026-12-15T10:47:00-05:00",
-"lots": 15,
-"vehicules": 15
+"lots": 16,
+"vehicules": 16
 },
 {
 "id": "valade-sabot",
@@ -803,11 +803,11 @@
 "type": "Auto / camionnette",
 "vin": "5FRYD4H8XFB503990",
 "km": 50034,
-"prix": 725.0,
+"prix": 910.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 735.0,
+"miseMin": 920.0,
 "increment": 10.0,
 "reserve": "",
 "finISO": "2026-12-16T10:00:00-05:00",
@@ -1169,7 +1169,7 @@
 "265"
 ]
 ],
-"description": "A1 MECHANIC WARRANTY VALID UNTIL NOV 2027(details to come) SAAQ VALID UNTIL NOV 2027 NEW TIRES, NEW OIL PAN, NEW LOWER PIPE.",
+"description": "Mécanique impeccable Garanties valides jusqu'en Novembre 2027 (Détails à venir) Inspection SAAQ valide jusqu'en Novembre 2027 Pneus neufs, nouvelle panne à l'huile, nouveau tuyau inférieur",
 "raison": "",
 "drapeaux": [
 [
@@ -1177,7 +1177,7 @@
 "pos"
 ],
 [
-"Inspection mécanique valide jusqu'en nov 2027",
+"Inspection mécanique valide jusqu'en novembre 2027",
 "pos"
 ]
 ],
@@ -1555,7 +1555,7 @@
 "280"
 ]
 ],
-"description": "Édition limitée 100eme anniversaire Couchette AEROCAB diamant de 86po Inspection SAAQ valide jusqu'en Avril 2027",
+"description": "Édition limitée 100eme anniversaire Couchette AEROCAB diamant de 86po Inspection SAAQ valide jusqu'en Avril 2027 Heures moteur : 6792",
 "raison": "",
 "drapeaux": [
 [
@@ -2420,7 +2420,7 @@
 "reserve": "Reserve Price Not Met",
 "finISO": "2026-12-16T13:24:00-05:00",
 "lieu": "Lanoraie, Québec",
-"lieuCarte": "Lanoraie,Quebec,Canada",
+"lieuCarte": "Lanoraie, Quebec, Canada",
 "details": [
 [
 "Moteur",
@@ -2443,9 +2443,14 @@
 "281"
 ]
 ],
-"description": "HIAB 335K-4 CLX boom Meritor RT-40-145",
+"description": "Flèche de marque et modèle : HIAB 335K-4 CLX Ensemble d'essieus moteur tandem : Meritor RT-40-145 Inspection SAAQ valide jusqu'en Mars 2027",
 "raison": "",
-"drapeaux": [],
+"drapeaux": [
+[
+"Inspection mécanique valide jusqu'en mars 2027",
+"pos"
+]
+],
 "url": "https://event.encanatlasauction.com/Event/LotDetails/1575163/2006-FREIGHTLINER-M2112-BOOM-TRUCK",
 "fmode": "atlas",
 "frais": null,
@@ -4324,7 +4329,7 @@
 "neg"
 ]
 ],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621433&lcn=783731&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621433&lcn=783731&lct=L&srchtype=&lci=&str=26&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -4847,6 +4852,144 @@
 "https://www.gcsurplus.ca/ic-ci/images/681102-1984143.jpg"
 ],
 "vignette": "vignettes/gcs-781273-20721afe84.jpg"
+},
+{
+"id": "gcs-782146",
+"encan": "GCSurplus",
+"evId": "gcsurplus-qc",
+"evenement": "Ventes du gouvernement du Canada au Québec",
+"lot": "6MO017686-W0138-MF",
+"titre": "1993 Kawasaki MULE 500 (pour pièces)",
+"annee": 1993,
+"marque": "Kawasaki",
+"modele": "MULE 500",
+"type": "Auto / camionnette",
+"vin": "JK1AFBB16PB503688",
+"km": null,
+"prix": 75.0,
+"mises": null,
+"misesInconnues": true,
+"miseDepart": null,
+"miseMin": 76.0,
+"increment": 1.0,
+"reserve": "",
+"finISO": "2027-01-05T09:31:00-05:00",
+"finApres": true,
+"lieu": "LA BAIE (SAGUENAY)",
+"adresse": "",
+"lieuCarte": "LA BAIE (SAGUENAY), QC",
+"details": [
+[
+"Transmission",
+"Transmission à variation continue"
+],
+[
+"Vente / lot",
+"R6MO0021982 - 6MO017686-W0138-MF"
+]
+],
+"description": "Heures indiqués sur le compteur : 875 h. Numéro de série du moteur : FE290D181656. Spécifications :. 286 cm³, 4 temps. 2 roues motrices. Transmission à variation continue. Poids : 341 kg. Dimensions : 97\" x 50\" x 70\". Les clés pour démarrer le véhicule sont manquantes. Le moteur ne démarre pas. La batterie n'est pas fonctionnelle. Les freins sont saisis. Le différentiel est brisé. Le dossier du siège est brisé. Les pneus arrières sont fissurés. Il y a de la rouille à plusieurs endroits, dont la pédale de frein, l'accélérateur, le frein à main, etc. État : non fonctionnel. Le véhicule utilitaire est vendu pour ses pièces.",
+"raison": "Surplus du gouvernement du Canada",
+"drapeaux": [
+[
+"Ne démarre pas",
+"neg"
+],
+[
+"Pour pièces",
+"neg"
+]
+],
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=619974&lcn=782146&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"fmode": "pct",
+"frais": 0,
+"photos": [
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985980.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985981.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985982.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985983.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985984.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985985.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985986.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985987.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985988.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985989.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985990.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985991.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985992.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985993.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985994.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985995.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985996.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985997.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985998.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985999.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986000.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986001.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986002.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986003.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986004.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986005.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986006.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986007.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986008.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986009.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986010.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986011.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986012.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986013.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986014.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986015.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986016.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986017.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986018.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986019.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986020.jpg"
+],
+"photosSource": [
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985980.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985981.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985982.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985983.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985984.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985985.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985986.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985987.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985988.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985989.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985990.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985991.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985992.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985993.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985994.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985995.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985996.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985997.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985998.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1985999.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986000.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986001.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986002.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986003.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986004.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986005.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986006.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986007.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986008.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986009.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986010.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986011.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986012.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986013.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986014.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986015.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986016.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986017.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986018.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986019.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681324-1986020.jpg"
+],
+"vignette": "vignettes/gcs-782146-763f7c1d84.jpg"
 },
 {
 "id": "valade-26-2855",
