@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-15T10:46-05:00",
+"maj": "2026-12-15T12:36-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -78,9 +78,9 @@
 "nom": "Ventes du gouvernement du Canada au Québec",
 "url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&vndsld=0&sc=ach-shop&hpcs=2300",
 "actif": true,
-"finISO": "2026-12-15T10:47:00-05:00",
-"lots": 16,
-"vehicules": 16
+"finISO": "2026-12-15T12:49:00-05:00",
+"lots": 15,
+"vehicules": 15
 },
 {
 "id": "valade-sabot",
@@ -114,77 +114,6 @@
 ],
 "lots": [
 {
-"id": "gcs-779768",
-"encan": "GCSurplus",
-"evId": "gcsurplus-qc",
-"evenement": "Ventes du gouvernement du Canada au Québec",
-"lot": "6MO017512-F3015",
-"titre": "2001 J.M.S. Inc. 1RN2530G",
-"annee": 2001,
-"marque": "J.M.S. Inc.",
-"modele": "1RN2530G",
-"type": "Remorque",
-"vin": "2F9NM2234ZL045027",
-"km": null,
-"prix": null,
-"mises": null,
-"misesInconnues": false,
-"miseDepart": 350.0,
-"miseMin": 350.0,
-"increment": 5.0,
-"reserve": "",
-"finISO": "2026-12-15T10:47:00-05:00",
-"finApres": true,
-"lieu": "Cap-Aux-Meules",
-"adresse": "",
-"lieuCarte": "Cap-Aux-Meules, QC",
-"details": [
-[
-"Vente / lot",
-"R6MO0021765 - 6MO017512-F3015"
-]
-],
-"description": "Fabricant : Remorques J.M.S. Inc. Modèle : REM/TRA 1RN2530G. Numéro de série : 2F9NM2234ZL045027. Mise en service : 04-2001. Dimension de la boule d’attelage : 2\". Dimensions approximatives :. Dimensions du plancher. Largeur : 102,5\". Longueur : 124\". Dimensions hors tout. Largeur : 106,5\". Longueur : 186\". Hauteur (incluant la rampe) : 6'. État mécanique et remarques :. Des réparations sont requises avant la remise en service. Une inspection et un entretien sont recommandés avant la remise en service. Les essieux doivent être remplacés. Les pneus doivent être remplacés. Les pneus se dégonflent lentement; l’acheteur devra vérifier leur état lors du ramassage. Il y a un pneu de secours compris, mais son état et sa fonctionnalité sont inconnus. Remarques importantes :. Cette remorque est vendue usagée et n'a pas subi d'inspection mécanique; elle peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que la remorque peut nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons aucun historique concernant l'état général de la remorque. Toute mention de l'état de la remorque à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. La remorque était immatriculée dans la province de Québec. Veuillez noter que l",
-"raison": "Surplus",
-"drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=617678&lcn=779768&lct=L&srchtype=&lci=&str=1&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976678.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976679.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976680.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976681.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976682.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976686.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976687.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976688.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976689.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976690.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976691.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976692.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976693.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976694.jpg"
-],
-"photosSource": [
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976678.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976679.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976680.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976681.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976682.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976686.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976687.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976688.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976689.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976690.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976691.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976692.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976693.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680149-1976694.jpg"
-],
-"vignette": "vignettes/gcs-779768-283df38ebd.jpg"
-},
-{
 "id": "gcs-781080",
 "encan": "GCSurplus",
 "evId": "gcsurplus-qc",
@@ -197,11 +126,11 @@
 "type": "Motoneige",
 "vin": "SN1NT3ASX5C508364",
 "km": 2704,
-"prix": 830.0,
+"prix": 840.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 840.0,
+"miseMin": 850.0,
 "increment": 10.0,
 "reserve": "",
 "finISO": "2026-12-15T12:49:00-05:00",
@@ -2051,7 +1980,7 @@
 "250"
 ]
 ],
-"description": "Garanties 2028 (à venir) Inspection SAAQ valide jusqu'en Mars 2027 Heures moteur : 9804 heures",
+"description": "Garanties CUMMINS mars 2028 ou 966 000km Inspection SAAQ valide jusqu'en Mars 2027 Heures moteur : 9804 heures",
 "raison": "",
 "drapeaux": [
 [
