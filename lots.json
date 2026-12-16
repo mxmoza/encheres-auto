@@ -1,7 +1,7 @@
 {
-"maj": "2026-12-15T23:50-05:00",
+"maj": "2026-12-16T09:56-05:00",
 "codePostal": "H7K 2W6",
-"paquette": "vide",
+"paquette": "ok",
 "evenements": [
 {
 "id": "event-1558203",
@@ -62,15 +62,15 @@
 }
 },
 {
-"id": "",
+"id": "paquette-43",
 "maison": "Encan Paquette",
-"nom": "Aucune enchère en cours",
-"detail": "Vente habituelle le lundi; liste envoyée le vendredi",
+"nom": "Encan simultané en 4 voies",
+"detail": "Lundi 21 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 8 véhicules",
 "url": "https://www.encanpaquette.com/fr/auctions",
-"finISO": "",
-"actif": false,
-"lots": null,
-"vehicules": null
+"finISO": "2026-12-21T14:00:00-05:00",
+"actif": true,
+"lots": 8,
+"vehicules": 8
 },
 {
 "id": "gcsurplus-qc",
@@ -78,9 +78,9 @@
 "nom": "Ventes du gouvernement du Canada au Québec",
 "url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&vndsld=0&sc=ach-shop&hpcs=2300",
 "actif": true,
-"finISO": "2026-12-16T08:24:00-05:00",
-"lots": 15,
-"vehicules": 15
+"finISO": "2026-12-16T10:00:00-05:00",
+"lots": 13,
+"vehicules": 13
 },
 {
 "id": "valade-sabot",
@@ -113,468 +113,6 @@
 }
 ],
 "lots": [
-{
-"id": "gcs-782220",
-"encan": "GCSurplus",
-"evId": "gcsurplus-qc",
-"evenement": "Ventes du gouvernement du Canada au Québec",
-"lot": "R6-21440",
-"titre": "2015 Nissan Sentra",
-"annee": 2015,
-"marque": "Nissan",
-"modele": "Sentra",
-"type": "Auto / camionnette",
-"vin": "3N1AB7AP3FL656730",
-"km": 210486,
-"prix": 2099.0,
-"mises": null,
-"misesInconnues": true,
-"miseDepart": null,
-"miseMin": 2124.0,
-"increment": 25.0,
-"reserve": "",
-"finISO": "2026-12-16T08:24:00-05:00",
-"finApres": true,
-"lieu": "Montréal",
-"adresse": "Centre de GCSurplus : 2350, rue Dickson, Montréal",
-"lieuCarte": "2350 rue Dickson, Montréal, QC H1N 2H9",
-"details": [
-[
-"Moteur",
-"1.8L L4 SFI DOHC 16V"
-],
-[
-"Transmission",
-"Transmission à variation continue"
-],
-[
-"Traction",
-"Traction avant"
-],
-[
-"Carrosserie",
-"Berline à 4 portes"
-],
-[
-"Vente / lot",
-"R6MO0021985 - R6-21440"
-]
-],
-"description": "Le véhicule démarrait au moment de la mise en vente. Un survoltage peut être nécessaire pour démarrer le véhicule. Le véhicule est muni de pneus 4 saisons. Il y a une fuite lente au pneu avant droit. Les sièges sont tachés. L'intérieur du véhicule est sale. L’affichage de l’écran de la radio est défectueux. Une seule clé est comprise. Il y a des éclats de pierre sur le pare-brise. Il y a des bosses, des égratignures et de la rouille sur l'ensemble du véhicule. Remarques importantes :. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons aucun historique concernant l'état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état du véhicule à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Le véhicule était immatriculé dans la province de Québec. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'immatriculation du véhicule. Si vous agissez au nom d",
-"raison": "Surplus",
-"drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620043&lcn=782220&lct=L&srchtype=&lci=&str=1&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973189.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973190.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973191.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973192.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973193.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973194.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973195.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973196.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973197.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973198.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973199.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973200.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973201.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973202.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973203.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973204.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973205.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973206.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973207.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973208.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973209.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973210.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973211.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973212.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973213.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973214.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973215.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973216.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973217.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973218.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973219.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973220.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973221.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973222.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973223.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973224.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973225.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973226.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973227.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973228.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973229.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973230.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973231.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973232.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973233.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973234.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973235.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973236.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973237.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973238.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973239.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973240.jpg"
-],
-"photosSource": [
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973189.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973190.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973191.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973192.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973193.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973194.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973195.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973196.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973197.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973198.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973199.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973200.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973201.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973202.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973203.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973204.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973205.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973206.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973207.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973208.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973209.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973210.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973211.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973212.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973213.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973214.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973215.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973216.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973217.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973218.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973219.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973220.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973221.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973222.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973223.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973224.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973225.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973226.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973227.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973228.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973229.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973230.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973231.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973232.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973233.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973234.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973235.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973236.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973237.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973238.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973239.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/677895-1973240.jpg"
-],
-"vignette": "vignettes/gcs-782220-281811414f.jpg"
-},
-{
-"id": "gcs-783053",
-"encan": "GCSurplus",
-"evId": "gcsurplus-qc",
-"evenement": "Ventes du gouvernement du Canada au Québec",
-"lot": "R6-21745",
-"titre": "2017 Ford C-Max Energi",
-"annee": 2017,
-"marque": "Ford",
-"modele": "C-Max Energi",
-"type": "Auto / camionnette",
-"vin": "1FADP5EU3HL104908",
-"km": 160676,
-"prix": 4999.0,
-"mises": null,
-"misesInconnues": true,
-"miseDepart": null,
-"miseMin": 5049.0,
-"increment": 50.0,
-"reserve": "",
-"finISO": "2026-12-16T08:41:00-05:00",
-"finApres": true,
-"lieu": "Montréal",
-"adresse": "Centre de GCSurplus : 2350, rue Dickson, Montréal",
-"lieuCarte": "2350 rue Dickson, Montréal, QC H1N 2H9",
-"details": [
-[
-"Moteur",
-"2.0L L4 DOHC 16V HYBRID"
-],
-[
-"Carburant",
-"Hybride"
-],
-[
-"Transmission",
-"Transmission à variation continue"
-],
-[
-"Traction",
-"Traction avant"
-],
-[
-"Carrosserie",
-"Véhicule à hayon à 4 portes"
-],
-[
-"Vente / lot",
-"R6MO0022072 - R6-21745"
-]
-],
-"description": "Le véhicule démarrait au moment de la mise en vente. Pourrait nécessiter un survoltage pour démarrer. Le véhicule est muni d'une caméra de recul. Le véhicule est muni de pneus toutes saisons Michelin Defender 225/50R17 98H. Il y a des éclats de pierre sur le pare-brise. Il y a des bosses, des égratignures et de la rouille sur l'ensemble du véhicule. Remarques importantes :. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. Une inspection est fortement recommandée. Nous n'avons aucun historique concernant l'état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état du véhicule à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Le véhicule était immatriculé dans la province de Québec. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'immatriculation du véhicule. Si vous agissez au nom d'une compagnie, assurez-vous que votre compte GCSurplus est inscrit au nom de cette compagnie.",
-"raison": "Surplus",
-"drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620781&lcn=783053&lct=L&srchtype=&lci=&str=1&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986142.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986143.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986144.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986145.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986146.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986147.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986148.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986149.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986150.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986151.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986152.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986153.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986154.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986155.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986156.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986157.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986158.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986159.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986160.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986161.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986162.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986163.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986164.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986165.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986166.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986167.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986168.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986169.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986170.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986171.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986172.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986173.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986174.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986175.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986176.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986177.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986178.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986179.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986180.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986181.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986182.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986183.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986184.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986185.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986186.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986187.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986188.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986189.jpg"
-],
-"photosSource": [
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986142.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986143.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986144.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986145.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986146.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986147.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986148.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986149.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986150.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986151.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986152.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986153.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986154.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986155.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986156.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986157.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986158.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986159.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986160.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986161.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986162.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986163.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986164.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986165.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986166.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986167.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986168.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986169.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986170.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986171.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986172.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986173.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986174.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986175.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986176.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986177.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986178.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986179.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986180.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986181.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986182.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986183.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986184.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986185.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986186.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986187.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986188.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680515-1986189.jpg"
-],
-"vignette": "vignettes/gcs-783053-d597451db0.jpg"
-},
-{
-"id": "gcs-781055",
-"encan": "GCSurplus",
-"evId": "gcsurplus-qc",
-"evenement": "Ventes du gouvernement du Canada au Québec",
-"lot": "R6-21891",
-"titre": "2005 Polaris 340 EDGE (pour pièces)",
-"annee": 2005,
-"marque": "Polaris",
-"modele": "340 EDGE",
-"type": "Motoneige",
-"vin": "SN1NT3AS25C508360",
-"km": 2289,
-"prix": 830.0,
-"mises": null,
-"misesInconnues": true,
-"miseDepart": null,
-"miseMin": 840.0,
-"increment": 10.0,
-"reserve": "",
-"finISO": "2026-12-16T09:03:00-05:00",
-"finApres": true,
-"lieu": "Montréal",
-"adresse": "Centre de GCSurplus : 2350, rue Dickson, Montréal",
-"lieuCarte": "2350 rue Dickson, Montréal, QC H1N 2H9",
-"details": [
-[
-"Moteur",
-"339 cm³, 2 cylindres, 2 temps"
-],
-[
-"Transmission",
-"Transmission à variation continue"
-],
-[
-"Carrosserie",
-"Motoneige 2 places"
-],
-[
-"Vente / lot",
-"R6MO0021891 - R6-21891"
-]
-],
-"description": "Ce véhicule est non fonctionnel, il est vendu pour les pièces seulement. Le véhicule ne démarre pas. Il n'y a aucun fluide (ou très peu) dans le réservoir. Il nous est impossible de tester les fonctions du véhicule dans sa condition actuelle. Motoneige deux places. Les skis sont détachés, ils pourraient être endommagés et des pièces pourraient être manquantes. Aucun certificat d'immatriculation ne sera remis avec ce véhicule. Il n'y a qu'une seule clé de disponible. Ce véhicule a été utilisé à Eureka, Nunavut. Dimensions hors tout : 120\" x 53\" x 54\". Le véhicule n'a jamais été immatriculé provincialement. Le véhicule est vendu pour pièces. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. Une inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire.",
-"raison": "Surplus",
-"drapeaux": [
-[
-"Ne démarre pas",
-"neg"
-],
-[
-"Pour pièces",
-"neg"
-]
-],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=618924&lcn=781055&lct=L&srchtype=&lci=&str=1&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986484.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986485.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986486.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986487.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986488.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986489.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986490.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986491.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986492.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1994945.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986493.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986494.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986495.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986496.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986497.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986498.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986499.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986500.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986501.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986502.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986503.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986504.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986505.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986506.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986507.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986508.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986509.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986510.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986511.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986512.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986513.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986514.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986515.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986516.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986517.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986518.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986519.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986520.jpg"
-],
-"photosSource": [
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986484.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986485.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986486.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986487.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986488.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986489.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986490.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986491.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986492.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1994945.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986493.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986494.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986495.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986496.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986497.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986498.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986499.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986500.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986501.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986502.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986503.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986504.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986505.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986506.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986507.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986508.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986509.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986510.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986511.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986512.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986513.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986514.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986515.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986516.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986517.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986518.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986519.jpg",
-"https://www.gcsurplus.ca/ic-ci/images/680622-1986520.jpg"
-],
-"vignette": "vignettes/gcs-781055-82fca3f2b6.jpg"
-},
 {
 "id": "gcs-782754",
 "encan": "GCSurplus",
@@ -828,8 +366,8 @@
 "type": "Camion lourd",
 "vin": "1NPCLP0X4MD710536",
 "km": 176573,
-"prix": 60000.0,
-"mises": 12,
+"prix": 70000.0,
+"mises": 13,
 "reserve": "Reserve Price Not Met",
 "finISO": "2026-12-16T13:02:00-05:00",
 "lieu": "Lanoraie, Québec",
@@ -926,8 +464,8 @@
 "type": "Camion lourd",
 "vin": "1XPXD49X5PD880043",
 "km": 606000,
-"prix": 33000.0,
-"mises": 9,
+"prix": 38000.0,
+"mises": 10,
 "reserve": "Reserve Price Not Met",
 "finISO": "2026-12-16T13:04:00-05:00",
 "lieu": "Lanoraie, Québec",
@@ -1198,8 +736,8 @@
 "type": "Camion lourd",
 "vin": "1XPXDP9XXKD622627",
 "km": 812452,
-"prix": 23500.0,
-"mises": 7,
+"prix": 28500.0,
+"mises": 8,
 "reserve": "Reserve Price Not Met",
 "finISO": "2026-12-16T13:08:00-05:00",
 "lieu": "Sherbrooke, Québec",
@@ -4408,6 +3946,988 @@
 "vignette": "vignettes/gcs-782522-9c8604243d.jpg"
 },
 {
+"id": "paquette-7744",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 1,
+"block": true
+},
+"ordre": 11,
+"titre": "2018 MAZDA CX-5 GS",
+"annee": 2018,
+"marque": "Mazda",
+"modele": "CX-5 GS",
+"type": "Auto / camionnette",
+"vin": "JM3KFBCMXJ0462530",
+"km": 116588,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": false,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Rouge, intérieur noir"
+],
+[
+"Roues",
+"OEM"
+],
+[
+"Pneus",
+"avant 4/32 po, arrière 5/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 1re : sur le block"
+],
+[
+"No de stock",
+"462530"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (4/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7744",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
+],
+"vignette": "vignettes/paquette-7744-4353fe5d27.jpg"
+},
+{
+"id": "paquette-7745",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 2,
+"nom": "Voie 2",
+"couleur": "verte",
+"pos": 1,
+"block": true
+},
+"ordre": 12,
+"titre": "2020 VOLKSWAGEN TIGUAN TRENDLINE",
+"annee": 2020,
+"marque": "Volkswagen",
+"modele": "Tiguan Trendline",
+"type": "Auto / camionnette",
+"vin": "3VV0B7AX9LM065706",
+"km": 177345,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": false,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Transmission intégrale"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Blanc, intérieur noir"
+],
+[
+"Roues",
+"Jantes après marché"
+],
+[
+"Pneus",
+"avant 0/32 po, arrière 0/32 po"
+],
+[
+"Équipements",
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 2 (verte), 1re : sur le block"
+],
+[
+"No de stock",
+"LM065706"
+]
+],
+"description": "Témoins au tableau de bord : TPMS, ENTRETIEN. Dommages extérieurs : Jantes égratignées; Porte chauffeur bossée et égratignée; Pare-brise craqué; Éclats de roches sur le capot; Lumière arrière droite égratignée; Pare-choc avant endommagé; Portes coté droit bossées; Valise bossée; Pare-choc arrière égratigné. Dommages intérieurs : Voute tachée et égratignée; Panneaux de portes égratignés; Pellicule de vitre teintée endommagée sur la vitre arrière; Cadrage de porte égratigné; Plastiques de la valise égratignés. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (0/32 po)",
+"neg"
+],
+[
+"Pare-brise fissuré",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7745",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=2Z49qxyhUc+wzP6azcWHIeEGoO0G7FA2",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13163",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/67c/6b04a567ca753502444285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/6e0/6b04a56e06f74546825757.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/756/6b04a5756f502291124940.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/7d4/6b04a57d4b57c771097340.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/87b/6b04a587b3994209687349.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/9fc/6b04a69fc3aed954384091.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/a52/6b04a6a52bce3396794352.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/ab3/6b04a6ab3aa23256831122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/afb/6b04a6afbd61d928383002.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/b82/6b04a6b82f0e3865996522.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/be3/6b04a6be308a9368007221.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/c11/6b04a6c110064992364896.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/df8/6b04a6df8a268731370326.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/e97/6b04a6e974ab3347996227.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/f86/6b04a6f86f6b1623604223.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/67c/6b04a567ca753502444285.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/6e0/6b04a56e06f74546825757.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/756/6b04a5756f502291124940.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/7d4/6b04a57d4b57c771097340.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a5/87b/6b04a587b3994209687349.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/9fc/6b04a69fc3aed954384091.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/a52/6b04a6a52bce3396794352.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/ab3/6b04a6ab3aa23256831122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/afb/6b04a6afbd61d928383002.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/b82/6b04a6b82f0e3865996522.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/be3/6b04a6be308a9368007221.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/c11/6b04a6c110064992364896.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/df8/6b04a6df8a268731370326.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/e97/6b04a6e974ab3347996227.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b0/4a6/f86/6b04a6f86f6b1623604223.jpg"
+],
+"vignette": "vignettes/paquette-7745-ff5967db34.jpg"
+},
+{
+"id": "paquette-7747",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 3,
+"nom": "Voie 3",
+"couleur": "orange",
+"pos": 1,
+"block": true
+},
+"ordre": 13,
+"titre": "2023 KIA SPORTAGE",
+"annee": 2023,
+"marque": "KIA",
+"modele": "SPORTAGE",
+"type": "Auto / camionnette",
+"vin": "KNDPVCAF6P7150667",
+"km": 90904,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": false,
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
+"details": [
+[
+"Moteur",
+"2.5"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Quatre roues motrices"
+],
+[
+"Portes",
+"5"
+],
+[
+"Couleur",
+"Rouge, intérieur noir"
+],
+[
+"Roues",
+"Mags OEM"
+],
+[
+"Pneus",
+"avant 3/32 po, arrière 3/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Système de navigation…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 3 (orange), 1re : sur le block"
+],
+[
+"No de stock",
+"150667"
+]
+],
+"description": "Dommages extérieurs : Pare-brise fissuré; Capot grafigné,écaillé et bossé; Pare-choc avant bossé,grafigné et écaillé; Aile avant gauche bossée,grafignée et écaillée; Valise grafignée; Pare-choc arrière bossé et grafigné; Aile arrière droite grafignée; Porte arrière droite grafignée,bossée et écaillée; Porte avant droite grafignée,écaillée et bossée; Aile avant droite grafignée,bossée,écaillée. Problèmes mécaniques : À inspecter. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus usés (3/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
+"info"
+],
+[
+"Mécanique non évaluée (à inspecter)",
+"info"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7747",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=9EooWAGNW0pCvKEnLdBt24bEse5wZ5UH",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/11047",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d4/69b2212d4717d643782986.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d5/69b2212d56a6f679381460.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d6/69b2212d6897f043593434.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d8/69b2212d8664e888911292.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d9/69b2212d98a6a799079449.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2da/69b2212dae87b414176270.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2dc/69b2212dc8792283140142.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2dd/69b2212dd7490403638126.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2de/69b2212debec6050142052.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2e0/69b2212e07a62657048538.png"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d4/69b2212d4717d643782986.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d5/69b2212d56a6f679381460.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d6/69b2212d6897f043593434.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d8/69b2212d8664e888911292.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2d9/69b2212d98a6a799079449.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2da/69b2212dae87b414176270.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2dc/69b2212dc8792283140142.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2dd/69b2212dd7490403638126.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2de/69b2212debec6050142052.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/69b/221/2e0/69b2212e07a62657048538.png"
+],
+"vignette": "vignettes/paquette-7747-fb09a0d175.jpg"
+},
+{
+"id": "paquette-7746",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 1,
+"block": true
+},
+"ordre": 14,
+"titre": "2018 TRIUMPH ROCKET III",
+"annee": 2018,
+"marque": "Triumph",
+"modele": "ROCKET III",
+"type": "Moto / 3 roues",
+"vin": "SMTC02L49JJ857454",
+"km": 89026,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": false,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"2300 cc (3 cyl)"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Manuelle"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 80%/32, arrière 95%/32"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 1re : sur le block"
+],
+[
+"No de stock",
+"JJ857454"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Poignées usées; Siège conducteur égratigné; Dossier su siège passager endommagé; Sacoches endommagées; Réservoir d’essence égratigné; Aile avant égratignée. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7746",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=2PUyyKwg+ci2aocv46mNbWuMK9zcqi2+",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13226",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
+],
+"vignette": "vignettes/paquette-7746-2e405a467d.jpg"
+},
+{
+"id": "paquette-7748",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 2,
+"block": false
+},
+"ordre": 24,
+"titre": "2023 HARLEY-DAVIDSON FLHXS",
+"annee": 2023,
+"marque": "Harley-Davidson",
+"modele": "FLHXS",
+"type": "Moto / 3 roues",
+"vin": "5HD1KRP3XPB621013",
+"km": 4960,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"1868 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Manuelle"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 15%/32, arrière 25%/32"
+],
+[
+"Équipements",
+"Intérieur cuir, Commandes de la radio au volant, Système de navigation, Bluetooth"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 2e dans la file"
+],
+[
+"No de stock",
+"PB621013"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Support tordu; Sacoches égratignées; Réservoir d’essence égratigné; Aile arrière égratignée; Panneau avant égratigné; Filtre à air endommagé; Lumière arrière égratignée; Aile avant égratignée; Besoin d’un polissage complet. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7748",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=7GVJMVT6pA1YfFt+zKxBxTpHTF8RGyOW",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13269",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
+],
+"vignette": "vignettes/paquette-7748-79d690fb4c.jpg"
+},
+{
+"id": "paquette-7749",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 3,
+"block": false
+},
+"ordre": 34,
+"titre": "2020 SUZUKI KATANA",
+"annee": 2020,
+"marque": "Suzuki",
+"modele": "KATANA",
+"type": "Auto / camionnette",
+"vin": "JS1GT7DB8L7100928",
+"km": 32208,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"1000 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Manuelle"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 90%/32, arrière 85%/32"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 3e dans la file"
+],
+[
+"No de stock",
+"L7100928"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Lumière arrière égratignée; Réservoir d’essence égratigné; Poignées endommagées; Panneaux égratignés; Couvert de transmission égratigné; Remorque artisanale incluse; Plancher de la remorque endommagé; Ailes rouillées; Lumières de coté endommagées; Structure rouillée; Pneus craqués. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7749",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=U6R7F2S/rc84ObgVJ25pxFLoYtcHo7S7",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13256",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
+],
+"vignette": "vignettes/paquette-7749-67d1f9ad5a.jpg"
+},
+{
+"id": "paquette-7742",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 4,
+"block": false
+},
+"ordre": 44,
+"titre": "2020 SKI-DOO SUMMIT 154",
+"annee": 2020,
+"marque": "Ski-Doo",
+"modele": "SUMMIT 154",
+"type": "Motoneige",
+"vin": "2BPSCELG1LV000001",
+"km": 3367,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Bleu"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 4e dans la file"
+],
+[
+"No de stock",
+"LV000001"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Marche-pieds égratignés; Pare-choc avant égratigné et tordu; Pare-choc arrière égratigné; Collants endommagés à plusieurs endroits; Siège déchiré; Ski gauche endommagé; Ice-scratcher endommagé; Panneaux avant gauche et droit endommagés; Filet anti-poussiere endommagé; Bouton sur le guidon endommagé. Problèmes mécaniques : Chenille craqué et palettes endommagées. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Chenille endommagée",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7742",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/12882",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"vignette": "vignettes/paquette-7742-60d7e0eb39.jpg"
+},
+{
+"id": "paquette-7743",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 5,
+"block": false
+},
+"ordre": 54,
+"titre": "2021 SKI-DOO RENEGADE XRS",
+"annee": 2021,
+"marque": "Ski-Doo",
+"modele": "RENEGADE XRS",
+"type": "Motoneige",
+"vin": "2BPSULMR9MV000010",
+"km": 8728,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 5e dans la file"
+],
+[
+"No de stock",
+"MV000010"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Pare-brise manquant; Marche-pieds égratignés; Pare-choc arrière égratigné; Skis endommagés; Pare-choc avant égratigné; Tunnel égratigné. Problèmes mécaniques : Pas au moment de l’inspection; Statut SAAQ : rancart. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Statut SAAQ « au rancart » : vérification mécanique obligatoire avant de l'immatriculer",
+"neg"
+],
+[
+"Pare-brise manquant",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7743",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13090",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+],
+"vignette": "vignettes/paquette-7743-e5d449493b.jpg"
+},
+{
 "id": "gcs-781066",
 "encan": "GCSurplus",
 "evId": "gcsurplus-qc",
@@ -4930,6 +5450,151 @@
 "https://www.gcsurplus.ca/ic-ci/images/681031-1983831.jpg"
 ],
 "vignette": "vignettes/gcs-782147-84e9604c14.jpg"
+},
+{
+"id": "gcs-782505",
+"encan": "GCSurplus",
+"evId": "gcsurplus-qc",
+"evenement": "Ventes du gouvernement du Canada au Québec",
+"lot": "6MO017703-19720",
+"titre": "2017 Ford F-250 SD",
+"annee": 2017,
+"marque": "Ford",
+"modele": "F-250 SD",
+"type": "Auto / camionnette",
+"vin": "1FT7W2B64HEB71715",
+"km": 83794,
+"prix": null,
+"mises": null,
+"misesInconnues": false,
+"miseDepart": 17999.0,
+"miseMin": 17999.0,
+"increment": 100.0,
+"reserve": "",
+"finISO": "2027-01-06T09:36:00-05:00",
+"finApres": true,
+"lieu": "Saint-jean-sur-richelieu",
+"adresse": "",
+"lieuCarte": "Saint-jean-sur-richelieu, QC",
+"details": [
+[
+"Moteur",
+"6.2L V8 OHV 16V"
+],
+[
+"Transmission",
+"Transmission automatique à 6 vitesses"
+],
+[
+"Traction",
+"Intégrale ou 4x4"
+],
+[
+"Carrosserie",
+"Camionnette à cabine double à 4 portes"
+],
+[
+"Vente / lot",
+"R6MO0022008 - 6MO017703-19720"
+]
+],
+"description": "Le véhicule démarre avec un survoltage. Le véhicule n'a pas roulé depuis quelques années. Le véhicule a un léger jeu à la rotule de direction inférieure droite. Le moteur de réglage du rétroviseur extérieur du côté conducteur fonctionne lentement. Les pare-chocs avant et arrière sont particulièrement rouillés. Il y a des éclats/picots de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer le véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculé. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu'il y ait des disparités avec celles mentionnées ci-dessus. Toute mention de l'état de l'ar",
+"raison": "Surplus",
+"drapeaux": [],
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620297&lcn=782505&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"fmode": "pct",
+"frais": 0,
+"photos": [
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984608.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984599.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984600.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984601.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984602.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984603.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984604.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984605.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984606.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984607.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984610.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984611.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984612.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984613.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984614.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984615.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984616.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984617.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984618.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984619.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984620.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984621.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984622.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984623.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984624.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984625.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984626.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984627.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984628.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984629.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984630.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984631.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984632.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984633.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984634.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984635.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984636.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984637.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984639.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984640.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985215.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985216.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985217.jpg"
+],
+"photosSource": [
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984608.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984599.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984600.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984601.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984602.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984603.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984604.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984605.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984606.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984607.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984610.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984611.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984612.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984613.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984614.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984615.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984616.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984617.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984618.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984619.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984620.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984621.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984622.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984623.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984624.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984625.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984626.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984627.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984628.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984629.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984630.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984631.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984632.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984633.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984634.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984635.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984636.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984637.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984639.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1984640.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985215.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985216.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/681213-1985217.jpg"
+],
+"vignette": "vignettes/gcs-782505-05d2346079.jpg"
 },
 {
 "id": "valade-26-2855",
