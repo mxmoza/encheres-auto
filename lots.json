@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-17T13:50-05:00",
+"maj": "2026-12-17T15:46-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
@@ -7,12 +7,12 @@
 "id": "paquette-43",
 "maison": "Encan Paquette",
 "nom": "Encan simultané en 4 voies",
-"detail": "Lundi 21 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 32 véhicules",
+"detail": "Lundi 21 décembre, 14 h (premiers lots) · Encan simultané en 4 voies · 36 véhicules",
 "url": "https://www.encanpaquette.com/fr/auctions",
 "finISO": "2026-12-21T14:00:00-05:00",
 "actif": true,
-"lots": 32,
-"vehicules": 32
+"lots": 36,
+"vehicules": 36
 },
 {
 "id": "gcsurplus-qc",
@@ -31,8 +31,8 @@
 "url": "https://huissiersvalade.com/vente-sabot/",
 "actif": true,
 "finISO": "2026-12-17T12:00:00-05:00",
-"lots": 27,
-"vehicules": 27
+"lots": 23,
+"vehicules": 23
 },
 {
 "id": "maison-encans",
@@ -772,12 +772,12 @@
 "type": "Auto / camionnette",
 "vin": "3MVDMBB76MM240098",
 "km": 164785,
-"prix": 700.0,
-"mises": 3,
+"prix": 1000.0,
+"mises": 5,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 800.0,
+"miseMin": 1100.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": false,
 "lieu": "Mirabel (AutoStudio72)",
@@ -882,7 +882,7 @@
 "vignette": "vignettes/paquette-7765-d0e5c307c7.jpg"
 },
 {
-"id": "paquette-7746",
+"id": "paquette-7775",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -895,19 +895,19 @@
 "block": true
 },
 "ordre": 14,
-"titre": "2018 TRIUMPH ROCKET III",
-"annee": 2018,
-"marque": "Triumph",
-"modele": "ROCKET III",
-"type": "Moto / 3 roues",
-"vin": "SMTC02L49JJ857454",
-"km": 89026,
-"prix": 700.0,
-"mises": 3,
+"titre": "2024 YAMAHA SUNCATCHER SÉLECT SÉRIES 16C",
+"annee": 2024,
+"marque": "Yamaha",
+"modele": "SUNCATCHER SÉLECT SÉRIES 16c",
+"type": "Auto / camionnette",
+"vin": "",
+"km": null,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 800.0,
+"miseMin": 500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": false,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -916,7 +916,7 @@
 "details": [
 [
 "Moteur",
-"2300 cc (3 cyl)"
+"40HP"
 ],
 [
 "Carburant",
@@ -924,23 +924,31 @@
 ],
 [
 "Transmission",
-"Manuelle"
+"Automatique"
 ],
 [
 "Traction",
 "Traction arrière"
 ],
 [
+"Portes",
+"3"
+],
+[
 "Couleur",
-"Noir"
+"Bleu, intérieur blanc"
 ],
 [
 "Roues",
-"Jantes OEM"
+"Acier"
 ],
 [
 "Pneus",
-"avant 80%/32, arrière 95%/32"
+"avant 20%/32, arrière "
+],
+[
+"Équipements",
+"Intérieur cuir, Bluetooth"
 ],
 [
 "Mise de départ",
@@ -952,15 +960,15 @@
 ],
 [
 "No de stock",
-"JJ857454"
+"0696H324"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Poignées usées; Siège conducteur égratigné; Dossier su siège passager endommagé; Sacoches endommagées; Réservoir d’essence égratigné; Aile avant égratignée. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Élastique de l’échelle brisé; Plateau du réservoir d’essence égratigné; Plusieurs clip de toile de transport endommagés; Coque égratignée et endommagée. Dommages intérieurs : Besoin d’un nettoyage complet. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Batterie à remplacer",
-"info"
+"Aucun problème mécanique noté à l'inspection",
+"pos"
 ],
 [
 "Aucun témoin allumé",
@@ -968,39 +976,39 @@
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7746",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7775",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=2PUyyKwg+ci2aocv46mNbWuMK9zcqi2+",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13226",
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13268",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/049/ecc/6b2049ecc0397411771984.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/049/fde/6b2049fde728c676108015.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04a/068/6b204a06856d8233211524.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04a/13c/6b204a13c9f51430949622.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/9e8/6b204b9e878bf764766762.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/ab9/6b204bab95145755989813.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/b74/6b204bb74fb3b780359648.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/c36/6b204bc36cb68210124352.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/ce3/6b204bce3240f833714394.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/d74/6b204bd7495c8654776124.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/049/ecc/6b2049ecc0397411771984.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/049/fde/6b2049fde728c676108015.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04a/068/6b204a06856d8233211524.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04a/13c/6b204a13c9f51430949622.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/9e8/6b204b9e878bf764766762.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/ab9/6b204bab95145755989813.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/b74/6b204bb74fb3b780359648.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/c36/6b204bc36cb68210124352.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/ce3/6b204bce3240f833714394.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/04b/d74/6b204bd7495c8654776124.jpg"
 ],
-"vignette": "vignettes/paquette-7746-2e405a467d.jpg"
+"vignette": "vignettes/paquette-7775-66d8eea651.jpg"
 },
 {
-"id": "paquette-7751",
+"id": "paquette-7778",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -1013,19 +1021,19 @@
 "block": false
 },
 "ordre": 21,
-"titre": "2017 DODGE GRAND CARAVAN ENSEMBLE VALEUR PLUS",
-"annee": 2017,
-"marque": "Dodge",
-"modele": "Grand Caravan Ensemble Valeur Plus",
+"titre": "2016 JEEP CHEROKEE LIMITED",
+"annee": 2016,
+"marque": "Jeep",
+"modele": "Cherokee Limited",
 "type": "Auto / camionnette",
-"vin": "2C4RDGBG9HR687320",
-"km": 173845,
-"prix": 800.0,
-"mises": 4,
+"vin": "1C4PJLDS1GW290538",
+"km": 162580,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 900.0,
+"miseMin": 500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1034,7 +1042,7 @@
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.6 L · 6 cyl)"
+"Moteur V6 (3.2 L · 6 cyl)"
 ],
 [
 "Carburant",
@@ -1054,11 +1062,11 @@
 ],
 [
 "Couleur",
-"Blanc, intérieur noir"
+"Noir, intérieur noir"
 ],
 [
 "Roues",
-"CAP OEM"
+"OEM"
 ],
 [
 "Pneus",
@@ -1066,7 +1074,7 @@
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Bluetooth, Intérieur en tissu…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
 ],
 [
 "Mise de départ",
@@ -1078,52 +1086,52 @@
 ],
 [
 "No de stock",
-"687320"
+"290538"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS, FREIN A MAIN. Dommages extérieurs : Pare-brise fissuré; Capot rouillé et écaillée; Pare-choc avant endommagé; Aile avant gauche rouillée; Porte avant gauche rouillée; Aile arrière gauche écaillée; Valise rouillée; Pare-choc arrière endommagé; Lumière arrière droite endommagée; Aile arrière droite bossée; Porte arrière droite rouillée; Aile avant droite écaillée et pièce manquante; CAP oem endommagé. Dommages intérieurs : Mauvaise odeur. Problèmes mécaniques : Batterie faible; Frein bruyant; Pas de pression pédale de frein. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Porte avant gauche grafignée; Valise début de rouille. Problèmes mécaniques : Perte exhaust. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus usés (4/32 po)",
-"info"
+"Échappement qui fuit",
+"neg"
 ],
 [
-"Pare-brise fissuré",
+"Pneus usés (4/32 po)",
 "info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7751",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7778",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/?id=015WTy18Fbb%2BCTDO%2Ffqdh0il64j1TVdl",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13214",
+"carfax": "https://vhr.carfax.ca/?id=IW4PKbtR1yKEkqxqrthJ3obZasZe7ori",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13105",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/35a/6b207035aaf00158993281.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/350/6b20703507922305232008.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/370/6b20703706bd9746340718.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/37c/6b207037c1ec1661610613.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/43b/6b207043bf79c925453829.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/431/6b207043132fd860357851.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/453/6b2070453a45e200931908.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/465/6b2070465f980493456615.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/470/6b207047064be795011704.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/621/6b20706214a35461364678.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0d8/6af3690d8bf2f253602245.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0e0/6af3690e0310a936526896.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0ee/6af3690eef6ef349333172.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0fa/6af3690fa12ca596751826.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/10c/6af36910c2e0f532311978.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/196/6af369196c414754453102.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/194/6af36919468e7892432953.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1ae/6af3691aea8a4015289691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1b6/6af3691b6ebad885944172.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1c7/6af3691c71332223087530.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/35a/6b207035aaf00158993281.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/350/6b20703507922305232008.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/370/6b20703706bd9746340718.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/37c/6b207037c1ec1661610613.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/43b/6b207043bf79c925453829.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/431/6b207043132fd860357851.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/453/6b2070453a45e200931908.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/465/6b2070465f980493456615.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/470/6b207047064be795011704.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/621/6b20706214a35461364678.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0d8/6af3690d8bf2f253602245.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0e0/6af3690e0310a936526896.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0ee/6af3690eef6ef349333172.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/0fa/6af3690fa12ca596751826.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/10c/6af36910c2e0f532311978.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/196/6af369196c414754453102.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/194/6af36919468e7892432953.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1ae/6af3691aea8a4015289691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1b6/6af3691b6ebad885944172.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/369/1c7/6af3691c71332223087530.jpeg"
 ],
-"vignette": "vignettes/paquette-7751-5a4a866729.jpg"
+"vignette": "vignettes/paquette-7778-aaf0430dd6.jpg"
 },
 {
 "id": "paquette-7771",
@@ -1365,7 +1373,7 @@
 "vignette": "vignettes/paquette-7758-8198675200.jpg"
 },
 {
-"id": "paquette-7748",
+"id": "paquette-7746",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -1378,19 +1386,19 @@
 "block": false
 },
 "ordre": 24,
-"titre": "2023 HARLEY-DAVIDSON FLHXS",
-"annee": 2023,
-"marque": "Harley-Davidson",
-"modele": "FLHXS",
+"titre": "2018 TRIUMPH ROCKET III",
+"annee": 2018,
+"marque": "Triumph",
+"modele": "ROCKET III",
 "type": "Moto / 3 roues",
-"vin": "5HD1KRP3XPB621013",
-"km": 4960,
-"prix": 8900.0,
-"mises": 61,
+"vin": "SMTC02L49JJ857454",
+"km": 89026,
+"prix": 700.0,
+"mises": 3,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 9000.0,
+"miseMin": 800.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -1399,7 +1407,7 @@
 "details": [
 [
 "Moteur",
-"1868 cc"
+"2300 cc (3 cyl)"
 ],
 [
 "Carburant",
@@ -1423,11 +1431,7 @@
 ],
 [
 "Pneus",
-"avant 15%/32, arrière 25%/32"
-],
-[
-"Équipements",
-"Intérieur cuir, Commandes de la radio au volant, Système de navigation, Bluetooth"
+"avant 80%/32, arrière 95%/32"
 ],
 [
 "Mise de départ",
@@ -1439,10 +1443,10 @@
 ],
 [
 "No de stock",
-"PB621013"
+"JJ857454"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Support tordu; Sacoches égratignées; Réservoir d’essence égratigné; Aile arrière égratignée; Panneau avant égratigné; Filtre à air endommagé; Lumière arrière égratignée; Aile avant égratignée; Besoin d’un polissage complet. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Poignées usées; Siège conducteur égratigné; Dossier su siège passager endommagé; Sacoches endommagées; Réservoir d’essence égratigné; Aile avant égratignée. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
@@ -1455,39 +1459,39 @@
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7748",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7746",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=7GVJMVT6pA1YfFt+zKxBxTpHTF8RGyOW",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13269",
+"carfax": "https://vhr.carfax.ca/fr/?id=2PUyyKwg+ci2aocv46mNbWuMK9zcqi2+",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13226",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/734/f20/6b1734f2073e9122737908.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/00a/6b173500a511b635215783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/18a/6b173518aa7b3552578573.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/209/6b1735209bfa5364208738.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/459/6b173545967fa093957808.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/4eb/6b17354eb15b4730602444.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/5ce/6b17355ce8575623653937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/63c/6b173563c5be9867150868.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/698/6b173569898c2865781619.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/735/6f7/6b17356f7c866648932473.jpg"
 ],
-"vignette": "vignettes/paquette-7748-79d690fb4c.jpg"
+"vignette": "vignettes/paquette-7746-2e405a467d.jpg"
 },
 {
-"id": "paquette-7774",
+"id": "paquette-7751",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -1500,19 +1504,19 @@
 "block": false
 },
 "ordre": 31,
-"titre": "2017 GMC TERRAIN SLE",
+"titre": "2017 DODGE GRAND CARAVAN ENSEMBLE VALEUR PLUS",
 "annee": 2017,
-"marque": "GMC",
-"modele": "Terrain SLE",
+"marque": "Dodge",
+"modele": "Grand Caravan Ensemble Valeur Plus",
 "type": "Auto / camionnette",
-"vin": "2GKFLTE30H6102816",
-"km": 170234,
-"prix": null,
-"mises": 0,
+"vin": "2C4RDGBG9HR687320",
+"km": 173845,
+"prix": 800.0,
+"mises": 4,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 500.0,
+"miseMin": 900.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1533,7 +1537,7 @@
 ],
 [
 "Traction",
-"Transmission intégrale"
+"Traction avant"
 ],
 [
 "Portes",
@@ -1545,15 +1549,15 @@
 ],
 [
 "Roues",
-"OEM"
+"CAP OEM"
 ],
 [
 "Pneus",
-"avant 1/32 po, arrière 1/32 po"
+"avant 4/32 po, arrière 6/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Système audio haut de gamme…"
+"Climatisation, Climatiseur avec réglages à deux zones, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Bluetooth, Intérieur en tissu…"
 ],
 [
 "Mise de départ",
@@ -1565,46 +1569,52 @@
 ],
 [
 "No de stock",
-"102816"
+"687320"
 ]
 ],
-"description": "Dommages extérieurs : Capot rouillé et éclat de roche; Aile avant gauche rouillée; Porte avant gauche rouillée; Porte arrière gauche rouillée; Aile arrière gauche rouillée; Valise rouillée; Jante arrière gauche center cap manquant; Pare-choc arrière endommagé; Aile arrière droite rouillée; Porte arrière droite rouillée; Porte avant droite rouillée; Aile avant droite rouillée. Problèmes mécaniques : Batterie faible. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS, FREIN A MAIN. Dommages extérieurs : Pare-brise fissuré; Capot rouillé et écaillée; Pare-choc avant endommagé; Aile avant gauche rouillée; Porte avant gauche rouillée; Aile arrière gauche écaillée; Valise rouillée; Pare-choc arrière endommagé; Lumière arrière droite endommagée; Aile arrière droite bossée; Porte arrière droite rouillée; Aile avant droite écaillée et pièce manquante; CAP oem endommagé. Dommages intérieurs : Mauvaise odeur. Problèmes mécaniques : Batterie faible; Frein bruyant; Pas de pression pédale de frein. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus finis (1/32 po)",
-"neg"
+"Pneus usés (4/32 po)",
+"info"
+],
+[
+"Pare-brise fissuré",
+"info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7774",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7751",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=Dllm6Uhf2ZxSxqBjyG2HCI5lSLDWX9sr",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13251",
+"carfax": "https://vhr.carfax.ca/?id=015WTy18Fbb%2BCTDO%2Ffqdh0il64j1TVdl",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13214",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f79/6b1af6f792967259452936.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f88/6b1af6f88611d368076722.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f9b/6b1af6f9b62f2233566404.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/fa7/6b1af6fa7b345514512369.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/055/6b1af7055856e349886060.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/053/6b1af70532337624191489.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/071/6b1af7071383c692562188.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/07a/6b1af707aedc7530824435.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/08a/6b1af708a1855436949026.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/35a/6b207035aaf00158993281.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/350/6b20703507922305232008.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/370/6b20703706bd9746340718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/37c/6b207037c1ec1661610613.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/43b/6b207043bf79c925453829.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/431/6b207043132fd860357851.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/453/6b2070453a45e200931908.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/465/6b2070465f980493456615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/470/6b207047064be795011704.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/621/6b20706214a35461364678.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f79/6b1af6f792967259452936.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f88/6b1af6f88611d368076722.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f9b/6b1af6f9b62f2233566404.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/fa7/6b1af6fa7b345514512369.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/055/6b1af7055856e349886060.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/053/6b1af70532337624191489.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/071/6b1af7071383c692562188.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/07a/6b1af707aedc7530824435.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/08a/6b1af708a1855436949026.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/35a/6b207035aaf00158993281.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/350/6b20703507922305232008.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/370/6b20703706bd9746340718.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/37c/6b207037c1ec1661610613.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/43b/6b207043bf79c925453829.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/431/6b207043132fd860357851.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/453/6b2070453a45e200931908.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/465/6b2070465f980493456615.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/470/6b207047064be795011704.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/070/621/6b20706214a35461364678.jpeg"
 ],
-"vignette": "vignettes/paquette-7774-c087022e17.jpg"
+"vignette": "vignettes/paquette-7751-5a4a866729.jpg"
 },
 {
 "id": "paquette-7773",
@@ -1869,7 +1879,7 @@
 "vignette": "vignettes/paquette-7759-ca342b55d2.jpg"
 },
 {
-"id": "paquette-7749",
+"id": "paquette-7748",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -1882,19 +1892,19 @@
 "block": false
 },
 "ordre": 34,
-"titre": "2020 SUZUKI KATANA",
-"annee": 2020,
-"marque": "Suzuki",
-"modele": "KATANA",
-"type": "Auto / camionnette",
-"vin": "JS1GT7DB8L7100928",
-"km": 32208,
-"prix": 1600.0,
-"mises": 12,
+"titre": "2023 HARLEY-DAVIDSON FLHXS",
+"annee": 2023,
+"marque": "Harley-Davidson",
+"modele": "FLHXS",
+"type": "Moto / 3 roues",
+"vin": "5HD1KRP3XPB621013",
+"km": 4960,
+"prix": 8900.0,
+"mises": 61,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1700.0,
+"miseMin": 9000.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -1903,7 +1913,7 @@
 "details": [
 [
 "Moteur",
-"1000 cc"
+"1868 cc"
 ],
 [
 "Carburant",
@@ -1927,7 +1937,11 @@
 ],
 [
 "Pneus",
-"avant 90%/32, arrière 85%/32"
+"avant 15%/32, arrière 25%/32"
+],
+[
+"Équipements",
+"Intérieur cuir, Commandes de la radio au volant, Système de navigation, Bluetooth"
 ],
 [
 "Mise de départ",
@@ -1939,10 +1953,10 @@
 ],
 [
 "No de stock",
-"L7100928"
+"PB621013"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Lumière arrière égratignée; Réservoir d’essence égratigné; Poignées endommagées; Panneaux égratignés; Couvert de transmission égratigné; Remorque artisanale incluse; Plancher de la remorque endommagé; Ailes rouillées; Lumières de coté endommagées; Structure rouillée; Pneus craqués. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Support tordu; Sacoches égratignées; Réservoir d’essence égratigné; Aile arrière égratignée; Panneau avant égratigné; Filtre à air endommagé; Lumière arrière égratignée; Aile avant égratignée; Besoin d’un polissage complet. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
@@ -1955,47 +1969,39 @@
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7749",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7748",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=U6R7F2S/rc84ObgVJ25pxFLoYtcHo7S7",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13256",
+"carfax": "https://vhr.carfax.ca/fr/?id=7GVJMVT6pA1YfFt+zKxBxTpHTF8RGyOW",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13269",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/37d/6b206f37d076f928761190.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/417/6b206f4175c2e146528783.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/511/6b206f51101d4919843231.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/5ce/6b206f5ceae4e440330001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/679/6b206f6798d6f132442796.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/7d7/6b206f7d7f3e2589878451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/844/6b206f8441e97799378174.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ab7/6b206fab7597e153017001.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/e02/6b206fe02f72c958832133.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/06f/ea3/6b206fea3747c454592933.jpg"
 ],
-"vignette": "vignettes/paquette-7749-67d1f9ad5a.jpg"
+"vignette": "vignettes/paquette-7748-79d690fb4c.jpg"
 },
 {
-"id": "paquette-7744",
+"id": "paquette-7774",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -2008,19 +2014,19 @@
 "block": false
 },
 "ordre": 41,
-"titre": "2018 MAZDA CX-5 GS",
-"annee": 2018,
-"marque": "Mazda",
-"modele": "CX-5 GS",
+"titre": "2017 GMC TERRAIN SLE",
+"annee": 2017,
+"marque": "GMC",
+"modele": "Terrain SLE",
 "type": "Auto / camionnette",
-"vin": "JM3KFBCMXJ0462530",
-"km": 116588,
-"prix": 2300.0,
-"mises": 11,
+"vin": "2GKFLTE30H6102816",
+"km": 170234,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2400.0,
+"miseMin": 500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2029,7 +2035,7 @@
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.5 L · 4 cyl)"
+"Moteur V6 (3.6 L · 6 cyl)"
 ],
 [
 "Carburant",
@@ -2049,7 +2055,7 @@
 ],
 [
 "Couleur",
-"Rouge, intérieur noir"
+"Blanc, intérieur noir"
 ],
 [
 "Roues",
@@ -2057,11 +2063,11 @@
 ],
 [
 "Pneus",
-"avant 4/32 po, arrière 5/32 po"
+"avant 1/32 po, arrière 1/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Rétroviseurs chauffants, Vitres électriques, Système audio haut de gamme…"
 ],
 [
 "Mise de départ",
@@ -2073,50 +2079,46 @@
 ],
 [
 "No de stock",
-"462530"
+"102816"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Capot rouillé et éclat de roche; Aile avant gauche rouillée; Porte avant gauche rouillée; Porte arrière gauche rouillée; Aile arrière gauche rouillée; Valise rouillée; Jante arrière gauche center cap manquant; Pare-choc arrière endommagé; Aile arrière droite rouillée; Porte arrière droite rouillée; Porte avant droite rouillée; Aile avant droite rouillée. Problèmes mécaniques : Batterie faible. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus usés (4/32 po)",
-"info"
-],
-[
-"Pare-brise fissuré",
-"info"
+"Pneus finis (1/32 po)",
+"neg"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7744",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7774",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
+"carfax": "https://vhr.carfax.ca/fr/?id=Dllm6Uhf2ZxSxqBjyG2HCI5lSLDWX9sr",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13251",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f79/6b1af6f792967259452936.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f88/6b1af6f88611d368076722.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f9b/6b1af6f9b62f2233566404.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/fa7/6b1af6fa7b345514512369.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/055/6b1af7055856e349886060.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/053/6b1af70532337624191489.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/071/6b1af7071383c692562188.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/07a/6b1af707aedc7530824435.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/08a/6b1af708a1855436949026.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f79/6b1af6f792967259452936.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f88/6b1af6f88611d368076722.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/f9b/6b1af6f9b62f2233566404.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af6/fa7/6b1af6fa7b345514512369.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/055/6b1af7055856e349886060.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/053/6b1af70532337624191489.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/071/6b1af7071383c692562188.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/07a/6b1af707aedc7530824435.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/af7/08a/6b1af708a1855436949026.jpeg"
 ],
-"vignette": "vignettes/paquette-7744-4353fe5d27.jpg"
+"vignette": "vignettes/paquette-7774-c087022e17.jpg"
 },
 {
 "id": "paquette-7745",
@@ -2279,12 +2281,12 @@
 "type": "Auto / camionnette",
 "vin": "2FMPK4J94NBA57879",
 "km": 47910,
-"prix": 2500.0,
-"mises": 6,
+"prix": 2600.0,
+"mises": 7,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2600.0,
+"miseMin": 2700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2391,7 +2393,7 @@
 "vignette": "vignettes/paquette-7760-b10b6aee03.jpg"
 },
 {
-"id": "paquette-7761",
+"id": "paquette-7749",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -2404,19 +2406,19 @@
 "block": false
 },
 "ordre": 44,
-"titre": "2016 INDIAN CHIEFTAIN",
-"annee": 2016,
-"marque": "Indian",
-"modele": "CHIEFTAIN",
-"type": "Moto / 3 roues",
-"vin": "56KTCAAA4G3332818",
-"km": 83502,
-"prix": null,
-"mises": 0,
+"titre": "2020 SUZUKI KATANA",
+"annee": 2020,
+"marque": "Suzuki",
+"modele": "KATANA",
+"type": "Auto / camionnette",
+"vin": "JS1GT7DB8L7100928",
+"km": 32208,
+"prix": 1600.0,
+"mises": 12,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 500.0,
+"miseMin": 1700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2425,7 +2427,7 @@
 "details": [
 [
 "Moteur",
-"1811 cc"
+"1000 cc"
 ],
 [
 "Carburant",
@@ -2441,7 +2443,7 @@
 ],
 [
 "Couleur",
-"Bourgogne"
+"Noir"
 ],
 [
 "Roues",
@@ -2450,10 +2452,6 @@
 [
 "Pneus",
 "avant 90%/32, arrière 85%/32"
-],
-[
-"Équipements",
-"Intérieur cuir, Commandes de la radio au volant, Régulateur de vitesse"
 ],
 [
 "Mise de départ",
@@ -2465,10 +2463,10 @@
 ],
 [
 "No de stock",
-"G3332818"
+"L7100928"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Chrome sur l’aile avant endommagé; Siège endommagé; Sacoches égratignées; Poignées usées; Bouton usés; Tableau de bord endommagé; Phare avant usé; Poignée d’embrayage brisée. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Lumière arrière égratignée; Réservoir d’essence égratigné; Poignées endommagées; Panneaux égratignés; Couvert de transmission égratigné; Remorque artisanale incluse; Plancher de la remorque endommagé; Ailes rouillées; Lumières de coté endommagées; Structure rouillée; Pneus craqués. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
@@ -2481,37 +2479,47 @@
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7761",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7749",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=3WDS+PCfhpJBpx92xBkE6hF34KeKGsSN",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13255",
+"carfax": "https://vhr.carfax.ca/fr/?id=U6R7F2S/rc84ObgVJ25pxFLoYtcHo7S7",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13256",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c13/fc6/6b1c13fc698af583920678.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/01b/6b1c1401bb69e623184741.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/55c/6b1c1455c1550046465122.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/5ab/6b1c145abbb3d139254391.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/a94/6b1c0ea946960223100215.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/ad9/6b1c0ead93c7b726104699.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b16/6b1c0eb164c51269301787.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b90/6b1c0eb904602033095894.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/d49/6b1c0ed49eeba596687784.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c13/fc6/6b1c13fc698af583920678.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/01b/6b1c1401bb69e623184741.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/55c/6b1c1455c1550046465122.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/5ab/6b1c145abbb3d139254391.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/a94/6b1c0ea946960223100215.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/ad9/6b1c0ead93c7b726104699.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b16/6b1c0eb164c51269301787.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b90/6b1c0eb904602033095894.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/d49/6b1c0ed49eeba596687784.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b37/6b1bfeb370047623997153.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/b95/6b1bfeb95a6e3851230454.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/bf9/6b1bfebf96008591368834.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/c6c/6b1bfec6c514c922875039.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/ea6/6b1bfeea6bc00338953465.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/e4c/6b1c2de4ce8cf624597598.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/ea5/6b1c2dea5a1be686823527.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f0c/6b1c2df0cb892224179350.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c2d/f57/6b1c2df5796aa033743441.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f33/6b1bfef339896088429620.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/f7d/6b1bfef7d710e368776005.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bfe/fc3/6b1bfefc3f68c006940715.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/bff/472/6b1bff472a86d168050390.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c00/cb0/6b1c00cb0180e381111804.jpg"
 ],
-"vignette": "vignettes/paquette-7761-417a7b9d73.jpg"
+"vignette": "vignettes/paquette-7749-67d1f9ad5a.jpg"
 },
 {
-"id": "paquette-7752",
+"id": "paquette-7744",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -2524,19 +2532,19 @@
 "block": false
 },
 "ordre": 51,
-"titre": "2018 BUICK ENCLAVE PREMIUM",
+"titre": "2018 MAZDA CX-5 GS",
 "annee": 2018,
-"marque": "Buick",
-"modele": "Enclave Premium",
+"marque": "Mazda",
+"modele": "CX-5 GS",
 "type": "Auto / camionnette",
-"vin": "5GAEVBKWXJJ269964",
-"km": 129810,
-"prix": 1400.0,
-"mises": 6,
+"vin": "JM3KFBCMXJ0462530",
+"km": 116588,
+"prix": 2300.0,
+"mises": 11,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1500.0,
+"miseMin": 2400.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2545,7 +2553,7 @@
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.6 L · 6 cyl)"
+"Moteur à 4 cylindres (2.5 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -2565,7 +2573,7 @@
 ],
 [
 "Couleur",
-"Brun, intérieur brun"
+"Rouge, intérieur noir"
 ],
 [
 "Roues",
@@ -2573,11 +2581,11 @@
 ],
 [
 "Pneus",
-"avant 4/32 po, arrière 6/32 po"
+"avant 4/32 po, arrière 5/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -2589,56 +2597,50 @@
 ],
 [
 "No de stock",
-"269964"
+"462530"
 ]
 ],
-"description": "Témoins au tableau de bord : CHECK ENGINE, TPMS. Dommages extérieurs : Pare-choc avant grafigné; Porte avant gauche grafignée. Dommages intérieurs : Siège conducteur endommagé. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Pare-brise fissuré; Pare-choc avant endommagé; Porte avant gauche bossée; Pare-choc arrière grafigné; Miroir droit endommagé; Aile avant droite endommagée. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Témoin moteur allumé",
-"neg"
+"Pneus usés (4/32 po)",
+"info"
 ],
 [
-"Pneus usés (4/32 po)",
+"Pare-brise fissuré",
 "info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7752",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7744",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=Osi8HzMLTn5STudan34umN5JEqfQTYBH",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13232",
+"carfax": "https://vhr.carfax.ca/fr/?id=t/P24EDzZxO+jHc2hiRqxp+dmLk+iI32",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13132",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b11/6b1851b11b460051482524.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b01/6b1851b016065544524893.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b1c/6b1851b1c566a571873043.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b46/6b1851b46d765539619526.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b4a/6b1851b4a1630875435868.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d20/6b1851d207dd2205067372.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d25/6b1851d257101423153305.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d49/6b1851d49849f399798639.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d40/6b1851d40dc2b705622314.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d5b/6b1851d5b0f50790979099.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d6a/6b1851d6a011b557142126.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d76/6b1851d762203057755015.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b11/6b1851b11b460051482524.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b01/6b1851b016065544524893.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b1c/6b1851b1c566a571873043.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b46/6b1851b46d765539619526.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b4a/6b1851b4a1630875435868.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d20/6b1851d207dd2205067372.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d25/6b1851d257101423153305.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d49/6b1851d49849f399798639.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d40/6b1851d40dc2b705622314.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d5b/6b1851d5b0f50790979099.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d6a/6b1851d6a011b557142126.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d76/6b1851d762203057755015.jpeg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/175/6af7581752c9b942293236.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/164/6af758164a37e178060897.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18e/6af75818ebadd563827765.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/18f/6af75818f247f471160069.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/335/6af75833501e6580342666.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/337/6af7583375a91477687980.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/347/6af758347c32d334738205.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/352/6af758352920d109052547.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6af/758/375/6af7583756beb371026008.jpeg"
 ],
-"vignette": "vignettes/paquette-7752-27fa0b55cc.jpg"
+"vignette": "vignettes/paquette-7744-4353fe5d27.jpg"
 },
 {
 "id": "paquette-7756",
@@ -2888,7 +2890,7 @@
 "vignette": "vignettes/paquette-7747-fb09a0d175.jpg"
 },
 {
-"id": "paquette-7772",
+"id": "paquette-7761",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -2901,19 +2903,19 @@
 "block": false
 },
 "ordre": 54,
-"titre": "2023 TRIUMPH BONNEVILLE BOBBER",
-"annee": 2023,
-"marque": "Triumph",
-"modele": "BONNEVILLE BOBBER",
+"titre": "2016 INDIAN CHIEFTAIN",
+"annee": 2016,
+"marque": "Indian",
+"modele": "CHIEFTAIN",
 "type": "Moto / 3 roues",
-"vin": "SMTD53HL0PTBH2556",
-"km": 12405,
-"prix": 700.0,
-"mises": 3,
+"vin": "56KTCAAA4G3332818",
+"km": 83502,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 800.0,
+"miseMin": 500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2922,7 +2924,7 @@
 "details": [
 [
 "Moteur",
-"1200 cc"
+"1811 cc"
 ],
 [
 "Carburant",
@@ -2938,7 +2940,7 @@
 ],
 [
 "Couleur",
-"Noir"
+"Bourgogne"
 ],
 [
 "Roues",
@@ -2946,11 +2948,11 @@
 ],
 [
 "Pneus",
-"avant 30%/32, arrière 30%/32"
+"avant 90%/32, arrière 85%/32"
 ],
 [
 "Équipements",
-"Intérieur cuir, Régulateur de vitesse"
+"Intérieur cuir, Commandes de la radio au volant, Régulateur de vitesse"
 ],
 [
 "Mise de départ",
@@ -2962,51 +2964,53 @@
 ],
 [
 "No de stock",
-"PTBH2556"
+"G3332818"
 ]
 ],
-"description": "Témoins au tableau de bord : ENTRETIEN. Dommages extérieurs : Aile arrière égratignée; Réservoir d’essence égratigné. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Chrome sur l’aile avant endommagé; Siège endommagé; Sacoches égratignées; Poignées usées; Bouton usés; Tableau de bord endommagé; Phare avant usé; Poignée d’embrayage brisée. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Aucun problème mécanique noté à l'inspection",
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
 "pos"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7772",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7761",
 "fmode": "pct",
 "frais": null,
-"carfax": "",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13257",
+"carfax": "https://vhr.carfax.ca/fr/?id=3WDS+PCfhpJBpx92xBkE6hF34KeKGsSN",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13255",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/5a0/6b1c035a0876d425643139.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/60e/6b1c0360e2808383685321.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/66c/6b1c0366cae7f606912507.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/6c1/6b1c036c155c9312540828.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/79e/6b1c0379e388f165173929.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/7ff/6b1c037ff1bae812495792.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/8e1/6b1c038e1f5aa373780976.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/912/6b1c0391263e6268868597.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/95d/6b1c0395d0b70442410083.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/a40/6b1c03a402006168680915.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c13/fc6/6b1c13fc698af583920678.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/01b/6b1c1401bb69e623184741.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/55c/6b1c1455c1550046465122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/5ab/6b1c145abbb3d139254391.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/a94/6b1c0ea946960223100215.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/ad9/6b1c0ead93c7b726104699.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b16/6b1c0eb164c51269301787.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b90/6b1c0eb904602033095894.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/d49/6b1c0ed49eeba596687784.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/5a0/6b1c035a0876d425643139.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/60e/6b1c0360e2808383685321.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/66c/6b1c0366cae7f606912507.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/6c1/6b1c036c155c9312540828.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/79e/6b1c0379e388f165173929.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/7ff/6b1c037ff1bae812495792.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/8e1/6b1c038e1f5aa373780976.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/912/6b1c0391263e6268868597.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/95d/6b1c0395d0b70442410083.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/a40/6b1c03a402006168680915.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c13/fc6/6b1c13fc698af583920678.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/01b/6b1c1401bb69e623184741.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/55c/6b1c1455c1550046465122.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c14/5ab/6b1c145abbb3d139254391.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/a94/6b1c0ea946960223100215.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/ad9/6b1c0ead93c7b726104699.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b16/6b1c0eb164c51269301787.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/b90/6b1c0eb904602033095894.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c0e/d49/6b1c0ed49eeba596687784.jpg"
 ],
-"vignette": "vignettes/paquette-7772-f55ab1b4f4.jpg"
+"vignette": "vignettes/paquette-7761-417a7b9d73.jpg"
 },
 {
-"id": "paquette-7753",
+"id": "paquette-7752",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -3019,19 +3023,19 @@
 "block": false
 },
 "ordre": 61,
-"titre": "2018 KIA FORTE",
+"titre": "2018 BUICK ENCLAVE PREMIUM",
 "annee": 2018,
-"marque": "KIA",
-"modele": "Forte",
+"marque": "Buick",
+"modele": "Enclave Premium",
 "type": "Auto / camionnette",
-"vin": "3KPFL4A81JE230104",
-"km": 68689,
-"prix": 2500.0,
-"mises": 17,
+"vin": "5GAEVBKWXJJ269964",
+"km": 129810,
+"prix": 1400.0,
+"mises": 6,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2600.0,
+"miseMin": 1500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3040,7 +3044,7 @@
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+"Moteur V6 (3.6 L · 6 cyl)"
 ],
 [
 "Carburant",
@@ -3052,11 +3056,15 @@
 ],
 [
 "Traction",
-"Traction avant"
+"Transmission intégrale"
+],
+[
+"Portes",
+"4"
 ],
 [
 "Couleur",
-"Bleu, intérieur noir"
+"Brun, intérieur brun"
 ],
 [
 "Roues",
@@ -3064,11 +3072,11 @@
 ],
 [
 "Pneus",
-"avant 8/32 po, arrière 7/32 po"
+"avant 4/32 po, arrière 6/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
 ],
 [
 "Mise de départ",
@@ -3080,47 +3088,56 @@
 ],
 [
 "No de stock",
-"230104"
+"269964"
 ]
 ],
-"description": "Dommages extérieurs : Pare-choc avant grafigné; Aile arrière droite endommagée; Porte arrière droite endommagée; Bas caisse côté droit endommagé. Dommages intérieurs : Jantes origine dans le vehicule. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : CHECK ENGINE, TPMS. Dommages extérieurs : Pare-choc avant grafigné; Porte avant gauche grafignée. Dommages intérieurs : Siège conducteur endommagé. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [],
+"drapeaux": [
+[
+"Témoin moteur allumé",
+"neg"
+],
+[
+"Pneus usés (4/32 po)",
+"info"
+]
+],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7753",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7752",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=QNo9OifzXd98/uPmtbaUDuP/7LNat24g",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13198",
+"carfax": "https://vhr.carfax.ca/fr/?id=Osi8HzMLTn5STudan34umN5JEqfQTYBH",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13232",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/499/6b103349927b0961941587.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/476/6b1033476fdbb957374237.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/49c/6b103349cb22c750369745.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4cd/6b10334cd2760924862495.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4bb/6b10334bbafb1462516800.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/70d/6b103370def53325725931.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/719/6b1033719a77a794490561.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/744/6b10337445c69428952739.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/74e/6b103374e6b42610901691.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/773/6b103377302e7032522994.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/782/6b10337822f82568391987.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/034/04a/6b103404a4222134454135.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b11/6b1851b11b460051482524.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b01/6b1851b016065544524893.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b1c/6b1851b1c566a571873043.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b46/6b1851b46d765539619526.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b4a/6b1851b4a1630875435868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d20/6b1851d207dd2205067372.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d25/6b1851d257101423153305.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d49/6b1851d49849f399798639.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d40/6b1851d40dc2b705622314.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d5b/6b1851d5b0f50790979099.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d6a/6b1851d6a011b557142126.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d76/6b1851d762203057755015.jpeg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/499/6b103349927b0961941587.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/476/6b1033476fdbb957374237.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/49c/6b103349cb22c750369745.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4cd/6b10334cd2760924862495.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4bb/6b10334bbafb1462516800.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/70d/6b103370def53325725931.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/719/6b1033719a77a794490561.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/744/6b10337445c69428952739.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/74e/6b103374e6b42610901691.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/773/6b103377302e7032522994.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/782/6b10337822f82568391987.jpeg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/034/04a/6b103404a4222134454135.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b11/6b1851b11b460051482524.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b01/6b1851b016065544524893.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b1c/6b1851b1c566a571873043.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b46/6b1851b46d765539619526.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/b4a/6b1851b4a1630875435868.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d20/6b1851d207dd2205067372.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d25/6b1851d257101423153305.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d49/6b1851d49849f399798639.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d40/6b1851d40dc2b705622314.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d5b/6b1851d5b0f50790979099.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d6a/6b1851d6a011b557142126.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/851/d76/6b1851d762203057755015.jpeg"
 ],
-"vignette": "vignettes/paquette-7753-cb95e42b95.jpg"
+"vignette": "vignettes/paquette-7752-27fa0b55cc.jpg"
 },
 {
 "id": "paquette-7763",
@@ -3364,7 +3381,7 @@
 "vignette": "vignettes/paquette-7766-f7d8e5a1cf.jpg"
 },
 {
-"id": "paquette-7742",
+"id": "paquette-7772",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -3377,13 +3394,13 @@
 "block": false
 },
 "ordre": 64,
-"titre": "2020 SKI-DOO SUMMIT 154",
-"annee": 2020,
-"marque": "Ski-Doo",
-"modele": "SUMMIT 154",
-"type": "Motoneige",
-"vin": "2BPSCELG1LV000001",
-"km": 3367,
+"titre": "2023 TRIUMPH BONNEVILLE BOBBER",
+"annee": 2023,
+"marque": "Triumph",
+"modele": "BONNEVILLE BOBBER",
+"type": "Moto / 3 roues",
+"vin": "SMTD53HL0PTBH2556",
+"km": 12405,
 "prix": 700.0,
 "mises": 3,
 "reserve": "",
@@ -3398,7 +3415,7 @@
 "details": [
 [
 "Moteur",
-"850 cc"
+"1200 cc"
 ],
 [
 "Carburant",
@@ -3406,7 +3423,7 @@
 ],
 [
 "Transmission",
-"Automatique"
+"Manuelle"
 ],
 [
 "Traction",
@@ -3414,11 +3431,19 @@
 ],
 [
 "Couleur",
-"Bleu"
+"Noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 30%/32, arrière 30%/32"
 ],
 [
 "Équipements",
-"Volant chauffant"
+"Intérieur cuir, Régulateur de vitesse"
 ],
 [
 "Mise de départ",
@@ -3430,47 +3455,51 @@
 ],
 [
 "No de stock",
-"LV000001"
+"PTBH2556"
 ]
 ],
-"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Marche-pieds égratignés; Pare-choc avant égratigné et tordu; Pare-choc arrière égratigné; Collants endommagés à plusieurs endroits; Siège déchiré; Ski gauche endommagé; Ice-scratcher endommagé; Panneaux avant gauche et droit endommagés; Filet anti-poussiere endommagé; Bouton sur le guidon endommagé. Problèmes mécaniques : Chenille craqué et palettes endommagées. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : ENTRETIEN. Dommages extérieurs : Aile arrière égratignée; Réservoir d’essence égratigné. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Chenille endommagée",
-"neg"
-],
-[
-"Témoin moteur allumé",
-"neg"
+"Aucun problème mécanique noté à l'inspection",
+"pos"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7742",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7772",
 "fmode": "pct",
 "frais": null,
 "carfax": "",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/12882",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13257",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/5a0/6b1c035a0876d425643139.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/60e/6b1c0360e2808383685321.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/66c/6b1c0366cae7f606912507.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/6c1/6b1c036c155c9312540828.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/79e/6b1c0379e388f165173929.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/7ff/6b1c037ff1bae812495792.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/8e1/6b1c038e1f5aa373780976.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/912/6b1c0391263e6268868597.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/95d/6b1c0395d0b70442410083.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/a40/6b1c03a402006168680915.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/5a0/6b1c035a0876d425643139.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/60e/6b1c0360e2808383685321.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/66c/6b1c0366cae7f606912507.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/6c1/6b1c036c155c9312540828.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/79e/6b1c0379e388f165173929.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/7ff/6b1c037ff1bae812495792.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/8e1/6b1c038e1f5aa373780976.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/912/6b1c0391263e6268868597.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/95d/6b1c0395d0b70442410083.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/c03/a40/6b1c03a402006168680915.jpg"
 ],
-"vignette": "vignettes/paquette-7742-60d7e0eb39.jpg"
+"vignette": "vignettes/paquette-7772-f55ab1b4f4.jpg"
 },
 {
-"id": "paquette-7754",
+"id": "paquette-7753",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -3483,28 +3512,28 @@
 "block": false
 },
 "ordre": 71,
-"titre": "2018 JEEP CHEROKEE ALTITUDE",
+"titre": "2018 KIA FORTE",
 "annee": 2018,
-"marque": "Jeep",
-"modele": "Cherokee Altitude",
+"marque": "KIA",
+"modele": "Forte",
 "type": "Auto / camionnette",
-"vin": "1C4PJMAXXJD585565",
-"km": 233362,
-"prix": 1200.0,
-"mises": 8,
+"vin": "3KPFL4A81JE230104",
+"km": 68689,
+"prix": 2500.0,
+"mises": 17,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1300.0,
+"miseMin": 2600.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
-"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
-"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
-"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"lieu": "Mirabel (AutoStudio72)",
+"adresse": "AutoStudio72 : 14460, rue Joseph-Marc-Vermette, Mirabel",
+"lieuCarte": "14460, rue Joseph-Marc-Vermette, Mirabel, QC",
 "details": [
 [
 "Moteur",
-"Moteur V6 (3.2 L · 6 cyl)"
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
 ],
 [
 "Carburant",
@@ -3516,11 +3545,7 @@
 ],
 [
 "Traction",
-"Quatre roues motrices"
-],
-[
-"Portes",
-"5"
+"Traction avant"
 ],
 [
 "Couleur",
@@ -3528,15 +3553,15 @@
 ],
 [
 "Roues",
-"Jantes OEM"
+"OEM"
 ],
 [
 "Pneus",
-"avant 3/32 po, arrière 0/32 po"
+"avant 8/32 po, arrière 7/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth…"
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Vitres électriques…"
 ],
 [
 "Mise de départ",
@@ -3548,66 +3573,47 @@
 ],
 [
 "No de stock",
-"JD585565"
+"230104"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Valise rouillée; Jantes égratignées; Lumière arrière gauche brisée; Peinture des rails de toit endommagée; Fausse aile endommagée; Pare-choc arrière endommagé; Capot égratigné; Aile avant droite égratignée; Pare-choc avant égratigné; Pare-brise craqué; Miroir coté droit égratigné. Dommages intérieurs : Voûte tachée; Accoudoir endommagé; Levier de vitesse usé; Coffre à gant égratigné; Volant égratigné; Panneau de porte égratigné; Sièges tachés; Console centrale égratignée; Plastiques de la valise égratignés; Caoutchouc de porte endommagé. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
+"description": "Dommages extérieurs : Pare-choc avant grafigné; Aile arrière droite endommagée; Porte arrière droite endommagée; Bas caisse côté droit endommagé. Dommages intérieurs : Jantes origine dans le vehicule. Vendu tel quel, sans garantie.",
 "raison": "",
-"drapeaux": [
-[
-"Pneus finis (0/32 po)",
-"neg"
-],
-[
-"Pare-brise fissuré",
-"info"
-],
-[
-"Freins à vérifier",
-"info"
-]
-],
+"drapeaux": [],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7754",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7753",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=GzJtkz/RDhmEuhtBNVDtij5BrODlYvw6",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13203",
+"carfax": "https://vhr.carfax.ca/fr/?id=QNo9OifzXd98/uPmtbaUDuP/7LNat24g",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13198",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9a8/6b10559a8c6fb855227277.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9f2/6b10559f2a2f8085605464.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/a6d/6b1055a6dbaee131216865.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/add/6b1055add37eb349596946.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/b4e/6b1055b4e0ddb701221242.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/c69/6b1055c696959271843900.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/d23/6b1055d233041387694305.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/dce/6b1055dce4d59996780713.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/e0c/6b1055e0c5b0c248950336.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/ece/6b1055ece6d5a453509014.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f08/6b1055f08ffbb867744342.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f49/6b1055f499a88578935534.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/074/6b1056074bcb5137381171.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/0c1/6b10560c1e589569157385.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/2ad/6b10562ada4ac360267499.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/499/6b103349927b0961941587.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/476/6b1033476fdbb957374237.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/49c/6b103349cb22c750369745.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4cd/6b10334cd2760924862495.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4bb/6b10334bbafb1462516800.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/70d/6b103370def53325725931.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/719/6b1033719a77a794490561.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/744/6b10337445c69428952739.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/74e/6b103374e6b42610901691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/773/6b103377302e7032522994.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/782/6b10337822f82568391987.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/034/04a/6b103404a4222134454135.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9a8/6b10559a8c6fb855227277.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9f2/6b10559f2a2f8085605464.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/a6d/6b1055a6dbaee131216865.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/add/6b1055add37eb349596946.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/b4e/6b1055b4e0ddb701221242.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/c69/6b1055c696959271843900.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/d23/6b1055d233041387694305.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/dce/6b1055dce4d59996780713.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/e0c/6b1055e0c5b0c248950336.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/ece/6b1055ece6d5a453509014.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f08/6b1055f08ffbb867744342.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f49/6b1055f499a88578935534.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/074/6b1056074bcb5137381171.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/0c1/6b10560c1e589569157385.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/2ad/6b10562ada4ac360267499.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/499/6b103349927b0961941587.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/476/6b1033476fdbb957374237.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/49c/6b103349cb22c750369745.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4cd/6b10334cd2760924862495.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/4bb/6b10334bbafb1462516800.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/70d/6b103370def53325725931.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/719/6b1033719a77a794490561.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/744/6b10337445c69428952739.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/74e/6b103374e6b42610901691.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/773/6b103377302e7032522994.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/033/782/6b10337822f82568391987.jpeg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/034/04a/6b103404a4222134454135.jpg"
 ],
-"vignette": "vignettes/paquette-7754-db4174b28f.jpg"
+"vignette": "vignettes/paquette-7753-cb95e42b95.jpg"
 },
 {
 "id": "paquette-7757",
@@ -3881,7 +3887,7 @@
 "vignette": "vignettes/paquette-7767-a294333987.jpg"
 },
 {
-"id": "paquette-7743",
+"id": "paquette-7777",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -3894,19 +3900,19 @@
 "block": false
 },
 "ordre": 74,
-"titre": "2021 SKI-DOO RENEGADE XRS",
-"annee": 2021,
-"marque": "Ski-Doo",
-"modele": "RENEGADE XRS",
-"type": "Motoneige",
-"vin": "2BPSULMR9MV000010",
-"km": 8728,
-"prix": 1800.0,
-"mises": 4,
+"titre": "2023 SEADOO GTI SE",
+"annee": 2023,
+"marque": "Seadoo",
+"modele": "GTI SE",
+"type": "Auto / camionnette",
+"vin": "",
+"km": null,
+"prix": null,
+"mises": 0,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1900.0,
+"miseMin": 500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -3915,7 +3921,7 @@
 "details": [
 [
 "Moteur",
-"850 cc"
+"170"
 ],
 [
 "Carburant",
@@ -3930,8 +3936,12 @@
 "Traction arrière"
 ],
 [
+"Couleur",
+"Gris foncé, intérieur rouge"
+],
+[
 "Équipements",
-"Volant chauffant"
+"Intérieur cuir, Bluetooth"
 ],
 [
 "Mise de départ",
@@ -3943,23 +3953,15 @@
 ],
 [
 "No de stock",
-"MV000010"
+"89E323"
 ]
 ],
-"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Pare-brise manquant; Marche-pieds égratignés; Pare-choc arrière égratigné; Skis endommagés; Pare-choc avant égratigné; Tunnel égratigné. Problèmes mécaniques : Pas au moment de l’inspection; Statut SAAQ : rancart. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Coque égratignée a plusieurs endroits; Coins arrière égratignés; Collants endommagés; Capot égratigné; Miroir coté droit égratigné; Poignée endommagée; Faume arrière endommagé; Pare-chocs de coté égratignés et endommagés; Pare-chocs avant égratigné. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Statut SAAQ « au rancart » : vérification mécanique obligatoire avant de l'immatriculer",
-"neg"
-],
-[
-"Pare-brise manquant",
+"Batterie à remplacer",
 "info"
-],
-[
-"Aucun problème mécanique noté à l'inspection",
-"pos"
 ],
 [
 "Aucun témoin allumé",
@@ -3967,37 +3969,37 @@
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7743",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7777",
 "fmode": "pct",
 "frais": null,
 "carfax": "",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13090",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13267",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/c46/6b2032c460314006181819.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/c97/6b2032c97c0c4164674155.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/cf7/6b2032cf72792691565582.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/d64/6b2032d64f53b678457866.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/de4/6b2032de4aca8716076245.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/e8a/6b2032e8a6735102502186.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/ec7/6b2032ec7d96d397011335.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/f2b/6b2032f2b791c014164443.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/f4a/6b2032f4a9478804072330.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/c46/6b2032c460314006181819.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/c97/6b2032c97c0c4164674155.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/cf7/6b2032cf72792691565582.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/d64/6b2032d64f53b678457866.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/de4/6b2032de4aca8716076245.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/e8a/6b2032e8a6735102502186.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/ec7/6b2032ec7d96d397011335.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/f2b/6b2032f2b791c014164443.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/032/f4a/6b2032f4a9478804072330.jpg"
 ],
-"vignette": "vignettes/paquette-7743-e5d449493b.jpg"
+"vignette": "vignettes/paquette-7777-319c4975ab.jpg"
 },
 {
-"id": "paquette-7770",
+"id": "paquette-7754",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -4010,19 +4012,19 @@
 "block": false
 },
 "ordre": 81,
-"titre": "2018 FORD FUSION ENERGI SE",
+"titre": "2018 JEEP CHEROKEE ALTITUDE",
 "annee": 2018,
-"marque": "Ford",
-"modele": "Fusion Energi SE",
+"marque": "Jeep",
+"modele": "Cherokee Altitude",
 "type": "Auto / camionnette",
-"vin": "3FA6P0PU8JR275380",
-"km": 127008,
-"prix": 1700.0,
-"mises": 9,
+"vin": "1C4PJMAXXJD585565",
+"km": 233362,
+"prix": 1200.0,
+"mises": 8,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1800.0,
+"miseMin": 1300.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -4031,11 +4033,11 @@
 "details": [
 [
 "Moteur",
-"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+"Moteur V6 (3.2 L · 6 cyl)"
 ],
 [
 "Carburant",
-"Hybride"
+"Essence"
 ],
 [
 "Transmission",
@@ -4043,15 +4045,15 @@
 ],
 [
 "Traction",
-"Traction avant"
+"Quatre roues motrices"
 ],
 [
 "Portes",
-"4"
+"5"
 ],
 [
 "Couleur",
-"Argent, intérieur noir"
+"Bleu, intérieur noir"
 ],
 [
 "Roues",
@@ -4059,11 +4061,11 @@
 ],
 [
 "Pneus",
-"avant 2/32 po, arrière 1/32 po"
+"avant 3/32 po, arrière 0/32 po"
 ],
 [
 "Équipements",
-"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+"Climatisation, Verouillage électrique, Mirroirs électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé, Rétroviseurs chauffants, Vitres électriques, Caméra de recul, Bluetooth…"
 ],
 [
 "Mise de départ",
@@ -4075,64 +4077,66 @@
 ],
 [
 "No de stock",
-"JR275380"
+"JD585565"
 ]
 ],
-"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Jantes égratignées; Pare-choc arrière endommagé; Aile arrière gauche endommagée; Pare-choc avant égratigné; Porte avant gauche bossée; Porte arrière droite endommagée; Aile arrière droite endommagée. Dommages intérieurs : Sièges avant craquelés; Pellicule de vitre teintée arrière endommagée; Plastique de la valise égratigné; Fil de charge semble endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Valise rouillée; Jantes égratignées; Lumière arrière gauche brisée; Peinture des rails de toit endommagée; Fausse aile endommagée; Pare-choc arrière endommagé; Capot égratigné; Aile avant droite égratignée; Pare-choc avant égratigné; Pare-brise craqué; Miroir coté droit égratigné. Dommages intérieurs : Voûte tachée; Accoudoir endommagé; Levier de vitesse usé; Coffre à gant égratigné; Volant égratigné; Panneau de porte égratigné; Sièges tachés; Console centrale égratignée; Plastiques de la valise égratignés; Caoutchouc de porte endommagé. Problèmes mécaniques : Bruit frein. Vendu tel quel, sans garantie.",
 "raison": "",
 "drapeaux": [
 [
-"Pneus finis (1/32 po)",
+"Pneus finis (0/32 po)",
 "neg"
 ],
 [
-"Aucun problème mécanique noté à l'inspection",
-"pos"
+"Pare-brise fissuré",
+"info"
+],
+[
+"Freins à vérifier",
+"info"
 ]
 ],
 "fixes": [],
-"url": "https://www.encanpaquette.com/fr/auctions/details/7770",
+"url": "https://www.encanpaquette.com/fr/auctions/details/7754",
 "fmode": "pct",
 "frais": null,
-"carfax": "https://vhr.carfax.ca/fr/?id=UC6teyvNCdtZ2jKcWya6hnvFl3jtBxFQ",
-"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13236",
+"carfax": "https://vhr.carfax.ca/fr/?id=GzJtkz/RDhmEuhtBNVDtij5BrODlYvw6",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13203",
 "photos": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/c7d/6b1870c7dec24244175942.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/cb6/6b1870cb61c5c123931982.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/d98/6b1870d9840a5351552164.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/dfe/6b1870dfe72c2149556922.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/e4f/6b1870e4f313e049674639.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f18/6b1870f18055b676633049.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f5e/6b1870f5e5795943120840.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/ffd/6b1870ffd2f5b178408216.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/107/6b187110716d5354882415.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1b1/6b18711b1d008493664804.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1dd/6b18711dd8c35543015698.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/219/6b18712190b1d801264157.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/2ea/6b18712ea45ad865843353.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/30b/6b187130bcca0492115937.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/408/6b18714083522227076873.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/872/c95/6b1872c954387249843566.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9a8/6b10559a8c6fb855227277.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9f2/6b10559f2a2f8085605464.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/a6d/6b1055a6dbaee131216865.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/add/6b1055add37eb349596946.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/b4e/6b1055b4e0ddb701221242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/c69/6b1055c696959271843900.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/d23/6b1055d233041387694305.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/dce/6b1055dce4d59996780713.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/e0c/6b1055e0c5b0c248950336.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/ece/6b1055ece6d5a453509014.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f08/6b1055f08ffbb867744342.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f49/6b1055f499a88578935534.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/074/6b1056074bcb5137381171.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/0c1/6b10560c1e589569157385.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/2ad/6b10562ada4ac360267499.jpg"
 ],
 "photosSource": [
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/c7d/6b1870c7dec24244175942.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/cb6/6b1870cb61c5c123931982.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/d98/6b1870d9840a5351552164.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/dfe/6b1870dfe72c2149556922.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/e4f/6b1870e4f313e049674639.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f18/6b1870f18055b676633049.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f5e/6b1870f5e5795943120840.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/ffd/6b1870ffd2f5b178408216.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/107/6b187110716d5354882415.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1b1/6b18711b1d008493664804.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1dd/6b18711dd8c35543015698.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/219/6b18712190b1d801264157.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/2ea/6b18712ea45ad865843353.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/30b/6b187130bcca0492115937.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/408/6b18714083522227076873.jpg",
-"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/872/c95/6b1872c954387249843566.jpg"
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9a8/6b10559a8c6fb855227277.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/9f2/6b10559f2a2f8085605464.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/a6d/6b1055a6dbaee131216865.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/add/6b1055add37eb349596946.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/b4e/6b1055b4e0ddb701221242.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/c69/6b1055c696959271843900.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/d23/6b1055d233041387694305.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/dce/6b1055dce4d59996780713.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/e0c/6b1055e0c5b0c248950336.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/ece/6b1055ece6d5a453509014.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f08/6b1055f08ffbb867744342.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/055/f49/6b1055f499a88578935534.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/074/6b1056074bcb5137381171.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/0c1/6b10560c1e589569157385.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/056/2ad/6b10562ada4ac360267499.jpg"
 ],
-"vignette": "vignettes/paquette-7770-1780f28bff.jpg"
+"vignette": "vignettes/paquette-7754-db4174b28f.jpg"
 },
 {
 "id": "paquette-7764",
@@ -4277,12 +4281,12 @@
 "type": "Auto / camionnette",
 "vin": "3VWSX7BU4SM089971",
 "km": 53032,
-"prix": 1100.0,
-"mises": 7,
+"prix": 5200.0,
+"mises": 32,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1200.0,
+"miseMin": 5300.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -4376,7 +4380,113 @@
 "vignette": "vignettes/paquette-7768-88ab3761b8.jpg"
 },
 {
-"id": "paquette-7755",
+"id": "paquette-7742",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 8,
+"block": false
+},
+"ordre": 84,
+"titre": "2020 SKI-DOO SUMMIT 154",
+"annee": 2020,
+"marque": "Ski-Doo",
+"modele": "SUMMIT 154",
+"type": "Motoneige",
+"vin": "2BPSCELG1LV000001",
+"km": 3367,
+"prix": 700.0,
+"mises": 3,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 800.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Bleu"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 8e dans la file"
+],
+[
+"No de stock",
+"LV000001"
+]
+],
+"description": "Témoins au tableau de bord : CHECK ENGINE. Dommages extérieurs : Marche-pieds égratignés; Pare-choc avant égratigné et tordu; Pare-choc arrière égratigné; Collants endommagés à plusieurs endroits; Siège déchiré; Ski gauche endommagé; Ice-scratcher endommagé; Panneaux avant gauche et droit endommagés; Filet anti-poussiere endommagé; Bouton sur le guidon endommagé. Problèmes mécaniques : Chenille craqué et palettes endommagées. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Chenille endommagée",
+"neg"
+],
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7742",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/12882",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d24/6aba72d24e126654960472.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/d91/6aba72d9160a6370901164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/df3/6aba72df33a20861707363.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a72/ed1/6aba72ed171e0027714970.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a73/2af/6aba732af13bb375582263.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ab/a75/edd/6aba75edd8a58036334760.jpg"
+],
+"vignette": "vignettes/paquette-7742-60d7e0eb39.jpg"
+},
+{
+"id": "paquette-7770",
 "encan": "Encan Paquette",
 "evId": "paquette-43",
 "evenement": "Encan simultané",
@@ -4389,6 +4499,260 @@
 "block": false
 },
 "ordre": 91,
+"titre": "2018 FORD FUSION ENERGI SE",
+"annee": 2018,
+"marque": "Ford",
+"modele": "Fusion Energi SE",
+"type": "Auto / camionnette",
+"vin": "3FA6P0PU8JR275380",
+"km": 127008,
+"prix": 1900.0,
+"mises": 11,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 2000.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"Moteur à 4 cylindres (2.0 L · 4 cyl)"
+],
+[
+"Carburant",
+"Hybride"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Portes",
+"4"
+],
+[
+"Couleur",
+"Argent, intérieur noir"
+],
+[
+"Roues",
+"Jantes OEM"
+],
+[
+"Pneus",
+"avant 2/32 po, arrière 1/32 po"
+],
+[
+"Équipements",
+"Climatisation, Climatiseur avec réglages à deux zones, Verouillage électrique, Mirroirs électriques, Sièges électriques, Commandes de la radio au volant, Régulateur de vitesse, Système d'entrée sans clé…"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 1 (bleue), 9e dans la file"
+],
+[
+"No de stock",
+"JR275380"
+]
+],
+"description": "Témoins au tableau de bord : TPMS. Dommages extérieurs : Jantes égratignées; Pare-choc arrière endommagé; Aile arrière gauche endommagée; Pare-choc avant égratigné; Porte avant gauche bossée; Porte arrière droite endommagée; Aile arrière droite endommagée. Dommages intérieurs : Sièges avant craquelés; Pellicule de vitre teintée arrière endommagée; Plastique de la valise égratigné; Fil de charge semble endommagé. Problèmes mécaniques : Pas au moment de l’inspection. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Pneus finis (1/32 po)",
+"neg"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7770",
+"fmode": "pct",
+"frais": null,
+"carfax": "https://vhr.carfax.ca/fr/?id=UC6teyvNCdtZ2jKcWya6hnvFl3jtBxFQ",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13236",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/c7d/6b1870c7dec24244175942.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/cb6/6b1870cb61c5c123931982.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/d98/6b1870d9840a5351552164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/dfe/6b1870dfe72c2149556922.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/e4f/6b1870e4f313e049674639.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f18/6b1870f18055b676633049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f5e/6b1870f5e5795943120840.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/ffd/6b1870ffd2f5b178408216.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/107/6b187110716d5354882415.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1b1/6b18711b1d008493664804.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1dd/6b18711dd8c35543015698.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/219/6b18712190b1d801264157.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/2ea/6b18712ea45ad865843353.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/30b/6b187130bcca0492115937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/408/6b18714083522227076873.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/872/c95/6b1872c954387249843566.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/c7d/6b1870c7dec24244175942.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/cb6/6b1870cb61c5c123931982.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/d98/6b1870d9840a5351552164.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/dfe/6b1870dfe72c2149556922.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/e4f/6b1870e4f313e049674639.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f18/6b1870f18055b676633049.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/f5e/6b1870f5e5795943120840.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/870/ffd/6b1870ffd2f5b178408216.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/107/6b187110716d5354882415.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1b1/6b18711b1d008493664804.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/1dd/6b18711dd8c35543015698.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/219/6b18712190b1d801264157.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/2ea/6b18712ea45ad865843353.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/30b/6b187130bcca0492115937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/871/408/6b18714083522227076873.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/872/c95/6b1872c954387249843566.jpg"
+],
+"vignette": "vignettes/paquette-7770-1780f28bff.jpg"
+},
+{
+"id": "paquette-7743",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 9,
+"block": false
+},
+"ordre": 94,
+"titre": "2021 SKI-DOO RENEGADE XRS",
+"annee": 2021,
+"marque": "Ski-Doo",
+"modele": "RENEGADE XRS",
+"type": "Motoneige",
+"vin": "2BPSULMR9MV000010",
+"km": 8728,
+"prix": 1800.0,
+"mises": 4,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 1900.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"850 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 9e dans la file"
+],
+[
+"No de stock",
+"MV000010"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Pare-brise manquant; Marche-pieds égratignés; Pare-choc arrière égratigné; Skis endommagés; Pare-choc avant égratigné; Tunnel égratigné. Problèmes mécaniques : Pas au moment de l’inspection; Statut SAAQ : rancart. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Statut SAAQ « au rancart » : vérification mécanique obligatoire avant de l'immatriculer",
+"neg"
+],
+[
+"Pare-brise manquant",
+"info"
+],
+[
+"Aucun problème mécanique noté à l'inspection",
+"pos"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7743",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13090",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/a44/6aee48a44173c555607408.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/aa7/6aee48aa730c3577752451.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b07/6aee48b071809004752798.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/b73/6aee48b73423f713809530.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/be4/6aee48be4253f853802921.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e41/6aee48e410334071057290.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/e83/6aee48e8360e5857215864.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/eae/6aee48eae018d948768013.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6ae/e48/f45/6aee48f459440603583647.jpg"
+],
+"vignette": "vignettes/paquette-7743-e5d449493b.jpg"
+},
+{
+"id": "paquette-7755",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 1,
+"nom": "Voie 1",
+"couleur": "bleue",
+"pos": 10,
+"block": false
+},
+"ordre": 101,
 "titre": "2019 HONDA PASSPORT TOURING",
 "annee": 2019,
 "marque": "Honda",
@@ -4450,7 +4814,7 @@
 ],
 [
 "Voie",
-"Voie 1 (bleue), 9e dans la file"
+"Voie 1 (bleue), 10e dans la file"
 ],
 [
 "No de stock",
@@ -4518,6 +4882,120 @@
 "https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b1/9ab/718/6b19ab7181e67013815292.jpg"
 ],
 "vignette": "vignettes/paquette-7755-6af2591df6.jpg"
+},
+{
+"id": "paquette-7776",
+"encan": "Encan Paquette",
+"evId": "paquette-43",
+"evenement": "Encan simultané",
+"lot": "",
+"voie": {
+"n": 4,
+"nom": "Voie 4",
+"couleur": "rouge",
+"pos": 10,
+"block": false
+},
+"ordre": 104,
+"titre": "2023 SKI-DOO RENEGADE XRS",
+"annee": 2023,
+"marque": "Ski-Doo",
+"modele": "RENEGADE XRS",
+"type": "Motoneige",
+"vin": "2BPSDBPN8PV000023",
+"km": 1441,
+"prix": null,
+"mises": 0,
+"reserve": "",
+"miseDepart": 500.0,
+"increment": 100.0,
+"miseMin": 500.0,
+"finISO": "2026-12-21T14:00:00-05:00",
+"finApres": true,
+"lieu": "Saint-Eustache (Recreatif Rive-Nord)",
+"adresse": "Recreatif Rive-Nord : 885, boul. Arthur-Sauvé, Saint-Eustache",
+"lieuCarte": "885, boul. Arthur-Sauvé, Saint-Eustache, QC",
+"details": [
+[
+"Moteur",
+"900 cc"
+],
+[
+"Carburant",
+"Essence"
+],
+[
+"Transmission",
+"Automatique"
+],
+[
+"Traction",
+"Traction arrière"
+],
+[
+"Couleur",
+"Gris foncé"
+],
+[
+"Équipements",
+"Volant chauffant"
+],
+[
+"Mise de départ",
+"500 $, paliers de 100 $"
+],
+[
+"Voie",
+"Voie 4 (rouge), 10e dans la file"
+],
+[
+"No de stock",
+"PV000023"
+]
+],
+"description": "Témoins au tableau de bord : aucun. Dommages extérieurs : Panneau coté droit égratigné; Plastiques arrière égratigné; Garde-boue égratigné; Pare-choc arrière égratigné; Ski gauche égratigné. Problèmes mécaniques : Batterie à changer. Vendu tel quel, sans garantie.",
+"raison": "",
+"drapeaux": [
+[
+"Batterie à remplacer",
+"info"
+],
+[
+"Aucun témoin allumé",
+"pos"
+]
+],
+"fixes": [],
+"url": "https://www.encanpaquette.com/fr/auctions/details/7776",
+"fmode": "pct",
+"frais": null,
+"carfax": "",
+"ficheVehicule": "https://www.encanpaquette.com/vehicle-sheet/13276",
+"photos": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/0fd/6b21ab0fd52d5088726816.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/162/6b21ab1623062448990937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/1bd/6b21ab1bd1cf5859263139.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/22d/6b21ab22d2517417238479.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/b99/6b21a6b99eee3680328209.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/bf8/6b21a6bf8570a125640410.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/c22/6b21a6c227ad3985594159.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/c80/6b21a6c80b49a464508865.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/cb2/6b21a6cb251f5466022867.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/d27/6b21a6d275a6a970179975.jpg"
+],
+"photosSource": [
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/0fd/6b21ab0fd52d5088726816.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/162/6b21ab1623062448990937.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/1bd/6b21ab1bd1cf5859263139.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1ab/22d/6b21ab22d2517417238479.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/b99/6b21a6b99eee3680328209.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/bf8/6b21a6bf8570a125640410.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/c22/6b21a6c227ad3985594159.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/c80/6b21a6c80b49a464508865.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/cb2/6b21a6cb251f5466022867.jpg",
+"https://nerdauto-dealer-encanpaquette-prod-media.s3.us-east-1.amazonaws.com/uploads/public/6b2/1a6/d27/6b21a6d275a6a970179975.jpg"
+],
+"vignette": "vignettes/paquette-7776-d2886821e5.jpg"
 },
 {
 "id": "gcs-781066",
@@ -4763,11 +5241,11 @@
 "type": "Auto / camionnette",
 "vin": "JK1AFBB16PB503688",
 "km": null,
-"prix": 118.0,
+"prix": 130.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 121.0,
+"miseMin": 133.0,
 "increment": 3.0,
 "reserve": "",
 "finISO": "2027-01-05T09:31:00-05:00",
