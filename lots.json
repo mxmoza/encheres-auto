@@ -1,8 +1,29 @@
 {
-"maj": "2026-12-18T09:53-05:00",
+"maj": "2026-12-18T11:43-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du vendredi 18 décembre, 9 h 53"
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du vendredi 18 décembre, 9 h 53"
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du vendredi 18 décembre, 9 h 53"
+},
 {
 "id": "paquette-43",
 "maison": "Encan Paquette",
@@ -22,7 +43,8 @@
 "actif": true,
 "finISO": "2026-12-21T08:06:00-05:00",
 "lots": 14,
-"vehicules": 14
+"vehicules": 14,
+"detail": "Site injoignable à la dernière vérification : données du vendredi 18 décembre, 9 h 53"
 },
 {
 "id": "valade-sabot",
@@ -39,24 +61,6 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
-"actif": false
-},
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
@@ -251,7 +255,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/680144-1986132.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/680144-1986133.jpg"
 ],
-"vignette": "vignettes/gcs-783731-a790ab5fed.jpg",
 "vues": [
 "vues/a790ab5fedaa74f0.jpg",
 "vues/adbc3f9da36970b6.jpg",
@@ -313,7 +316,8 @@
 "vues/488987765454ac5b.jpg",
 "vues/a3f7f572692a781d.jpg",
 "vues/42fcdf7b12ac310c.jpg"
-]
+],
+"vignette": "vignettes/gcs-783731-a790ab5fed.jpg"
 },
 {
 "id": "gcs-782747",
@@ -396,7 +400,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/682498-1994414.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/682498-1994415.jpg"
 ],
-"vignette": "vignettes/gcs-782747-bec5408fb4.jpg",
 "vues": [
 "vues/bec5408fb414e7ce.jpg",
 "vues/13203967774dc10d.jpg",
@@ -418,7 +421,8 @@
 "vues/0e7b590f836ba72a.jpg",
 "vues/f8bba91e9d705e21.jpg",
 "vues/fe8c088b53cb81da.jpg"
-]
+],
+"vignette": "vignettes/gcs-782747-bec5408fb4.jpg"
 },
 {
 "id": "gcs-782522",
@@ -499,7 +503,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/678696-1966630.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/678696-1966631.jpg"
 ],
-"vignette": "vignettes/gcs-782522-9c8604243d.jpg",
 "vues": [
 "vues/9c8604243d969aa0.jpg",
 "vues/dd0e8680d81cd052.jpg",
@@ -512,7 +515,8 @@
 "vues/139584f9cead45ec.jpg",
 "vues/bc19d297c4c95a6e.jpg",
 "vues/3888f72eb8d4c59c.jpg"
-]
+],
+"vignette": "vignettes/gcs-782522-9c8604243d.jpg"
 },
 {
 "id": "paquette-7750",
@@ -673,12 +677,12 @@
 "type": "Auto / camionnette",
 "vin": "WDD3F4HB1KJ069808",
 "km": 86531,
-"prix": 6300.0,
-"mises": 38,
+"prix": 6400.0,
+"mises": 39,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 6400.0,
+"miseMin": 6500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": false,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1081,12 +1085,12 @@
 "type": "Auto / camionnette",
 "vin": "1C4PJLDS1GW290538",
 "km": 162580,
-"prix": 1000.0,
-"mises": 6,
+"prix": 1600.0,
+"mises": 8,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1100.0,
+"miseMin": 1700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -1611,12 +1615,12 @@
 "type": "Auto / camionnette",
 "vin": "2C4RDGBG9HR687320",
 "km": 173845,
-"prix": 1200.0,
-"mises": 8,
+"prix": 1300.0,
+"mises": 9,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1300.0,
+"miseMin": 1400.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2163,12 +2167,12 @@
 "type": "Auto / camionnette",
 "vin": "2GKFLTE30H6102816",
 "km": 170234,
-"prix": 500.0,
-"mises": 1,
+"prix": 1000.0,
+"mises": 2,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 600.0,
+"miseMin": 1100.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2294,12 +2298,12 @@
 "type": "Auto / camionnette",
 "vin": "3N1CE2CP2KL356817",
 "km": 142157,
-"prix": 900.0,
-"mises": 5,
+"prix": 2200.0,
+"mises": 18,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1000.0,
+"miseMin": 2300.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -2424,12 +2428,12 @@
 "type": "Auto / camionnette",
 "vin": "3C6UR5JL2NG277420",
 "km": 165959,
-"prix": 12500.0,
-"mises": 81,
+"prix": 19900.0,
+"mises": 151,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 12600.0,
+"miseMin": 20000.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2577,12 +2581,12 @@
 "type": "Auto / camionnette",
 "vin": "JS1GT7DB8L7100928",
 "km": 32208,
-"prix": 2100.0,
-"mises": 17,
+"prix": 3200.0,
+"mises": 26,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2200.0,
+"miseMin": 3300.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -2719,12 +2723,12 @@
 "type": "Auto / camionnette",
 "vin": "1FMCU9GD5HUA00784",
 "km": 153944,
-"prix": 600.0,
-"mises": 2,
+"prix": 1100.0,
+"mises": 3,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 700.0,
+"miseMin": 1200.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3295,12 +3299,12 @@
 "type": "Auto / camionnette",
 "vin": "JM3KFBCMXJ0462530",
 "km": 116588,
-"prix": 2700.0,
-"mises": 15,
+"prix": 2800.0,
+"mises": 16,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2800.0,
+"miseMin": 2900.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3430,12 +3434,12 @@
 "type": "Auto / camionnette",
 "vin": "4T1G11AK0LU977441",
 "km": 188099,
-"prix": 6600.0,
-"mises": 42,
+"prix": 6700.0,
+"mises": 43,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 6700.0,
+"miseMin": 6800.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3559,12 +3563,12 @@
 "type": "Auto / camionnette",
 "vin": "JN8BT3DD0NW275908",
 "km": 99228,
-"prix": 1500.0,
-"mises": 7,
+"prix": 1600.0,
+"mises": 8,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1600.0,
+"miseMin": 1700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3826,12 +3830,12 @@
 "type": "Auto / camionnette",
 "vin": "5GAEVBKWXJJ269964",
 "km": 129810,
-"prix": 1600.0,
-"mises": 8,
+"prix": 1700.0,
+"mises": 9,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1700.0,
+"miseMin": 1800.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -3970,12 +3974,12 @@
 "type": "Auto / camionnette",
 "vin": "2HGFC2F51LH014412",
 "km": 167861,
-"prix": 5700.0,
-"mises": 30,
+"prix": 6500.0,
+"mises": 38,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 5800.0,
+"miseMin": 6600.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -4499,12 +4503,12 @@
 "type": "Auto / camionnette",
 "vin": "WBXJG9C0XL5P57692",
 "km": 82890,
-"prix": 2000.0,
-"mises": 12,
+"prix": 2100.0,
+"mises": 13,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2100.0,
+"miseMin": 2200.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -4905,12 +4909,12 @@
 "type": "Auto / camionnette",
 "vin": "1C4PJMAXXJD585565",
 "km": 233362,
-"prix": 1300.0,
-"mises": 9,
+"prix": 1400.0,
+"mises": 10,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1400.0,
+"miseMin": 1500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -5062,12 +5066,12 @@
 "type": "Auto / camionnette",
 "vin": "1GNSKMKD6MR398916",
 "km": 168962,
-"prix": 20500.0,
-"mises": 76,
+"prix": 20600.0,
+"mises": 77,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 20600.0,
+"miseMin": 20700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -5338,12 +5342,12 @@
 "type": "Motoneige",
 "vin": "2BPSULMR9MV000010",
 "km": 8728,
-"prix": 2500.0,
-"mises": 5,
+"prix": 3000.0,
+"mises": 6,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 2600.0,
+"miseMin": 3100.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -5916,12 +5920,12 @@
 "type": "Motoneige",
 "vin": "2BPSDBPN8PV000023",
 "km": 1441,
-"prix": 6600.0,
-"mises": 14,
+"prix": 7600.0,
+"mises": 15,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 6700.0,
+"miseMin": 7700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -6631,12 +6635,12 @@
 "type": "Auto / camionnette",
 "vin": "JM1DKFC74M1508432",
 "km": 124585,
-"prix": 800.0,
-"mises": 4,
+"prix": 900.0,
+"mises": 5,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 900.0,
+"miseMin": 1000.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -7015,7 +7019,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/680621-1986579.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/680621-1986556.jpg"
 ],
-"vignette": "vignettes/gcs-781066-dacb69bbd0.jpg",
 "vues": [
 "vues/dacb69bbd01e09ae.jpg",
 "vues/92940b7e80de9081.jpg",
@@ -7053,7 +7056,8 @@
 "vues/4dedf05dd56606a1.jpg",
 "vues/a61014af5aa7788a.jpg",
 "vues/f8f721d7ec24e2dd.jpg"
-]
+],
+"vignette": "vignettes/gcs-781066-dacb69bbd0.jpg"
 },
 {
 "id": "gcs-781273",
@@ -7148,7 +7152,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681102-1984142.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681102-1984143.jpg"
 ],
-"vignette": "vignettes/gcs-781273-20721afe84.jpg",
 "vues": [
 "vues/20721afe84936b23.jpg",
 "vues/ca9083e9de81ca82.jpg",
@@ -7168,7 +7171,8 @@
 "vues/d42405ae0c1f1a41.jpg",
 "vues/5849174450f224ad.jpg",
 "vues/69b429a0edf4cea1.jpg"
-]
+],
+"vignette": "vignettes/gcs-781273-20721afe84.jpg"
 },
 {
 "id": "gcs-782146",
@@ -7306,7 +7310,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681324-1986019.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681324-1986020.jpg"
 ],
-"vignette": "vignettes/gcs-782146-763f7c1d84.jpg",
 "vues": [
 "vues/763f7c1d84eeaa47.jpg",
 "vues/bf28a625e2413ba9.jpg",
@@ -7349,7 +7352,8 @@
 "vues/05e7ed574c4cb7eb.jpg",
 "vues/39b068329e4a3208.jpg",
 "vues/e80039a66e0f844c.jpg"
-]
+],
+"vignette": "vignettes/gcs-782146-763f7c1d84.jpg"
 },
 {
 "id": "gcs-782147",
@@ -7504,7 +7508,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681031-1983830.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681031-1983831.jpg"
 ],
-"vignette": "vignettes/gcs-782147-84e9604c14.jpg",
 "vues": [
 "vues/84e9604c1467e4cd.jpg",
 "vues/384045a1e331a743.jpg",
@@ -7554,7 +7557,8 @@
 "vues/de6aa37e911a2786.jpg",
 "vues/83398b4e0455cc0e.jpg",
 "vues/38c99cf68b1c52ee.jpg"
-]
+],
+"vignette": "vignettes/gcs-782147-84e9604c14.jpg"
 },
 {
 "id": "gcs-782505",
@@ -7699,7 +7703,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681213-1985216.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681213-1985217.jpg"
 ],
-"vignette": "vignettes/gcs-782505-05d2346079.jpg",
 "vues": [
 "vues/05d2346079ee60b1.jpg",
 "vues/b1a76c2d40811b42.jpg",
@@ -7744,7 +7747,8 @@
 "vues/b8dc2d8fa2f18651.jpg",
 "vues/4513dcc330e793d5.jpg",
 "vues/1b595189e04ef25a.jpg"
-]
+],
+"vignette": "vignettes/gcs-782505-05d2346079.jpg"
 },
 {
 "id": "gcs-782513",
@@ -7881,7 +7885,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681210-1984486.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681210-1984487.jpg"
 ],
-"vignette": "vignettes/gcs-782513-c0ad10573a.jpg",
 "vues": [
 "vues/c0ad10573aad1c7a.jpg",
 "vues/99fefac6f0bb02dd.jpg",
@@ -7922,7 +7925,8 @@
 "vues/cf36311109c6d875.jpg",
 "vues/1fee5bb95204890c.jpg",
 "vues/444d65f833dd1e39.jpg"
-]
+],
+"vignette": "vignettes/gcs-782513-c0ad10573a.jpg"
 },
 {
 "id": "gcs-784098",
@@ -8102,7 +8106,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/678136-1972227.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/678136-1972228.jpg"
 ],
-"vignette": "vignettes/gcs-784098-1712356e79.jpg",
 "vues": [
 "vues/1712356e793c9fd6.jpg",
 "vues/8e752d06119e28f6.jpg",
@@ -8162,7 +8165,8 @@
 "vues/86751e37495a6671.jpg",
 "vues/ce831db52f248892.jpg",
 "vues/2f2fae5503475269.jpg"
-]
+],
+"vignette": "vignettes/gcs-784098-1712356e79.jpg"
 },
 {
 "id": "gcs-782678",
@@ -8303,7 +8307,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/677934-1985170.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/677934-1985196.jpg"
 ],
-"vignette": "vignettes/gcs-782678-335671b174.jpg",
 "vues": [
 "vues/335671b1742fcd21.jpg",
 "vues/451d5445597d47ff.jpg",
@@ -8344,7 +8347,8 @@
 "vues/8052c30cead46f8f.jpg",
 "vues/c903427ab810ecc2.jpg",
 "vues/74b174f1b8c9f288.jpg"
-]
+],
+"vignette": "vignettes/gcs-782678-335671b174.jpg"
 },
 {
 "id": "valade-26-2855",
@@ -9364,7 +9368,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/681742-1989001.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/681742-1989002.jpg"
 ],
-"vignette": "vignettes/gcs-782905-a6899598e3.jpg",
 "vues": [
 "vues/a6899598e31aff86.jpg",
 "vues/a49d3fdc49599628.jpg",
@@ -9382,7 +9385,8 @@
 "vues/dca7bfdb6c881d90.jpg",
 "vues/773fadc51db10ac2.jpg",
 "vues/e9fbc79040c3d6d2.jpg"
-]
+],
+"vignette": "vignettes/gcs-782905-a6899598e3.jpg"
 },
 {
 "id": "gcs-783846",
@@ -9479,7 +9483,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/677376-1956063.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/677376-1956064.jpg"
 ],
-"vignette": "vignettes/gcs-783846-24cce92820.jpg",
 "vues": [
 "vues/24cce92820a466df.jpg",
 "vues/ea5799387a1e9929.jpg",
@@ -9500,7 +9503,8 @@
 "vues/8be058d5d916520f.jpg",
 "vues/b6a7de3bc072d559.jpg",
 "vues/65e02c1cab966953.jpg"
-]
+],
+"vignette": "vignettes/gcs-783846-24cce92820.jpg"
 },
 {
 "id": "gcs-783207",
@@ -9613,7 +9617,6 @@
 "https://www.gcsurplus.ca/ic-ci/images/679133-1968997.jpg",
 "https://www.gcsurplus.ca/ic-ci/images/679133-1968998.jpg"
 ],
-"vignette": "vignettes/gcs-783207-9b02107f14.jpg",
 "vues": [
 "vues/9b02107f149caa37.jpg",
 "vues/815e9b1230faeb70.jpg",
@@ -9640,7 +9643,8 @@
 "vues/f9a0f5ad4cb192b4.jpg",
 "vues/d5495b9ce4a19b36.jpg",
 "vues/a5d9451e78ca62a9.jpg"
-]
+],
+"vignette": "vignettes/gcs-783207-9b02107f14.jpg"
 }
 ],
 "auto": "toutes les 2 heures"
