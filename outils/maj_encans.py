@@ -9,7 +9,9 @@ Usage :
     (OUT_DIR/lots.json) sont repris. Avec Pillow, crée aussi une vignette
     légère de la 1re photo de chaque lot dans OUT_DIR/vignettes/ (les photos
     originales pèsent jusqu'à 6 Mo) ; les vignettes déjà faites sont gardées,
-    celles des lots disparus sont effacées. Avec GITHUB_OUTPUT, écrit
+    celles des lots disparus sont effacées. Fait aussi une copie légère
+    (1600 x 1200) de chaque photo dans OUT_DIR/vues/ pour la visionneuse.
+    Avec GITHUB_OUTPUT, écrit
     change=oui|non (les lots ou les encans ont-ils changé ?). MAJ_AUTO : texte
     affiché sur le site, par exemple « toutes les 2 heures ».
   python3 maj_encans.py OUT_DIR [EXISTING_PATHS_FILE]
@@ -38,7 +40,7 @@ format, elle est copiée dans OUT_DIR/paquette.html ("paquette":"a_analyser").
 GCSurplus (Québec seulement) et Valade (véhicules saisis, sur offre) : voir
 sources_plus.py.
 """
-import hashlib, io, json, os, re, sys, html, time, urllib.request
+import hashlib, io, json, os, re, sys, html, threading, time, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources_plus  # noqa: E402  GCSurplus et Valade
@@ -298,6 +300,88 @@ def vignettes(out, lots):
         if f not in keep:
             os.remove(os.path.join(d, f))
     print(f"vignettes : {len(keep)} ({faites} nouvelles)")
+
+
+VUE_MAX = (1600, 1200)   # taille des photos de la visionneuse : nette sur un téléphone ou un écran d'ordi
+VUE_BUDGET_S = 9 * 60    # au-delà, les photos restantes seront faites à la prochaine mise à jour
+
+
+def vues(out, lots):
+    """Copie légère (1600 x 1200, ~200 Ko) de chaque photo, pour la visionneuse (champ « vues »).
+
+    Les photos originales de Paquette font environ 5 Mo (5712 x 4284) : sans copie, chaque photo
+    prend 1 à 2 secondes à s'afficher. vues[i] correspond à photos[i] ; "" = pas encore faite
+    (la page affiche alors l'originale). Les copies déjà faites sont gardées, les autres effacées.
+    """
+    try:
+        from PIL import Image, ImageOps
+    except Exception:
+        for l in lots:
+            l.pop("vues", None)
+        return
+    from concurrent.futures import ThreadPoolExecutor
+    d = os.path.join(out, "vues")
+    os.makedirs(d, exist_ok=True)
+    debut = time.monotonic()
+
+    def nom(u):
+        return hashlib.sha1(u.encode()).hexdigest()[:16] + ".jpg"
+
+    verrous = {}
+
+    def verrou(u):  # au plus 3 téléchargements à la fois par site (6 pour le stockage Amazon)
+        h = urllib.parse.urlsplit(u).hostname or ""
+        if h not in verrous:
+            verrous[h] = threading.Semaphore(6 if h.endswith("amazonaws.com") else 3)
+        return verrous[h]
+
+    def faire(u):
+        path = os.path.join(d, nom(u))
+        if os.path.exists(path):
+            return True
+        if time.monotonic() - debut > VUE_BUDGET_S:
+            return False
+        with verrou(u):
+            data = get(u, binary=True, tries=2)
+        if not data:
+            return False
+        try:
+            im = Image.open(io.BytesIO(data))
+            im.draft("RGB", VUE_MAX)  # décodage JPEG réduit : beaucoup plus rapide
+            im = ImageOps.exif_transpose(im).convert("RGB")
+            im.thumbnail(VUE_MAX)
+            tmp = path + ".tmp"
+            im.save(tmp, "JPEG", quality=74, optimize=True, progressive=True)
+            os.replace(tmp, path)
+            return True
+        except Exception as e:  # noqa
+            print("VUE", u, e, file=sys.stderr)
+            return False
+
+    urls = []
+    for l in lots:
+        for u in l.get("photos") or []:
+            if u.startswith("https://") and u not in urls:
+                urls.append(u)
+    # les premières photos de chaque lot d'abord : ce sont celles qu'on voit en premier
+    urls.sort(key=lambda u: min((l.get("photos") or []).index(u) for l in lots if u in (l.get("photos") or [])))
+    for u in urls:
+        verrou(u)  # créés avant les fils pour éviter une course
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        ok = dict(zip(urls, ex.map(faire, urls)))
+    keep = set()
+    for l in lots:
+        v = [nom(u) if ok.get(u) else "" for u in l.get("photos") or []]
+        keep.update(x for x in v if x)
+        if any(v):
+            l["vues"] = [f"vues/{x}" if x else "" for x in v]
+        else:
+            l.pop("vues", None)
+    for f in os.listdir(d):
+        if f not in keep:
+            os.remove(os.path.join(d, f))
+    manque = sum(1 for u in urls if not ok.get(u))
+    print(f"vues : {len(keep)} photos légères" + (f", {manque} à faire la prochaine fois" if manque else ""))
 
 
 def save_photo(out, lot_id, n, url):
@@ -804,6 +888,7 @@ def main():
     lots.sort(key=lambda l: (l["finISO"] or "9999", l.get("ordre", 0), l["lot"] or ""))
     if LIENS:
         vignettes(out, lots)
+        vues(out, lots)
     data = {"maj": now.isoformat(timespec="minutes"), "codePostal": "H7K 2W6", "paquette": paq["etat"],
             "evenements": events, "lots": lots}
     if os.environ.get("MAJ_AUTO"):

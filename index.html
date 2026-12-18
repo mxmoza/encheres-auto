@@ -770,7 +770,7 @@ const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const plus=k=>ymd(new Date(today().getTime()+k*864e5));
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
 const PHOTO_URL=/^https:\/\/(?:(?:[\w-]+\.)*(?:encanatlasauction\.com|encanpaquette\.com|gcsurplus\.ca|huissiersvalade\.com|speedpixel\.net)|nerdauto-dealer-encanpaquette-[\w-]+\.s3(?:[.-][\w-]+)*\.amazonaws\.com)\/[\w\-.\/%~+]+$/i;
-const safePhoto=p=>/^(?:photos|vignettes)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(p||"")||PHOTO_URL.test(p||"")?p:"";
+const safePhoto=p=>/^(?:photos|vignettes|vues)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(p||"")||PHOTO_URL.test(p||"")?p:"";
 const cover=l=>safePhoto(l&&l.vignette)||safePhoto(((l&&l.photos)||[])[0]);
 const endOf=v=>{const d=parse(v.date);if(!d)return null;const m=/^(\d{1,2}):(\d{2})/.exec(v.heure||"");if(m)d.setHours(+m[1],+m[2]);else d.setHours(23,59);return d.getTime()};
 const lotEnd=l=>{const t=Date.parse(l.finISO||"");return Number.isFinite(t)?t:null};
@@ -1259,20 +1259,30 @@ try{if(history.state&&history.state.ov)history.replaceState(null,"")}catch(e){}
 window.addEventListener("popstate",()=>{if(isOn("filters"))closeFilters();else if(isOn("lb"))closeLb();else if(isOn("ov"))closeForm();else if(isOn("fa"))closeFiche()});
 
 /* ---------- photos ---------- */
+/* photos de la visionneuse : la copie légère faite par le robot (vues/, ~200 Ko) si elle existe, sinon l'originale (jusqu'à 5 Mo) */
+function lbPhotos(l){const v=l.vues||[];return (l.photos||[]).map((p,i)=>{const o=safePhoto(p);return o?{src:safePhoto(v[i])||o,orig:o}:null}).filter(Boolean)}
+const warmed=new Set();
+function warmPhoto(u){if(!u||warmed.has(u))return;warmed.add(u);const im=new Image();im.decoding="async";im.src=u}
+function lbWarm(i){const s=$("lbs").children;for(let j=Math.max(0,i-1);j<=Math.min(s.length-1,i+3);j++){const im=s[j].firstElementChild;if(im&&im.loading!=="eager")im.loading="eager"}}
 function openLb(id){
-  const l=cat.lots.find(x=>x.id===id);if(!l)return;const ph=(l.photos||[]).map(safePhoto).filter(Boolean);if(!ph.length)return;
+  const l=cat.lots.find(x=>x.id===id);if(!l)return;const ph=lbPhotos(l);if(!ph.length)return;
   const was=isOn("lb");if(!was)lbBack=document.activeElement;
   const lab=lotLab(l);$("lbt").textContent=lotName(l)+(lab?" ("+lab+")":"");
   const u=safeUrl(l.url);$("lbl").href=u||"#";$("lbl").hidden=!u;
-  $("lbs").innerHTML=ph.map((p,i)=>`<figure><img src="${esc(p)}" alt="Photo ${i+1} sur ${ph.length}" loading="${i<2?"eager":"lazy"}" decoding="async"></figure>`).join("");
-  lbT=null;$("lb").classList.add("on");if(!was)pushOv("lb");lockSync();$("lbs").scrollLeft=0;lbCount();$("lbx").focus();
+  $("lbs").innerHTML=ph.map((p,i)=>`<figure><img src="${esc(p.src)}"${p.src!==p.orig?` data-orig="${esc(p.orig)}"`:""} alt="Photo ${i+1} sur ${ph.length}" loading="${i<4?"eager":"lazy"}"${i===0?' fetchpriority="high"':""} decoding="async"></figure>`).join("");
+  lbT=null;lbLast=-1;$("lb").classList.add("on");if(!was)pushOv("lb");lockSync();$("lbs").scrollLeft=0;lbCount();$("lbx").focus();
 }
 function closeLb(){$("lb").classList.remove("on");lockSync();if(lbBack&&lbBack.focus&&document.contains(lbBack))lbBack.focus()}
 function lbIdx(){const s=$("lbs");return Math.round(s.scrollLeft/Math.max(1,s.clientWidth))}
-function lbCount(){if(lbT!==null)return;const n=$("lbs").children.length;$("lbc").textContent=n?`${lbIdx()+1} / ${n}`:""}
-let lbT=null,lbTT=null;
-function lbGo(d){const s=$("lbs"),n=s.children.length;if(!n)return;const i=Math.min(n-1,Math.max(0,(lbT===null?lbIdx():lbT)+d));lbT=i;clearTimeout(lbTT);lbTT=setTimeout(()=>{lbT=null},700);$("lbc").textContent=`${i+1} / ${n}`;s.children[i].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})}
+function lbCount(){const i=lbIdx();if(i!==lbLast){lbLast=i;lbWarm(i)}if(lbT!==null)return;const n=$("lbs").children.length;$("lbc").textContent=n?`${i+1} / ${n}`:""}
+let lbT=null,lbTT=null,lbLast=-1;
+function lbGo(d){const s=$("lbs"),n=s.children.length;if(!n)return;const i=Math.min(n-1,Math.max(0,(lbT===null?lbIdx():lbT)+d));lbT=i;clearTimeout(lbTT);lbTT=setTimeout(()=>{lbT=null},700);lbWarm(i);$("lbc").textContent=`${i+1} / ${n}`;s.children[i].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})}
 $("lbs").addEventListener("scroll",lbCount,{passive:true});
+/* copie légère introuvable (site pas encore republié) : on prend l'originale */
+$("lbs").addEventListener("error",e=>{const im=e.target;if(im.tagName==="IMG"&&im.dataset.orig){const o=im.dataset.orig;delete im.dataset.orig;im.src=o}},true);
+/* le doigt ou la souris approche d'un véhicule : on commence à charger ses 2 premières photos */
+const warmLot=e=>{const b=e.target.closest&&e.target.closest("[data-photos]");if(!b)return;const l=cat.lots.find(x=>x.id===b.dataset.photos);if(l)lbPhotos(l).slice(0,2).forEach(p=>warmPhoto(p.src))};
+document.addEventListener("pointerover",warmLot,{passive:true});document.addEventListener("touchstart",warmLot,{passive:true});
 $("lbp").onclick=()=>lbGo(-1);$("lbn").onclick=()=>lbGo(1);
 $("lbx").onclick=()=>closeVia("lb",closeLb);
 

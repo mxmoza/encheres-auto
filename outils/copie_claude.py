@@ -109,6 +109,7 @@ def main():
             nouveaux.append(l.get("titre") or l["id"])
         l["photos"] = ph
         l.pop("vignette", None)
+        l.pop("vues", None)
         l.pop("photosSource", None)
     ids = {l.get("evId") for l in lots}
     maisons = {l.get("encan") for l in lots}
