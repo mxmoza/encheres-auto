@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-19T01:54-05:00",
+"maj": "2026-12-19T03:46-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
@@ -4792,12 +4792,12 @@
 "type": "Motoneige",
 "vin": "2BPSCELG1LV000001",
 "km": 3367,
-"prix": 900.0,
-"mises": 5,
+"prix": 1000.0,
+"mises": 6,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1000.0,
+"miseMin": 1100.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
