@@ -1,29 +1,8 @@
 {
-"maj": "2026-12-20T15:59-05:00",
+"maj": "2026-12-20T17:52-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du dimanche 20 décembre, 13 h 53"
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du dimanche 20 décembre, 13 h 53"
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du dimanche 20 décembre, 13 h 53"
-},
 {
 "id": "paquette-43",
 "maison": "Encan Paquette",
@@ -60,6 +39,24 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
+"actif": false
+},
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
@@ -1347,12 +1344,12 @@
 "type": "Auto / camionnette",
 "vin": "JF1VA1D64M9817468",
 "km": 88017,
-"prix": 10100.0,
-"mises": 23,
+"prix": 10200.0,
+"mises": 24,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 10200.0,
+"miseMin": 10300.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
@@ -4503,12 +4500,12 @@
 "type": "Auto / camionnette",
 "vin": "WBXJG9C0XL5P57692",
 "km": 82890,
-"prix": 4600.0,
-"mises": 29,
+"prix": 4700.0,
+"mises": 30,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 4700.0,
+"miseMin": 4800.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -5920,12 +5917,12 @@
 "type": "Motoneige",
 "vin": "2BPSDBPN8PV000023",
 "km": 1441,
-"prix": 9200.0,
-"mises": 23,
+"prix": 9300.0,
+"mises": 24,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 9300.0,
+"miseMin": 9400.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
