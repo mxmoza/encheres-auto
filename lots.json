@@ -1,8 +1,22 @@
 {
-"maj": "2026-12-21T00:03-05:00",
+"maj": "2026-12-21T02:28-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "ok",
 "evenements": [
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du lundi 21 décembre, 0 h 03"
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du lundi 21 décembre, 0 h 03"
+},
 {
 "id": "paquette-43",
 "maison": "Encan Paquette",
@@ -39,18 +53,6 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
-"actif": false
-},
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
 "actif": false
 },
 {
@@ -3165,12 +3167,12 @@
 "type": "Moto / 3 roues",
 "vin": "56KTCAAA4G3332818",
 "km": 83502,
-"prix": 1500.0,
-"mises": 1,
+"prix": 1600.0,
+"mises": 2,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 1600.0,
+"miseMin": 1700.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Saint-Eustache (Recreatif Rive-Nord)",
@@ -6771,12 +6773,12 @@
 "type": "Auto / camionnette",
 "vin": "3VWSX7BU4SM089971",
 "km": 53032,
-"prix": 12300.0,
-"mises": 81,
+"prix": 12400.0,
+"mises": 82,
 "reserve": "",
 "miseDepart": 500.0,
 "increment": 100.0,
-"miseMin": 12400.0,
+"miseMin": 12500.0,
 "finISO": "2026-12-21T14:00:00-05:00",
 "finApres": true,
 "lieu": "Mirabel (AutoStudio72)",
