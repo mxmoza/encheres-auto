@@ -1,29 +1,8 @@
 {
-"maj": "2026-12-22T11:56-05:00",
+"maj": "2026-12-22T13:57-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
-},
 {
 "id": "",
 "maison": "Encan Paquette",
@@ -60,6 +39,24 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
+"actif": false
+},
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
