@@ -1,8 +1,29 @@
 {
-"maj": "2026-12-22T09:56-05:00",
+"maj": "2026-12-22T11:56-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mardi 22 décembre, 9 h 56"
+},
 {
 "id": "",
 "maison": "Encan Paquette",
@@ -39,24 +60,6 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
-"actif": false
-},
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
@@ -1032,7 +1035,7 @@
 "description": "Le véhicule démarre avec un survoltage. Le véhicule n'a pas roulé depuis quelques années. Le véhicule a un léger jeu à la rotule de direction inférieure droite. Le moteur de réglage du rétroviseur extérieur du côté conducteur fonctionne lentement. Les pare-chocs avant et arrière sont particulièrement rouillés. Il y a des éclats/picots de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer le véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculé. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu'il y ait des disparités avec celles mentionnées ci-dessus. Toute mention de l'état de l'ar",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620297&lcn=782505&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620297&lcn=782505&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1222,7 +1225,7 @@
 "description": "Le véhicule démarre avec un survoltage. Le véhicule n'a pas roulé depuis quelques années. Les deux bas de caisse présentent de la rouille avancée. Il y a des éclats/picots de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer leur véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculée. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu'il y ait des disparités avec celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constit",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620305&lcn=782513&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620305&lcn=782513&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1405,7 +1408,7 @@
 "neg"
 ]
 ],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621773&lcn=784098&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621773&lcn=784098&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1644,7 +1647,7 @@
 "description": "Le véhicule a été stationné pendant une longue période, il peut nécessiter un survoltage pour démarrer. Le véhicule démarrait lors de sa dernière utilisation. L'état mécanique général du véhicule est inconnu. Le véhicule n'a jamais été accidenté. Il y a une boîte en fibre de verre. Le véhicule est actuellement muni de pneus d'été. Les pare-chocs sont bossés. Les deux ailes arrière sont rouillées. Il y a une légère coulisse d'huile au niveau de la panne à huile moteur. Il peut y avoir des éclats de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Pour plus d'informations, veuillez communiquer avec Cplc Kevin Champagne au 450-358-7099 (poste 6103) ou par courriel à SvcTechGestionFlotteSJ@forces.gc.ca . Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer leur véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculée. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter a",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620425&lcn=782678&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620425&lcn=782678&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -2751,7 +2754,7 @@
 "description": "Le véhicule démarrait au moment de la mise en vente. Il est possible qu'il nécessite un survoltage. L'intérieur du véhicule et le tapis sont particulièrement sales. Le plancher en dessous du véhicule est particulièrement rouillé. Il peut y avoir des éclats de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Le ministère client déclare que :. La caisse du véhicule est endommagée et doit être remplacée en raison de la corrosion avancée sous celle-ci. Pour obtenir de plus amples renseignements, veuillez communiquer avec Grégoire Pierre au 514-260-1639 ou par courriel à pgregoire@pjcci.ca . Remarques :. Le véhicule était immatriculé dans la province de Québec. Le véhicule est vendu usagé, sans inspection mécanique et il peut nécessiter des réparations de nature inconnue. Nous n’avons ni historique ni information supplémentaire concernant l’état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'immatriculation du véhicule. Si vous agissez au nom d'une compag",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620641&lcn=782905&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620641&lcn=782905&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -2860,7 +2863,7 @@
 "description": "Le véhicule démarre avec un survoltage. Le véhicule devra être remorqué de son emplacement actuel. Le plancher est percé du côté chauffeur. La lame de suspension est affaissée. Le dessous du véhicule est rouillé. Les pneus sont usés. La porte de la cabine s'ouvre difficilement. La pompe à essence a des problèmes intermittents. L'aile arrière est rouillée et percée. Il y a de la rouille à plusieurs endroits du véhicule. Les freins doivent être remplacés. Il y a un trou dans le toit. La peinture est écaillée. Il y a des éclats de pierre sur le pare-brise. Il y a de la rouille, des bosses et des égratignures sur l'ensemble du véhicule. Pour plus d'informations, veuillez communiquer avec le personnel au 418-844-5000, poste 2874 ou à svctechcietmmvalgestionflotteregionale@forces.gc.ca . Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculé. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonct",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621530&lcn=783846&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621530&lcn=783846&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -2982,7 +2985,7 @@
 "description": "Le véhicule démarrait au moment de la mise en vente. Pourrait nécessiter un survoltage pour démarrer. Le véhicule est muni de pneus d'hiver : Toyo Observe GSi-6LS 235/50R18 97H. Inclus 4 pneus toutes saisons : Bridgeston Ecopia H/L 422 Plus P225/55R18 97H. Il y a des éclats de peinture noire sous les ailes du côté. Il y a une bosse à côté de la poignée intérieure du hayon. L'écran tactile semble défectueux avec certaines commandes :. Par exemple, il est impossible de changer le poste de la radio avec toutes les commandes à l'exception d'une, qui est fonctionnelle. Le chargeur est inclus. Il y a des éclats de pierre sur le pare-brise. Il y a des bosses, des égratignures et de la rouille sur l'ensemble du véhicule. Une seule clé est disponible. Remarques importantes :. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. Une inspection est fortement recommandée. Nous n'avons aucun historique concernant l'état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état du véhicule à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621792&lcn=784117&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621792&lcn=784117&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
