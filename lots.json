@@ -1,29 +1,8 @@
 {
-"maj": "2026-12-23T19:16-05:00",
+"maj": "2026-12-24T01:07-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false,
-"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
-},
 {
 "id": "",
 "maison": "Encan Paquette",
@@ -51,15 +30,33 @@
 "nom": "Vente de véhicules saisis, sur offre",
 "url": "https://huissiersvalade.com/vente-sabot/",
 "actif": true,
-"finISO": "2026-12-17T12:00:00-05:00",
-"lots": 23,
-"vehicules": 23
+"finISO": "2027-01-07T12:00:00-05:00",
+"lots": 13,
+"vehicules": 13
 },
 {
 "id": "maison-encans",
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
+"actif": false
+},
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
@@ -1366,11 +1363,11 @@
 "type": "Auto / camionnette",
 "vin": "1FMCU9GD0HUB55050",
 "km": 262710,
-"prix": 599.0,
+"prix": 809.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 609.0,
+"miseMin": 819.0,
 "increment": 10.0,
 "reserve": "",
 "finISO": "2027-01-06T13:37:00-05:00",
@@ -1606,11 +1603,11 @@
 "type": "Auto / camionnette",
 "vin": "1FADP5EU7HL106189",
 "km": 57336,
-"prix": 4249.0,
+"prix": 4399.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 4299.0,
+"miseMin": 4449.0,
 "increment": 50.0,
 "reserve": "",
 "finISO": "2027-01-07T08:30:00-05:00",
@@ -2476,68 +2473,6 @@
 ]
 },
 {
-"id": "valade-26-2986",
-"encan": "Valade (véhicules saisis)",
-"evId": "valade-sabot",
-"evenement": "Vente de véhicules saisis, sur offre",
-"lot": "26-2986",
-"titre": "2010 Hyundai Elantra",
-"annee": 2010,
-"marque": "Hyundai",
-"modele": "Elantra",
-"type": "Auto / camionnette",
-"vin": "KMHDU4BD8AU881078",
-"km": null,
-"prix": null,
-"mises": null,
-"surOffre": true,
-"reserve": "",
-"finISO": "2027-01-07T12:00:00-05:00",
-"lieu": "Montréal",
-"adresse": "Remorquage Météor : 9405, boul. Saint-Michel, Montréal",
-"lieuCarte": "9405 boulevard Saint-Michel, Montréal, QC H1Z 4G9",
-"details": [
-[
-"Clé",
-"NON-DISPONIBLE"
-],
-[
-"Dossier",
-"26-2986"
-]
-],
-"description": "Vente sous contrôle de justice, de gré à gré, sans garantie légale. Visite le mercredi avant la vente, de 13 h à 15 h. Le gagnant paie dans l'heure par virement Interac et récupère le véhicule le jour même avant 16 h (sinon 28,74 $ par jour d'entreposage).",
-"raison": "Véhicule saisi (sabot de Denver)",
-"drapeaux": [
-[
-"Pas de clé",
-"neg"
-]
-],
-"url": "https://huissiersvalade.com/produit/js-hyundai-elantra-2010-26-2986/",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-1.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-2.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-3.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-4.jpg"
-],
-"photosSource": [
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-1.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-2.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-3.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-hyundai-elantra-2010-26-2986-4.jpg"
-],
-"vignette": "vignettes/valade-26-2986-52fcd9a3d0.jpg",
-"vues": [
-"vues/52fcd9a3d09a7ade.jpg",
-"vues/3dee9f4d02f29fc3.jpg",
-"vues/4767c486652381f9.jpg",
-"vues/22d345020e71e96f.jpg"
-]
-},
-{
 "id": "valade-26-2990",
 "encan": "Valade (véhicules saisis)",
 "evId": "valade-sabot",
@@ -2659,68 +2594,6 @@
 "vues/c3d17c768462387d.jpg",
 "vues/2d2d13e1f0e024b4.jpg",
 "vues/8ea6feccda8f9468.jpg"
-]
-},
-{
-"id": "valade-26-3001",
-"encan": "Valade (véhicules saisis)",
-"evId": "valade-sabot",
-"evenement": "Vente de véhicules saisis, sur offre",
-"lot": "26-3001",
-"titre": "2017 Nissan Murano",
-"annee": 2017,
-"marque": "Nissan",
-"modele": "Murano",
-"type": "Auto / camionnette",
-"vin": "5N1AZ2MG7HN172176",
-"km": null,
-"prix": null,
-"mises": null,
-"surOffre": true,
-"reserve": "",
-"finISO": "2027-01-07T12:00:00-05:00",
-"lieu": "Montréal",
-"adresse": "Remorquage Météor : 9405, boul. Saint-Michel, Montréal",
-"lieuCarte": "9405 boulevard Saint-Michel, Montréal, QC H1Z 4G9",
-"details": [
-[
-"Clé",
-"NON-DISPONIBLE"
-],
-[
-"Dossier",
-"26-3001"
-]
-],
-"description": "Vente sous contrôle de justice, de gré à gré, sans garantie légale. Visite le mercredi avant la vente, de 13 h à 15 h. Le gagnant paie dans l'heure par virement Interac et récupère le véhicule le jour même avant 16 h (sinon 28,74 $ par jour d'entreposage).",
-"raison": "Véhicule saisi (sabot de Denver)",
-"drapeaux": [
-[
-"Pas de clé",
-"neg"
-]
-],
-"url": "https://huissiersvalade.com/produit/js-nissan-murano-2017-26-3001/",
-"fmode": "pct",
-"frais": 0,
-"photos": [
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-1.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-2.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-3.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-4.jpg"
-],
-"photosSource": [
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-1.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-2.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-3.jpg",
-"https://huissiersvalade.com/wp-content/uploads/vehicles/js-nissan-murano-2017-26-3001-4.jpg"
-],
-"vignette": "vignettes/valade-26-3001-2d3df7f9ef.jpg",
-"vues": [
-"vues/2d3df7f9efca4424.jpg",
-"vues/f67b09d253b53d66.jpg",
-"vues/1541d9b04ec6a18c.jpg",
-"vues/0cf8eff4add02025.jpg"
 ]
 },
 {
