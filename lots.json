@@ -1,8 +1,29 @@
 {
-"maj": "2026-12-23T13:57-05:00",
+"maj": "2026-12-23T19:16-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
+{
+"maison": "Encan Atlas",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
+},
+{
+"maison": "Atlas : appel d'offres",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
+},
+{
+"maison": "CAG (via Atlas)",
+"nom": "Aucun encan en cours",
+"url": "https://encanatlasauction.com/",
+"actif": false,
+"detail": "Site injoignable à la dernière vérification : données du mercredi 23 décembre, 13 h 57"
+},
 {
 "id": "",
 "maison": "Encan Paquette",
@@ -39,24 +60,6 @@
 "maison": "La Maison des Encans",
 "nom": "Aucun véhicule dans les encans en cours",
 "url": "https://live.encans.pro/encans",
-"actif": false
-},
-{
-"maison": "Encan Atlas",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "Atlas : appel d'offres",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
-"actif": false
-},
-{
-"maison": "CAG (via Atlas)",
-"nom": "Aucun encan en cours",
-"url": "https://encanatlasauction.com/",
 "actif": false
 }
 ],
@@ -609,12 +612,12 @@
 "type": "Auto / camionnette",
 "vin": "JK1AFBB16PB503688",
 "km": null,
-"prix": 465.0,
+"prix": 730.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 470.0,
-"increment": 5.0,
+"miseMin": 740.0,
+"increment": 10.0,
 "reserve": "",
 "finISO": "2027-01-05T09:31:00-05:00",
 "finApres": true,
@@ -790,11 +793,11 @@
 "type": "Utilitaire",
 "vin": "1GCWGFCAXD1150310",
 "km": 22740,
-"prix": 3899.0,
+"prix": 4000.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 3949.0,
+"miseMin": 4050.0,
 "increment": 50.0,
 "reserve": "",
 "finISO": "2027-01-05T13:32:00-05:00",
@@ -1032,7 +1035,7 @@
 "description": "Le véhicule démarre avec un survoltage. Le véhicule n'a pas roulé depuis quelques années. Le véhicule a un léger jeu à la rotule de direction inférieure droite. Le moteur de réglage du rétroviseur extérieur du côté conducteur fonctionne lentement. Les pare-chocs avant et arrière sont particulièrement rouillés. Il y a des éclats/picots de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer le véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculé. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu'il y ait des disparités avec celles mentionnées ci-dessus. Toute mention de l'état de l'ar",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620297&lcn=782505&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620297&lcn=782505&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1222,7 +1225,7 @@
 "description": "Le véhicule démarre avec un survoltage. Le véhicule n'a pas roulé depuis quelques années. Les deux bas de caisse présentent de la rouille avancée. Il y a des éclats/picots de pierre sur le pare-brise. Il y a des bosses, de la rouille et des égratignures sur l'ensemble du véhicule. Les inspections ne sont pas possibles sur la garnison, seuls les acheteurs qui viendront récupérer leur véhicule sont autorisés. Remarques importantes :. Le véhicule n'a jamais été immatriculé provincialement. Aucune immatriculation ne sera fournie avec le véhicule. Le véhicule devra subir une inspection mécanique par une firme reconnue par la SAAQ avant d'être immatriculée. Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. Aucun historique de l’état général du véhicule n’est offert. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de ce véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu'il y ait des disparités avec celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constit",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620305&lcn=782513&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620305&lcn=782513&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1405,7 +1408,7 @@
 "neg"
 ]
 ],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621773&lcn=784098&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621773&lcn=784098&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -1603,11 +1606,11 @@
 "type": "Auto / camionnette",
 "vin": "1FADP5EU7HL106189",
 "km": 57336,
-"prix": 4049.0,
+"prix": 4249.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 4099.0,
+"miseMin": 4299.0,
 "increment": 50.0,
 "reserve": "",
 "finISO": "2027-01-07T08:30:00-05:00",
