@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-24T01:07-05:00",
+"maj": "2026-12-24T08:44-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -1363,11 +1363,11 @@
 "type": "Auto / camionnette",
 "vin": "1FMCU9GD0HUB55050",
 "km": 262710,
-"prix": 809.0,
+"prix": 819.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 819.0,
+"miseMin": 829.0,
 "increment": 10.0,
 "reserve": "",
 "finISO": "2027-01-06T13:37:00-05:00",
@@ -1644,7 +1644,7 @@
 "description": "Le véhicule démarrait au moment de la mise en vente. Il peut nécessiter un survoltage pour démarrer. Le véhicule est muni de pneus d'hiver Uniroyal Tiger Paw 225/50/R17. Il y a de la peinture ébréchée sur la partie inférieure avant gauche et partie avant du toit, avec des traces de rouille visibles. La pression des pneus est basse. Un chargeur est inclus et se trouve dans le coffre. Il y a des éclats de pierre sur le pare-brise. Il y a des bosses, des égratignures et de la rouille sur l'ensemble du véhicule. Remarques importantes :. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule peut nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons aucun historique concernant l'état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état du véhicule à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Le véhicule était immatriculé dans la province de Québec. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'imma",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621005&lcn=783284&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=621005&lcn=783284&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
