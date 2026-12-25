@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-24T14:57-05:00",
+"maj": "2026-12-24T19:10-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -1603,11 +1603,11 @@
 "type": "Auto / camionnette",
 "vin": "1FADP5EU7HL106189",
 "km": 57336,
-"prix": 4499.0,
+"prix": 4649.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 4549.0,
+"miseMin": 4699.0,
 "increment": 50.0,
 "reserve": "",
 "finISO": "2027-01-07T08:30:00-05:00",
