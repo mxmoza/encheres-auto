@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-29T04:28-05:00",
+"maj": "2026-12-29T12:56-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -21,8 +21,8 @@
 "url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&vndsld=0&sc=ach-shop&hpcs=2300",
 "actif": true,
 "finISO": "2027-01-04T08:49:00-05:00",
-"lots": 18,
-"vehicules": 18
+"lots": 19,
+"vehicules": 19
 },
 {
 "id": "valade-sabot",
@@ -111,7 +111,7 @@
 "description": "Le véhicule démarre et roule. Il est possible qu'il nécessite un survoltage. Les freins sont usés et doivent être remplacés. Pour des raisons de sécurité, le véhicule ne pourra pas prendre la route. Le véhicule devra être remorqué à partir de son emplacement actuel. Le véhicule nécessite un nettoyage à l'intérieur. Le pare-brise est ébréché. Il y a des éclats de pierre sur le pare-brise. Il y a de la rouille, des bosses et des égratignures sur l'ensemble du véhicule. Pour de plus amples informations, veuillez contacter Molie Gariepy au 819-275-2315, poste 7091 ou par courriel à molie.gariepy@csc-scc.gc.ca . Remarques importantes :. Ce véhicule est vendu usagé et n'a pas subi d'inspection mécanique; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. L'inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Le véhicule était immatriculé dans la province de Qu",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620309&lcn=782518&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=620309&lcn=782518&lct=L&srchtype=&lci=&str=26&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -165,11 +165,11 @@
 "type": "Auto / camionnette",
 "vin": "JA4J24A55LZ605397",
 "km": 91313,
-"prix": 12600.0,
+"prix": 12700.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 12700.0,
+"miseMin": 12800.0,
 "increment": 100.0,
 "reserve": "",
 "finISO": "2027-01-04T08:49:00-05:00",
@@ -206,7 +206,7 @@
 "description": "Le véhicule démarrait au moment de la mise en vente. Il peut nécessiter un survoltage. Il y a des éclats de pierre sur le pare-brise. Les décalcomanies ont été retirées. Il n’y a pas de pneu de secours. Il y a un ensemble/kit de gonflage dans le coffre arrière. Il y a de la rouille, des bosses et des égratignures sur le véhicule. Pour toutes questions, contactez Chantal Labonté au 418-951-1388 ou chantal.labonte@tpsgc-pwgsc.gc.ca . Le véhicule est vendu usagé et n'a pas subi d'inspection mécanique professionnelle; il peut nécessiter des réparations de nature inconnue autres que celles mentionnées par l'agent de dessaisissement. GCSurplus n'est pas responsable des frais de réparation que le véhicule pourrait nécessiter après l'achat. Une inspection est fortement recommandée. Nous n'avons pas d'historique concernant l'état général de cet article. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Le véhicule était immatriculé dans la province de Québec. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'immatriculation du véhicule. Si vous agissez au nom d'une compagnie, assurez-vous",
 "raison": "Surplus",
 "drapeaux": [],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=623294&lcn=785683&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=623294&lcn=785683&lct=L&srchtype=&lci=&str=26&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
@@ -811,6 +811,103 @@
 ]
 },
 {
+"id": "gcs-785573",
+"encan": "GCSurplus",
+"evId": "gcsurplus-qc",
+"evenement": "Ventes du gouvernement du Canada au Québec",
+"lot": "6MO015516",
+"titre": "2017 Hyundai Sonata Hybrid",
+"annee": 2017,
+"marque": "Hyundai",
+"modele": "Sonata Hybrid",
+"type": "Auto / camionnette",
+"vin": "KMHE24L10HA047493",
+"km": 210935,
+"prix": null,
+"mises": null,
+"misesInconnues": false,
+"miseDepart": 1799.0,
+"miseMin": 1799.0,
+"increment": 25.0,
+"reserve": "",
+"finISO": "2027-01-05T07:59:00-05:00",
+"finApres": true,
+"lieu": "Mont-Joli",
+"adresse": "",
+"lieuCarte": "Mont-Joli, QC",
+"details": [
+[
+"Moteur",
+"2.0L L4 DOHC 16V HYBRID"
+],
+[
+"Carburant",
+"Hybride"
+],
+[
+"Transmission",
+"Transmission automatique à 6 vitesses"
+],
+[
+"Traction",
+"Traction avant"
+],
+[
+"Carrosserie",
+"Berline à 4 portes"
+],
+[
+"Vente / lot",
+"R6MO0022382 - 6MO015516"
+]
+],
+"description": "Le véhicule démarrait au moment de la mise en vente, mais il ne serait pas en état de prendre la route. Il devra être remorqué de son emplacement actuel. Il y a des éclats de pierre sur le pare-brise. Il y a de la rouille, des bosses et des égratignures sur l'ensemble du véhicule. Le ministère client déclare :. Le témoin d'anomalie du moteur est allumé. Le moteur a des ratés, qui pourraient être causés par un problème de synchronisation. La batterie du système hybride présente une dégradation importante de sa capacité originale. Pour de plus amples informations, veuillez contacter Jean-François Lavoie au 418-775-0545 ou à DFO.MontJoliParcAuto-VehiclefleetQuebec.MPO@dfo-mpo.gc.ca. Le véhicule était immatriculé dans la province de Québec. Le véhicule est vendu usagé, sans inspection mécanique et il peut nécessiter des réparations de nature inconnue. Nous n’avons ni historique ni information supplémentaire concernant l’état général du véhicule. Les spécifications ont été générées automatiquement en fonction du numéro de série, mais il est possible qu’il y ait des disparités autres que celles mentionnées ci-dessus. Toute mention de l'état de l'article à vendre représente la meilleure évaluation de l’agent de dessaisissement au moment de l'inscription, est offerte à titre indicatif uniquement et ne constitue pas une condition de vente exécutoire. Veuillez noter que le nom qui apparaît sur le compte GCSurplus sera le nom qui apparaîtra sur l'immatriculation du véhicule. Si vous agi",
+"raison": "Surplus",
+"drapeaux": [
+[
+"Témoin moteur allumé",
+"neg"
+]
+],
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=623185&lcn=785573&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"fmode": "pct",
+"frais": 0,
+"photos": [
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869496.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869497.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869498.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869499.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869500.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869501.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869502.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869507.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869508.jpg"
+],
+"photosSource": [
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869496.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869497.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869498.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869499.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869500.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869501.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869502.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869507.jpg",
+"https://www.gcsurplus.ca/ic-ci/images/667716-1869508.jpg"
+],
+"vignette": "vignettes/gcs-785573-b4644b7a48.jpg",
+"vues": [
+"vues/b4644b7a48233592.jpg",
+"vues/818647f3e526bf3b.jpg",
+"vues/0fdb9e315737038b.jpg",
+"vues/968ca364dd5d2893.jpg",
+"vues/9dfb8a9b91e7b771.jpg",
+"vues/53a96acf75918dae.jpg",
+"vues/92606feb60250b5c.jpg",
+"vues/d2b57944f4026acb.jpg",
+"vues/9bdd6ad9683fa2e1.jpg"
+]
+},
+{
 "id": "gcs-783193",
 "encan": "GCSurplus",
 "evId": "gcsurplus-qc",
@@ -1103,7 +1200,7 @@
 "neg"
 ]
 ],
-"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=619974&lcn=782146&lct=L&srchtype=&lci=&str=76&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
+"url": "https://www.gcsurplus.ca/mn-fra.cfm?snc=wfsav&sc=enc-bid&scn=619974&lcn=782146&lct=L&srchtype=&lci=&str=51&lotnf=1&frmsr=1&sf=ferm-clos&saleType=",
 "fmode": "pct",
 "frais": 0,
 "photos": [
