@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-30T21:36-05:00",
+"maj": "2026-12-31T07:14-05:00",
 "codePostal": "H7K 2W6",
 "paquette": "vide",
 "evenements": [
@@ -823,11 +823,11 @@
 "type": "Auto / camionnette",
 "vin": "KMHE24L10HA047493",
 "km": 210935,
-"prix": 1824.0,
+"prix": 1924.0,
 "mises": null,
 "misesInconnues": true,
 "miseDepart": null,
-"miseMin": 1849.0,
+"miseMin": 1949.0,
 "increment": 25.0,
 "reserve": "",
 "finISO": "2027-01-05T07:59:00-05:00",
