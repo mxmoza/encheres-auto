@@ -65,7 +65,7 @@ def page(src):
         ("frais fixes seulement (OPENLANE)", "frais fixes seulement"),
         ("sert pour OPENLANE ou un autre encan.", "sert pour un autre encan ouvert aux particuliers."),
         ('<p class="kick">Encans du Québec · mise à jour toutes les 2 heures</p>',
-         '<p class="kick">Copie Claude · voitures · encans ouverts aux particuliers · mise à jour toutes les 2 heures</p>'),
+         '<p class="kick">Copie Claude · voitures · encans ouverts aux particuliers · mise à jour 3 fois par jour</p>'),
         ("<h2>Les autres encans, à vérifier vous-même</h2>",
          "<h2>Les autres encans ouverts aux particuliers, à vérifier vous-même</h2>"),
         ("render();\nfavOpen();", "render();"),
